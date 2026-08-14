@@ -1,12 +1,15 @@
+import pack from '../data/webDemoPack.json'
+
 export const CARBON_FACTOR_KG_PER_KWH = 0.4471
 
 export const CARBON_FACTOR_NOTE =
-  '按甘肃 2023 年电力平均排放因子 0.4471 kgCO₂/kWh 估算'
+  '按甘肃 2023 年电力平均排放因子 0.4471 kgCO₂/kWh 估算，仅作教育性换算'
 
-export const PROTO_DATE_TEXT = '2026 年 3 月 18 日'
-export const PROTO_UPDATED_TEXT = '22:30'
-export const PROTO_WEEK_RANGE_TEXT = '2026 年 3 月 16 日 — 3 月 22 日'
-export const PROTO_MONTH_RANGE_TEXT = '2026 年 3 月 9 日 — 3 月 29 日'
+export const PROTO_DATE_TEXT = pack.clock.dateText
+export const PROTO_UPDATED_TEXT = pack.clock.updatedTo
+export const PROTO_WEEK_RANGE_TEXT = pack.clock.weekRange
+export const PROTO_MONTH_RANGE_TEXT = pack.clock.periodRange
+export const SIMULATION_NOTE = pack.footnote as string
 
 export const STORAGE_PREFIX = 'qng:'
 
@@ -37,7 +40,7 @@ export const ROLES: RoleInfo[] = [
     label: '住宿学生',
     kicker: 'FOR STUDENTS',
     description: '查看本寝用电反馈、异常解释、轻任务与积分成长。',
-    scope: '7号学生宿舍楼北楼 · 3 层 · 7N-S12 寝（仿真）',
+    scope: '7号学生宿舍楼北楼 · 3 层 · 7N-S14 寝（仿真样本）',
     home: '/student',
     visiblePages: ['学生端', '通知中心', '周期报告', '数据与隐私'],
   },

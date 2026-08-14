@@ -58,6 +58,14 @@
   grid-column: span 5;
 }
 
+.daycurve-panel {
+  grid-column: 1 / -1;
+}
+
+.student-chart--day {
+  height: 280px;
+}
+
 .trend-panel {
   grid-column: span 7;
 }

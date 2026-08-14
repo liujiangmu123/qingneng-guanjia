@@ -33,10 +33,9 @@ import {
 } from '../data'
 import {
   CARBON_FACTOR_NOTE,
-  PROTO_DATE_TEXT,
   PROTO_MONTH_RANGE_TEXT,
-  PROTO_UPDATED_TEXT,
   PROTO_WEEK_RANGE_TEXT,
+  SIMULATION_NOTE,
   isManagerRole,
 } from '../lib/constants'
 import { formatNumber } from '../lib/format'
@@ -88,7 +87,7 @@ export default function ReportPage() {
             {manager ? '7号楼北楼' : '我的'}仿真{periodLabel} · {scenario.name}
           </h2>
           <p>
-            {rangeText} · 生成于 {PROTO_DATE_TEXT} {PROTO_UPDATED_TEXT}
+            {rangeText} · 生成于 {scenario.clock.dateText} {scenario.clock.updatedTo}
           </p>
         </div>
         <p className="print-header__note">
@@ -144,8 +143,7 @@ export default function ReportPage() {
         <div className="report-banner">
           <Database size={15} aria-hidden="true" />
           <span>
-            仿真周期报告：以下数字由「{scenario.name}
-            」场景的确定性仿真数据汇总生成，不代表真实用能或真实节能成效。
+            {SIMULATION_NOTE} 当前场景：{scenario.name}。
           </span>
         </div>
 
@@ -233,7 +231,7 @@ export default function ReportPage() {
               </div>
               <div className="chart-footnote">
                 <CalendarRange size={15} aria-hidden="true" />
-                <span>周期序列由当日仿真总量按固定日型系数展开，仅用于演示汇总视图。</span>
+                <span>周期序列由同一套 15 分钟仿真数据按日/周汇总，不是另写的漂亮数字。</span>
               </div>
             </section>
 
@@ -275,7 +273,7 @@ export default function ReportPage() {
                 value={<AnimatedNumber value={personal.usageKwh} decimals={1} />}
                 unit="kWh"
                 icon={<Zap size={19} />}
-                detail={<Delta value={personal.deltaPercent} suffix="较同层参考" />}
+                detail={<Delta value={personal.deltaPercent} suffix="较自身基线" />}
                 tone={personal.deltaPercent > 0 ? 'coral' : 'green'}
               />
               <MetricCard
@@ -319,7 +317,7 @@ export default function ReportPage() {
                   <i className="legend-line legend-line--green" /> 我的寝室
                 </span>
                 <span>
-                  <i className="legend-line legend-line--gray" /> 同层均值
+                  <i className="legend-line legend-line--gray" /> 自身基线
                 </span>
               </div>
               <div className="report-chart">
@@ -344,7 +342,8 @@ export default function ReportPage() {
                     <Tooltip contentStyle={tooltipStyle} />
                     <Area
                       type="monotone"
-                      dataKey="同层均值"
+                      dataKey="自身基线"
+                      name="自身基线"
                       stroke="#99a099"
                       fill="#99a099"
                       fillOpacity={0.04}
@@ -366,7 +365,7 @@ export default function ReportPage() {
               </div>
               <div className="chart-footnote">
                 <CalendarRange size={15} aria-hidden="true" />
-                <span>与同层均值并列展示，评价仍以自身历史基线为主。</span>
+                <span>评价以自身历史基线为主，同层数字只作参考。</span>
               </div>
             </section>
 
@@ -391,7 +390,7 @@ export default function ReportPage() {
                   </strong>
                 </li>
                 <li>
-                  <span>同层参考合计</span>
+                  <span>自身基线合计</span>
                   <strong className="tnum">{personal.referenceKwh} kWh</strong>
                 </li>
                 <li>
@@ -410,7 +409,7 @@ export default function ReportPage() {
               <span className="panel-kicker">CAMPAIGN / 活动效果</span>
               <h2 id="report-activity-heading">活动前后观察（仿真）</h2>
             </div>
-            <span className="unit-label">kWh / 人·周</span>
+            <span className="unit-label">kWh / 寝·周</span>
           </div>
           <div className="report-table-wrap">
             <table className="report-table">
@@ -458,7 +457,7 @@ export default function ReportPage() {
             <li>任务完成与复核记录来自本机演示状态；真实评估需试点数据与对照设计。</li>
           </ul>
           <p>
-            生成时间：{PROTO_DATE_TEXT} {PROTO_UPDATED_TEXT}（原型固定日期） ·
+            生成时间：{scenario.clock.dateText} {scenario.clock.updatedTo}（演示时钟） ·
             青能管家原型仿真演示
           </p>
         </section>

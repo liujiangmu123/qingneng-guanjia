@@ -42,6 +42,12 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
 
   const scenario = useMemo(() => findScenario(scenarioId), [scenarioId])
 
+  useEffect(() => {
+    if (role === 'student' && scenario.audience === 'school') {
+      setScenarioIdState('normal')
+    }
+  }, [role, scenario.audience, setScenarioIdState])
+
   const setRole = useCallback(
     (next: RoleId) => setRoleState(next),
     [setRoleState],

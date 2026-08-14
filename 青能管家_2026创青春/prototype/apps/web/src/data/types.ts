@@ -1,6 +1,7 @@
 export type TrendPoint = {
   label: string
   用电: number
+  自身基线?: number
   同层均值: number
 }
 
@@ -53,23 +54,46 @@ export type DayCurvePoint = {
   occupancy: number
 }
 
+export type SeriesPoint = {
+  label: string
+  用电: number
+}
+
+export type DemoClock = {
+  date: string
+  dateText: string
+  weekday: string
+  updatedTo: string
+}
+
 export type Scenario = {
   id: string
+  audience: 'both' | 'school'
   name: string
   shortName: string
   description: string
   marker: string
+  clock: DemoClock
+  focusDorm: {
+    id: string
+    floor: number
+    room: string
+    label: string
+    typeLabel: string
+  }
   student: {
     today: number
-    target: number
+    baseline: number
     delta: number
     carbon: number
     points: number
     level: number
     streak: number
+    peakTime: string
+    peakPower: number
     weekTrend: TrendPoint[]
     monthTrend: TrendPoint[]
-    dayCurve?: DayCurvePoint[]
+    dayCurve: DayCurvePoint[]
     anomaly: {
       title: string
       period: string
@@ -83,10 +107,12 @@ export type Scenario = {
   }
   school: {
     total: number
+    avgDorm: number
     delta: number
-    intensity: number
+    completeness: number
     peak: string
     alerts: number
+    pendingReview: number
     carbon: number
     trend: SchoolTrendPoint[]
     distribution: Array<{
@@ -94,6 +120,8 @@ export type Scenario = {
       value: number
       change: number
     }>
+    weekSeries: SeriesPoint[]
+    monthSeries: SeriesPoint[]
     events: AnomalyEvent[]
     activities: ActivityEffect[]
   }

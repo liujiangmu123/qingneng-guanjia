@@ -1,7 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-08-14T20:38:23.066706",
-  "dataSource": "场景化确定性仿真",
+  "generatedAt": "2026-08-14T22:55:57",
+  "dataSource": "原型场景化仿真",
+  "footnote": "基于正常春季教学期宿舍作息与设备边界生成，用于验证产品流程与规则，不代表真实节能业绩。",
   "sampleScope": {
     "building": "7号学生宿舍楼北楼",
     "dormType": "6人间",
@@ -11,7 +12,7 @@
     "periodDays": 21,
     "resolution": "15 min",
     "totalIntervalRecords": 72576,
-    "dataCompletenessRate": 99.99
+    "dataCompletenessRate": 99.96
   },
   "powerSupplyConstraints": {
     "nightCutoffTime": "23:00",
@@ -24,32 +25,33 @@
   "demoAnchor": {
     "demoDate": "2026-03-18",
     "demoDayOfWeek": "周三",
-    "demoDormId": "7N-S12",
+    "demoDormId": "7N-S14",
     "demoDormFloor": 3,
     "demoDormRoom": "302",
     "demoDormType": "常规型（6人，4台笔记本，0台台式机）",
-    "demoDormTodayKwh": 2.069,
-    "demoDormBaselineWorkdayKwh": 2.12,
-    "demoDormDeltaPercent": -2.4,
-    "demoDormCarbonKg": 0.93,
-    "demoDormPeakPowerW": 705.0,
+    "demoDormTodayKwh": 1.002,
+    "demoDormBaselineWorkdayKwh": 0.95,
+    "demoDormDeltaPercent": 5.9,
+    "demoDormCarbonKg": 0.45,
+    "demoDormPeakPowerW": 302.9,
     "demoDormPeakTime": "22:15"
   },
   "buildingDemoDaySummary": {
-    "totalEnergyKwh": 46.3,
-    "avgDormKwh": 1.29,
-    "minDormKwh": 1.0,
-    "maxDormKwh": 2.08,
-    "carbonKg": 20.7,
+    "totalEnergyKwh": 47.4,
+    "avgDormKwh": 1.32,
+    "minDormKwh": 0.81,
+    "maxDormKwh": 2.25,
+    "carbonKg": 21.19,
     "peakPeriod": "21:20—23:00"
   },
   "lowCarbonTaskEvaluation": {
     "taskParticipantDorms": 18,
     "controlDorms": 18,
-    "taskAvgImprovementPercent": 4.09,
-    "controlAvgImprovementPercent": 0.27,
-    "improvedDormsCount": 15,
-    "worseDormsCount": 3
+    "taskAvgImprovementPercent": 8.2,
+    "controlAvgImprovementPercent": -4.43,
+    "improvedDormsCount": 13,
+    "worseDormsCount": 2,
+    "flatDormsCount": 3
   },
   "eventsSummary": {
     "totalEvents": 9,
@@ -68,56 +70,56 @@
       "category": "low_carbon_tip",
       "title": "晚自习离寝未关灯",
       "location": "7号学生宿舍楼北楼 · 1层 · 7N-S06",
-      "time_range": "19:20—21:00",
+      "time_range": "19:15—21:15",
       "severity": "低",
       "status": "观察中",
-      "value": "持续照明 35 W",
-      "baseline": "同宿舍历史自习时段 6 W",
-      "explanation": "检测到晚自习时段宿舍存在持续照明负荷，建议离寝前顺手关灯。",
+      "value": "持续照明 37 W",
+      "baseline": "历史同时段约 23 W",
+      "explanation": "晚自习离寝后仍有持续照明负荷，建议离开宿舍前随手关灯。这是低碳提醒，不是安全告警。",
       "evidence": [
-        "晚自习时段持续 90 分钟偏高",
-        "数据完整率 100%",
+        "19:15—21:15 照明持续偏高",
+        "较历史同期大约多 0.056 kWh",
         "不推断具体人员行为"
       ]
     },
     {
       "id": "EVT-20260317-02",
-      "dorm_id": "7N-S18",
+      "dorm_id": "7N-S14",
       "date": "2026-03-17",
       "type": "study_light_on",
       "category": "low_carbon_tip",
-      "title": "晚自习时段照明空耗",
-      "location": "7号学生宿舍楼北楼 · 3层 · 7N-S18",
-      "time_range": "19:30—21:00",
+      "title": "晚自习离寝照明未关闭",
+      "location": "7号学生宿舍楼北楼 · 3层 · 7N-S14",
+      "time_range": "19:15—20:45",
       "severity": "低",
       "status": "观察中",
-      "value": "持续照明 32 W",
-      "baseline": "基线期同时段 8 W",
-      "explanation": "晚自习时段用能高于基线，提示学生完成离寝「三秒回望」。",
+      "value": "持续照明 34 W",
+      "baseline": "历史同时段约 10 W",
+      "explanation": "晚自习离寝后仍有持续照明负荷，建议离开宿舍前随手关灯。这是低碳提醒，不是安全告警。",
       "evidence": [
-        "连续 6 个采集周期偏高",
-        "较基线期增加约 0.05 kWh",
-        "属于可解释低碳提示"
+        "19:15—20:45 照明持续偏高",
+        "较历史同期大约多 0.057 kWh",
+        "不推断具体人员行为"
       ]
     },
     {
       "id": "EVT-20260318-03",
-      "dorm_id": "7N-S12",
+      "dorm_id": "7N-S18",
       "date": "2026-03-18",
       "type": "study_light_on",
       "category": "low_carbon_tip",
-      "title": "晚自习离寝照明未关闭",
-      "location": "7号学生宿舍楼北楼 · 3层 · 7N-S12",
-      "time_range": "19:20—20:45",
+      "title": "晚自习时段照明空耗",
+      "location": "7号学生宿舍楼北楼 · 3层 · 7N-S18",
+      "time_range": "19:30—21:15",
       "severity": "低",
       "status": "观察中",
-      "value": "照明负荷 35 W",
-      "baseline": "上周同期基线 5 W",
-      "explanation": "19:20—20:45 存在持续照明负荷，建议离寝上晚自习时关闭主灯与桌面设备。",
+      "value": "持续照明 38 W",
+      "baseline": "历史同时段约 22 W",
+      "explanation": "晚自习离寝后仍有持续照明负荷，建议离开宿舍前随手关灯。这是低碳提醒，不是安全告警。",
       "evidence": [
-        "晚自习时段连续 80 分钟高于基线",
-        "较历史同期多 0.045 kWh",
-        "未触发安全告警"
+        "19:30—21:15 照明持续偏高",
+        "较历史同期大约多 0.038 kWh",
+        "不推断具体人员行为"
       ]
     },
     {
@@ -128,56 +130,56 @@
       "category": "low_carbon_tip",
       "title": "自习时段桌面设备待机",
       "location": "7号学生宿舍楼北楼 · 4层 · 7N-S23",
-      "time_range": "19:30—21:00",
+      "time_range": "19:30—21:15",
       "severity": "低",
       "status": "观察中",
-      "value": "待机负荷 28 W",
-      "baseline": "历史同时段 6 W",
-      "explanation": "多台笔记本处于待机充电状态，建议开启节能休眠模式。",
+      "value": "持续照明 38 W",
+      "baseline": "历史同时段约 42 W",
+      "explanation": "晚自习离寝后仍有持续照明负荷，建议离开宿舍前随手关灯。这是低碳提醒，不是安全告警。",
       "evidence": [
-        "待机负荷持续 90 分钟",
-        "数据连续正常",
-        "建议作为轻任务提示"
+        "19:30—21:15 照明持续偏高",
+        "较历史同期大约多 0.071 kWh",
+        "不推断具体人员行为"
       ]
     },
     {
       "id": "EVT-20260318-05",
-      "dorm_id": "7N-S29",
+      "dorm_id": "7N-S26",
       "date": "2026-03-18",
       "type": "evening_high_load",
       "category": "high_load_warning",
       "title": "晚间用电持续高于历史基线",
-      "location": "7号学生宿舍楼北楼 · 5层 · 7N-S29",
-      "time_range": "21:30—22:30",
+      "location": "7号学生宿舍楼北楼 · 5层 · 7N-S26",
+      "time_range": "21:30—22:45",
       "severity": "中",
       "status": "待复核",
-      "value": "峰值功率 680 W",
-      "baseline": "历史同时段均值 360 W",
-      "explanation": "21:30—22:30 负荷明显偏高，可能为多台电脑高负载运行，请寝室自查设备。",
+      "value": "峰值功率 1066 W",
+      "baseline": "历史同时段约 539 W",
+      "explanation": "晚间返寝后用电持续高于自身近期基线，建议检查是否有多台设备同时高负载运行。",
       "evidence": [
-        "连续 4 个时段高于基线 85%",
-        "宿舍含 2 台台式机",
-        "不推断具体电器违规"
+        "21:30—22:45 连续高于自身基线",
+        "该寝现有笔记本 5 台、台式机 2 台",
+        "不武断定性具体电器违规"
       ]
     },
     {
       "id": "EVT-20260325-06",
-      "dorm_id": "7N-S34",
+      "dorm_id": "7N-S33",
       "date": "2026-03-25",
       "type": "evening_high_load",
       "category": "high_load_warning",
       "title": "晚间高峰持续高负荷",
-      "location": "7号学生宿舍楼北楼 · 6层 · 7N-S34",
-      "time_range": "21:45—22:45",
+      "location": "7号学生宿舍楼北楼 · 6层 · 7N-S33",
+      "time_range": "21:45—23:00",
       "severity": "中",
       "status": "待复核",
-      "value": "峰值功率 590 W",
-      "baseline": "历史同时段均值 310 W",
-      "explanation": "晚间时段功率持续高位，建议自查排插及大功率电子设备。",
+      "value": "峰值功率 878 W",
+      "baseline": "历史同时段约 606 W",
+      "explanation": "晚间返寝后用电持续高于自身近期基线，建议检查是否有多台设备同时高负载运行。",
       "evidence": [
-        "持续 60 分钟高负荷",
-        "数据完整率 99.8%",
-        "需宿管老师核验"
+        "21:45—23:00 连续高于自身基线",
+        "该寝现有笔记本 5 台、台式机 2 台",
+        "不武断定性具体电器违规"
       ]
     },
     {
@@ -188,16 +190,16 @@
       "category": "surge_cut_investigation",
       "title": "瞬时高负荷并伴随断电待核查",
       "location": "7号学生宿舍楼北楼 · 2层 · 7N-S08",
-      "time_range": "18:15—19:30",
+      "time_range": "18:15—19:45",
       "severity": "高",
       "status": "待复核",
-      "value": "18:15 突增至 1250 W 随后归零",
-      "baseline": "常态负荷 120 W",
-      "explanation": "短时出现大幅功率跃升后回路跳闸归零，系统记录断电事件，供学校人工现场复核。",
+      "value": "18:15 突增至 1174 W 随后归零",
+      "baseline": "常态同时段约 170 W",
+      "explanation": "短时出现功率跃升后回路断电归零，系统只保留复核线索，不替代空开保护。",
       "evidence": [
-        "瞬时尖峰超过宿舍设计限额",
-        "随后 5 个周期读数为 0（断电）",
-        "不替代空开保护，仅作复核线索"
+        "瞬时尖峰后连续读数为 0",
+        "等待宿管现场核验",
+        "不替代空开与漏电保护"
       ]
     },
     {
@@ -207,17 +209,17 @@
       "type": "data_quality_anomaly",
       "category": "data_quality",
       "title": "表计采集数据出现不连续跳变",
-      "location": "7号学生宿舍楼北楼 · 6层 · 表计 7N-31",
-      "time_range": "14:15—14:30",
+      "location": "7号学生宿舍楼北楼 · 6层 · 7N-S31",
+      "time_range": "14:15—14:45",
       "severity": "中",
       "status": "待复核",
-      "value": "读数出现 0 与突增跳变",
+      "value": "读数出现 0 与跳变",
       "baseline": "相邻回路平稳",
-      "explanation": "通信采集链路异常，该时段数据已暂停参与低碳积分与成效计算，等待排查。",
+      "explanation": "更接近采集或通信异常。该时段已标记数据质量，并暂停进入积分与成效计算。",
       "evidence": [
-        "采集缺失率瞬时达 22%",
         "相邻分表无同步波动",
-        "原始层标记 suspected_zero/spike"
+        "已标记质量状态",
+        "不作为学生行为判断"
       ]
     },
     {
@@ -227,17 +229,17 @@
       "type": "data_quality_anomaly",
       "category": "data_quality",
       "title": "分表采集单点零值异常",
-      "location": "7号学生宿舍楼北楼 · 1层 · 表计 7N-03",
+      "location": "7号学生宿舍楼北楼 · 1层 · 7N-S03",
       "time_range": "10:15—10:30",
       "severity": "低",
       "status": "已确认",
       "value": "单点缺失 0.0 W",
-      "baseline": "前后读数正常",
-      "explanation": "采集链路瞬时延迟，经重传补齐，对日统计无实质影响。",
+      "baseline": "相邻回路平稳",
+      "explanation": "更接近采集或通信异常。该时段已标记数据质量，并暂停进入积分与成效计算。",
       "evidence": [
-        "单点 15min 丢包",
-        "次周期重传恢复",
-        "已通过清洗层插值校准"
+        "相邻分表无同步波动",
+        "已标记质量状态",
+        "不作为学生行为判断"
       ]
     }
   ]

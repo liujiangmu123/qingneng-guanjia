@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Bell, ChevronDown, Database, Menu, Settings, UserRound, X } from 'lucide-react'
-import { buildNotifications, scenarios } from '../data'
+import { buildNotifications, visibleScenarios } from '../data'
 import { getRoleInfo, isManagerRole } from '../lib/constants'
 import { isKindEnabled, useAppState } from '../state/app-state'
 import { BrandMark } from './BrandMark'
@@ -79,7 +79,7 @@ export function AppHeader() {
           <div className="header-actions">
             <span className="prototype-badge">
               <Database size={13} aria-hidden="true" />
-              原型仿真数据
+              原型仿真 · {scenario.clock.date}
             </span>
             <NavLink
               className={({ isActive }) =>
@@ -142,7 +142,9 @@ export function AppHeader() {
       <div className="scenario-bar">
         <div className="scenario-bar__inner">
           <div className="scenario-context">
-            <span className="scenario-context__label">正在查看</span>
+            <span className="scenario-context__label">
+              演示日期 {scenario.clock.dateText} {scenario.clock.weekday}
+            </span>
             <strong>{scenario.name}</strong>
             <span>{scenario.description}</span>
           </div>
@@ -152,7 +154,7 @@ export function AppHeader() {
               value={scenario.id}
               onChange={(event) => setScenarioId(event.target.value)}
             >
-              {scenarios.map((item) => (
+              {visibleScenarios(role).map((item) => (
                 <option key={item.id} value={item.id}>
                   {item.name}
                 </option>

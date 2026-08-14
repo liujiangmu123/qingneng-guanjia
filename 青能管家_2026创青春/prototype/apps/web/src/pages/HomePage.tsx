@@ -37,7 +37,7 @@ export default function HomePage() {
           transition={{ duration: 0.55, ease: [0.2, 0.8, 0.2, 1] }}
         >
           <p className="eyebrow">
-            <span>高校宿舍用能反馈与低碳行动原型</span>
+            <span>演示日期 {scenario.clock.dateText} · 7号楼北楼 36 间样本</span>
             <i />
           </p>
           <h1>
@@ -46,8 +46,7 @@ export default function HomePage() {
             变成<span className="accent-underline">看得懂</span>的校园行动。
           </h1>
           <p className="hero-lead">
-            面向学生的轻量反馈，与面向学校的可解释管理视图，共同回答：
-            用电如何变化，此刻能做什么。
+            复用学校已有宿舍用能数据，让学生看见今天用了多少、和自己比怎样、改习惯后有没有变化。
           </p>
           <div className="hero-actions">
             {manager ? (
@@ -92,7 +91,7 @@ export default function HomePage() {
               <i />
               {scenario.shortName}
             </span>
-            <span>原型仿真</span>
+            <span>更新至 {scenario.clock.updatedTo}</span>
           </div>
           <div className="hero-energy">
             <span>7号楼北楼今日用电</span>
@@ -147,10 +146,10 @@ export default function HomePage() {
           <div className="section-index">01 / 为什么</div>
           <div className="manifesto-copy">
             <p className="overline">从“被提醒”到“愿意行动”</p>
-            <h2>节能不该只剩下一句口号。</h2>
+            <h2>学生通常看不到有意义的用电反馈。</h2>
             <p>
-              青能管家把复杂曲线翻译成有边界、可核验的日常提示。它不把合理用能视作浪费，
-              也不把相关变化包装成确定因果。
+              不知道今天用了多少、和自己平时比怎样、改了习惯有没有效果。
+              青能管家把已有计量翻译成日常提醒，而不是再做一套后勤大屏。
             </p>
           </div>
           <div className="principle-list">
@@ -219,18 +218,24 @@ export default function HomePage() {
               <Building2 size={22} aria-hidden="true" />
             </div>
             <div className="campus-bars" aria-hidden="true">
-              {scenario.school.distribution.map((item) => (
-                <span
-                  key={item.name}
-                  style={{
-                    height: `${Math.max(24, (item.value / 4200) * 100)}%`,
-                  }}
-                />
-              ))}
+              {scenario.school.distribution.map((item) => {
+                const maxValue = Math.max(
+                  ...scenario.school.distribution.map((entry) => entry.value),
+                  0.1,
+                )
+                return (
+                  <span
+                    key={item.name}
+                    style={{
+                      height: `${Math.max(22, (item.value / maxValue) * 100)}%`,
+                    }}
+                  />
+                )
+              })}
             </div>
             <div>
-              <h3>学校端 · 宿舍能源工作台</h3>
-              <p>宿舍区总体态势、楼栋对比、异常复核与活动效果观察。</p>
+              <h3>学校端 · 轻量工作台</h3>
+              <p>看楼栋汇总、待核查事件、数据质量和任务前后变化。</p>
               <span className="text-link">
                 {manager ? '进入管理端' : '需管理身份 · 进入后可一键切换'}{' '}
                 <ArrowRight size={16} />
@@ -257,7 +262,7 @@ export default function HomePage() {
                 number: '01',
                 icon: <Activity />,
                 title: '发现变化',
-                text: '按时段、楼栋与楼层整理趋势，不用单一排名替代判断。',
+                text: '按时段和楼层整理趋势，先和自己比，不用排名替代判断。',
               },
               {
                 number: '02',

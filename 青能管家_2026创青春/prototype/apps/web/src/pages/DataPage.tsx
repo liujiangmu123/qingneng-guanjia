@@ -51,12 +51,12 @@ export default function DataPage() {
           </div>
           <div className="data-hero__copy">
             <p>
-              青能管家原型坚持数据最小化、用途限制与人工复核。
-              本页描述的是产品设计目标，并不代表系统已完成真实部署或合规审查。
+              演示样本：7号学生宿舍楼北楼 36 间六人间、216 人、2026-03-09 至 03-29、15 分钟粒度。
+              23:00 断电，无空调、无电采暖、无宿舍电热水器。这是产品设计说明，不是已部署系统。
             </p>
             <span className="prototype-badge prototype-badge--light">
               <Database size={13} />
-              页面示例均为仿真
+              原型场景化仿真
             </span>
           </div>
         </div>
@@ -216,7 +216,7 @@ export default function DataPage() {
             </li>
             <li>
               <CircleAlert size={17} />
-              <span>所有数值、异常、积分与活动效果均由固定规则生成。</span>
+              <span>所有数值、异常、积分与活动效果均由同一套场景化仿真生成。</span>
             </li>
             <li>
               <CircleAlert size={17} />

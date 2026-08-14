@@ -47,7 +47,7 @@ export default function WelcomePage() {
           </span>
           <span className="prototype-badge">
             <Database size={13} aria-hidden="true" />
-            原型仿真数据
+            原型仿真 · 2026-03-18
           </span>
         </header>
 
@@ -63,8 +63,8 @@ export default function WelcomePage() {
           </p>
           <h1>你想以哪种身份体验？</h1>
           <p className="welcome-lead">
-            身份决定导航与可见页面，随时可以切换。选择仅保存在本机浏览器中，
-            不涉及任何真实账号。
+            身份只决定你看见学生端还是学校端。演示样本是 7 号学生宿舍楼北楼 36 间六人间，
+            日期固定在 2026 年 3 月春季教学期。
           </p>
         </motion.div>
 
@@ -122,8 +122,7 @@ export default function WelcomePage() {
         )}
 
         <p className="welcome-note">
-          本页与全站数据均为场景化原型仿真，未接入任何真实校园系统、表计或学生账户；
-          身份选择只影响演示导航，不构成真实权限。
+          全站数字来自同一套场景化仿真，未接入真实校园系统。身份选择只影响演示导航。
         </p>
       </div>
     </div>

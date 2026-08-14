@@ -26,7 +26,7 @@ import { AnimatedNumber } from '../components/AnimatedNumber'
 import { Delta } from '../components/Delta'
 import { EnergyGauge } from '../components/EnergyGauge'
 import { tooltipStyle } from '../components/chart'
-import { CARBON_FACTOR_NOTE, PROTO_DATE_TEXT, PROTO_UPDATED_TEXT } from '../lib/constants'
+import { CARBON_FACTOR_NOTE } from '../lib/constants'
 import { usePageTitle } from '../lib/usePageTitle'
 import { useAppState } from '../state/app-state'
 import { useToast } from '../state/toast'
@@ -46,6 +46,7 @@ export default function StudentPage() {
     0,
   )
   const currentPoints = scenario.student.points + earnedPoints
+  const steady = Math.abs(scenario.student.delta) <= 8
   const levelProgress = currentPoints % 120
   const trend =
     period === 'week' ? scenario.student.weekTrend : scenario.student.monthTrend
@@ -78,12 +79,12 @@ export default function StudentPage() {
             <i />
           </p>
           <h1>晚上好，{settings.nickname || '小青'}。</h1>
-          <p>7号学生宿舍楼北楼 · 3 层 · 7N-S12（以寝室为最小展示单元）</p>
+          <p>{scenario.focusDorm.label}（以寝室为最小展示单元）</p>
         </div>
         <div className="dashboard-date">
-          <span>原型日期</span>
-          <strong>{PROTO_DATE_TEXT}</strong>
-          <small>数据更新于 {PROTO_UPDATED_TEXT}</small>
+          <span>演示日期 · {scenario.clock.weekday}</span>
+          <strong>{scenario.clock.dateText}</strong>
+          <small>数据更新至 {scenario.clock.updatedTo}</small>
         </div>
       </section>
 
@@ -92,22 +93,22 @@ export default function StudentPage() {
           <div className="panel-heading">
             <div>
               <span className="panel-kicker">TODAY / 今日</span>
-              <h2 id="today-heading">用电在目标线附近</h2>
+              <h2 id="today-heading">用电和自己的基线比一比</h2>
             </div>
             <span
-              className={`status-chip status-chip--${scenario.student.delta > 0 ? 'coral' : 'green'}`}
+              className={`status-chip status-chip--${steady ? 'green' : 'coral'}`}
             >
-              {scenario.student.delta > 0 ? '可优化' : '状态平稳'}
+              {steady ? '状态平稳' : scenario.student.delta > 0 ? '略高于基线' : '低于基线'}
             </span>
           </div>
           <div className="today-content">
             <EnergyGauge
               value={scenario.student.today}
-              target={scenario.student.target}
+              target={scenario.student.baseline}
             />
             <div className="today-insights">
               <div>
-                <span>较自身基线</span>
+                <span>较自身近 7 个工作日</span>
                 <Delta value={scenario.student.delta} suffix="" />
               </div>
               <div>
@@ -119,11 +120,9 @@ export default function StudentPage() {
                 <small>{CARBON_FACTOR_NOTE}</small>
               </div>
               <div>
-                <span>目标余量</span>
+                <span>当日峰值</span>
                 <strong className="tnum">
-                  {scenario.student.target - scenario.student.today >= 0
-                    ? `${(scenario.student.target - scenario.student.today).toFixed(2)} kWh`
-                    : `超出 ${(scenario.student.today - scenario.student.target).toFixed(2)} kWh`}
+                  {scenario.student.peakTime} · {Math.round(scenario.student.peakPower)} W
                 </strong>
               </div>
             </div>
@@ -132,7 +131,7 @@ export default function StudentPage() {
             <Info size={17} aria-hidden="true" />
             <span>
               当前为<strong>{scenario.name}</strong>
-              仿真场景；评价以自身历史基线为主，不进行跨情境硬比较。
+              。比较对象是这间宿舍自己的近期基线，不是全楼排名。
             </span>
           </div>
         </section>
@@ -189,6 +188,63 @@ export default function StudentPage() {
           </div>
         </section>
 
+        <section className="panel daycurve-panel" aria-labelledby="daycurve-heading">
+          <div className="panel-heading panel-heading--chart">
+            <div>
+              <span className="panel-kicker">TODAY / 当日曲线</span>
+              <h2 id="daycurve-heading">今日 15 分钟负荷</h2>
+            </div>
+            <span className="data-freshness">
+              <i /> 更新至 {scenario.clock.updatedTo} · 23:00 断电
+            </span>
+          </div>
+          <div className="chart-legend">
+            <span>
+              <i className="legend-line legend-line--green" /> 本寝功率
+            </span>
+          </div>
+          <div className="student-chart student-chart--day">
+            <ResponsiveContainer width="100%" height="100%">
+              <AreaChart
+                data={scenario.student.dayCurve}
+                margin={{ top: 10, right: 8, left: -18, bottom: 0 }}
+              >
+                <CartesianGrid stroke="#ddd8cc" strokeDasharray="2 5" vertical={false} />
+                <XAxis
+                  dataKey="time"
+                  ticks={['06:30', '08:30', '12:00', '13:00', '18:00', '19:30', '21:30', '23:00']}
+                  tickLine={false}
+                  axisLine={false}
+                  tick={{ fill: '#6f776f', fontSize: 11 }}
+                />
+                <YAxis
+                  tickLine={false}
+                  axisLine={false}
+                  tick={{ fill: '#8a908a', fontSize: 11 }}
+                  unit=" W"
+                />
+                <Tooltip contentStyle={tooltipStyle} />
+                <Area
+                  type="monotone"
+                  dataKey="power"
+                  name="功率"
+                  stroke="#6e9b18"
+                  fill="#b7eb4a"
+                  fillOpacity={0.18}
+                  strokeWidth={2.4}
+                  isAnimationActive={!reducedMotion}
+                />
+              </AreaChart>
+            </ResponsiveContainer>
+          </div>
+          <div className="trend-summary">
+            <CheckCircle2 size={17} aria-hidden="true" />
+            <span>
+              晨间小峰 → 上课低谷 → 午间回升 → 晚自习离寝回落 → 21:20 后主峰 → 23:00 归零
+            </span>
+          </div>
+        </section>
+
         <section className="panel trend-panel" aria-labelledby="student-trend-heading">
           <div className="panel-heading panel-heading--chart">
             <div>
@@ -219,7 +275,10 @@ export default function StudentPage() {
               <i className="legend-line legend-line--green" /> 我的寝室
             </span>
             <span>
-              <i className="legend-line legend-line--gray" /> 同层均值
+              <i className="legend-line legend-line--gray" /> 自身基线
+            </span>
+            <span>
+              <i className="legend-line legend-line--gray" /> 同层均值（参考）
             </span>
           </div>
           <div className="student-chart">
@@ -242,6 +301,17 @@ export default function StudentPage() {
                 <Area
                   type="monotone"
                   dataKey="同层均值"
+                  name="同层均值"
+                  stroke="#c4c0b4"
+                  fill="none"
+                  strokeDasharray="2 4"
+                  strokeWidth={1.2}
+                  isAnimationActive={!reducedMotion}
+                />
+                <Area
+                  type="monotone"
+                  dataKey="自身基线"
+                  name="自身基线"
                   stroke="#99a099"
                   fill="#99a099"
                   fillOpacity={0.04}
@@ -265,8 +335,8 @@ export default function StudentPage() {
             <CheckCircle2 size={17} aria-hidden="true" />
             <span>
               {scenario.student.delta <= 0
-                ? '本周期整体低于同层参考，晚间基线相对稳定。'
-                : '本周期高于同层参考，主要差异集中在异常标记时段。'}
+                ? '本周期不高于自身近期基线。同层均值只作参考，不作排名。'
+                : '本周期略高于自身近期基线。先看自己的变化，再决定要不要改习惯。'}
             </span>
           </div>
         </section>

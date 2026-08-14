@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   ArrowDownRight,
@@ -50,10 +50,17 @@ export default function SchoolPage() {
   usePageTitle('学校管理端')
   const roleInfo = getRoleInfo(role)
   const [selectedBuilding, setSelectedBuilding] = useState<BuildingKey>('7号楼北楼')
-  const [selectedEventId, setSelectedEventId] = useState('event-primary')
+  const [selectedEventId, setSelectedEventId] = useState(
+    scenario.school.events[0]?.id ?? '',
+  )
   const [reviewNote, setReviewNote] = useState('')
   const [activityId, setActivityId] = useState(scenario.school.activities[0].id)
   const [eventQuery, setEventQuery] = useState('')
+
+  useEffect(() => {
+    setSelectedEventId(scenario.school.events[0]?.id ?? '')
+    setActivityId(scenario.school.activities[0].id)
+  }, [scenario.id])
 
   const effectiveStatus = (eventId: string, fallback: ReviewStatus) =>
     reviewStatuses[`${scenario.id}:${eventId}`] ?? fallback
@@ -99,11 +106,14 @@ export default function SchoolPage() {
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>高校宿舍用能运营工作台</span>
+            <span>7号楼北楼工作台</span>
             <i />
           </p>
-          <h1>7号宿舍楼北楼用能概览</h1>
-          <p>按 1—6 层与 36 间六人间寝室汇总 · 默认不展示个人身份信息</p>
+          <h1>7号学生宿舍楼北楼</h1>
+          <p>
+            演示日期 {scenario.clock.dateText} {scenario.clock.weekday} · 36 间六人间样本 ·
+            数据更新至 {scenario.clock.updatedTo}
+          </p>
           {roleInfo && (
             <span className="scope-chip">
               <ShieldCheck size={13} aria-hidden="true" />
@@ -134,17 +144,17 @@ export default function SchoolPage() {
             tone={scenario.school.delta > 6 ? 'coral' : 'green'}
           />
           <MetricCard
-            label="单位面积能耗"
-            value={<AnimatedNumber value={scenario.school.intensity} decimals={3} />}
-            unit="kWh/m²"
+            label="寝均用电"
+            value={<AnimatedNumber value={scenario.school.avgDorm} decimals={2} />}
+            unit="kWh"
             icon={<BarChart3 size={19} />}
-            detail={<span>仿真宿舍面积口径</span>}
+            detail={<span>36 间样本当日平均</span>}
           />
           <MetricCard
-            label="今日峰值时刻"
+            label="晚间主峰"
             value={scenario.school.peak}
             icon={<Clock3 size={19} />}
-            detail={<span>峰值受场景条件影响</span>}
+            detail={<span>当日样本峰值时刻</span>}
           />
           <MetricCard
             label="待关注事件"
@@ -163,7 +173,7 @@ export default function SchoolPage() {
               <h2 id="school-trend-heading">{selectedBuilding}今日负荷</h2>
             </div>
             <span className="data-freshness">
-              <i /> 仿真数据完整度 {scenario.id === 'data-quality' ? '78.0%' : '99.99%'}
+              <i /> 数据完整率 {scenario.school.completeness.toFixed(2)}%
             </span>
           </div>
           <div className="building-tabs" role="group" aria-label="选择楼栋">
@@ -410,7 +420,7 @@ export default function SchoolPage() {
               <div className="activity-meta">
                 <span>
                   <UserRound size={15} /> 仿真参与{' '}
-                  {selectedActivity.participants.toLocaleString('zh-CN')} 人
+                  {selectedActivity.participants.toLocaleString('zh-CN')} 人 / 18 寝
                 </span>
                 <span>
                   <ShieldCheck size={15} /> 已做同周期校正
@@ -421,7 +431,7 @@ export default function SchoolPage() {
               <div>
                 <span>活动前</span>
                 <strong className="tnum">{selectedActivity.before}</strong>
-                <small>kWh / 人·周</small>
+                <small>kWh / 寝·周</small>
               </div>
               <div className="change-pill">
                 <ArrowDownRight size={17} />
@@ -430,7 +440,7 @@ export default function SchoolPage() {
               <div>
                 <span>活动后</span>
                 <strong className="tnum">{selectedActivity.after}</strong>
-                <small>kWh / 人·周</small>
+                <small>kWh / 寝·周</small>
               </div>
             </div>
           </div>
@@ -442,8 +452,8 @@ export default function SchoolPage() {
             <span>
               <strong>数据质量提示</strong>
               {scenario.id === 'data-quality'
-                ? '当前场景存在采集缺失，相关数值不进入成效与积分计算。'
-                : '当前仿真场景数据完整度良好，仍需结合人工复核后使用。'}
+                ? '已标记采集跳变，相关时段不进入积分与成效计算。'
+                : `当前样本完整率 ${scenario.school.completeness.toFixed(2)}%，仍先看质量再下判断。`}
             </span>
           </div>
           <Link to="/data">

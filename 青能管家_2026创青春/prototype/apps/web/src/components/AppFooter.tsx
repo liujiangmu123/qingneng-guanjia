@@ -20,7 +20,7 @@ export function AppFooter() {
           <Link to="/settings">设置</Link>
         </div>
         <p className="footer-note">
-          本站为产品交互原型，所有能耗、积分、异常与活动效果均为仿真数据，不代表真实接入、试点或节能成效。
+          原型场景化仿真：按春季宿舍作息与设备边界生成，用于验证产品流程，不代表真实接入、试点或节能业绩。
         </p>
       </div>
     </footer>

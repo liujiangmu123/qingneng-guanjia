@@ -7,12 +7,12 @@ export function EnergyGauge({
   value: number
   target: number
 }) {
-  const percentage = Math.min(100, Math.round((value / target) * 100))
+  const percentage = Math.min(100, Math.round((value / Math.max(target, 0.01)) * 100))
   const circumference = 2 * Math.PI * 72
   const dash = (percentage / 100) * circumference
   return (
     <div className="energy-gauge">
-      <svg viewBox="0 0 176 176" role="img" aria-label={`今日目标使用进度 ${percentage}%`}>
+      <svg viewBox="0 0 176 176" role="img" aria-label={`今日用电相对自身基线 ${percentage}%`}>
         <circle className="energy-gauge__track" cx="88" cy="88" r="72" />
         <circle
           className="energy-gauge__value"
@@ -29,7 +29,7 @@ export function EnergyGauge({
         </strong>
         <small>kWh</small>
       </div>
-      <span className="energy-gauge__target">目标 {target.toFixed(2)} kWh</span>
+      <span className="energy-gauge__target">自身基线 {target.toFixed(2)} kWh</span>
     </div>
   )
 }
