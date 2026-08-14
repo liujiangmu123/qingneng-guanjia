@@ -1,0 +1,80 @@
+<view class="page" a:if="{{vm}}">
+  <view class="card dorm-card">
+    <view class="row spread">
+      <view>
+        <text class="dorm-code">{{vm.dorm.code}}</text>
+        <text class="dorm-note">{{vm.dorm.codeNote}}</text>
+      </view>
+      <text class="dorm-ico">🏠</text>
+    </view>
+    <view class="divider dorm-divider"></view>
+    <view class="dorm-line">
+      <text class="dorm-label">所在楼栋</text>
+      <text class="dorm-value">{{vm.dorm.building}}</text>
+    </view>
+    <view class="dorm-line">
+      <text class="dorm-label">宿舍成员</text>
+      <text class="dorm-value">{{vm.dorm.members}}</text>
+    </view>
+    <view class="dorm-line">
+      <text class="dorm-label">数据来源</text>
+      <text class="dorm-value">{{vm.dorm.source}}</text>
+    </view>
+  </view>
+
+  <view class="card entry-card">
+    <view class="entry-row" data-url="/pages/scenario/scenario" onTap="onNav">
+      <text class="entry-ico">🧪</text>
+      <view class="entry-main">
+        <text class="entry-title">演示场景切换</text>
+        <text class="muted small">当前：{{vm.name}}</text>
+      </view>
+      <text class="entry-arrow">›</text>
+    </view>
+    <view class="entry-row" data-url="/pages/alerts/alerts" onTap="onNav">
+      <text class="entry-ico">🔔</text>
+      <view class="entry-main">
+        <text class="entry-title">异常提醒</text>
+        <text class="muted small">{{vm.unhandled > 0 ? vm.unhandled + ' 条待人工复核' : '暂无待处理提醒'}}</text>
+      </view>
+      <text class="entry-arrow">›</text>
+    </view>
+    <view class="entry-row entry-last" data-url="/pages/about/about" onTap="onNav">
+      <text class="entry-ico">📘</text>
+      <view class="entry-main">
+        <text class="entry-title">关于与数据边界</text>
+        <text class="muted small">能力边界 · 隐私原则 · 折算口径</text>
+      </view>
+      <text class="entry-arrow">›</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">低碳成长记录</text>
+      <text class="muted small">最近 {{vm.growth.length}} 条</text>
+    </view>
+    <view class="growth-row" a:for="{{vm.growth}}" a:key="id">
+      <view class="growth-dot"></view>
+      <view class="growth-main">
+        <text class="growth-text">{{item.text}}</text>
+        <text class="muted small">{{item.time}}</text>
+      </view>
+      <text a:if="{{item.points > 0}}" class="growth-points">+{{item.points}}</text>
+    </view>
+  </view>
+
+  <view class="card disclaimer-card">
+    <text class="disclaimer-title">免责声明</text>
+    <text class="disclaimer-line">· 本服务仅提供用能反馈、低碳激励与异常用电辅助识别的线索，所有提醒均需人工复核；</text>
+    <text class="disclaimer-line">· 不替代漏电保护器、空气开关、消防设施或学校既有安全制度，不承诺防止火灾或杜绝事故；</text>
+    <text class="disclaimer-line">· 不做电器级识别，不从用电数据推断人员是否在寝；</text>
+    <text class="disclaimer-line">· 排行榜默认匿名代号，积分与等级仅用于教育激励演示。</text>
+  </view>
+
+  <view class="reset-row" onTap="onReset">
+    <text class="reset-text">重置演示数据（清除本地打卡与提醒状态）</text>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

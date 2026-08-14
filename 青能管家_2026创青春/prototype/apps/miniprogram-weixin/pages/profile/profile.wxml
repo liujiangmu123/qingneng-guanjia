@@ -1,0 +1,94 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <!-- 宿舍信息 -->
+  <view class="card id-card">
+    <view class="row">
+      <view class="avatar">
+        <text class="avatar-glyph">青</text>
+      </view>
+      <view class="flex-1 id-info">
+        <text class="id-name">演示身份 · 青能同学</text>
+        <text class="id-detail">青城大学 · 2号宿舍楼 305 室 · 4 人间</text>
+      </view>
+    </view>
+    <view class="id-tags">
+      <text class="tag tag-positive">匿名代号：青柠宿舍</text>
+      <text class="tag tag-neutral">场景：{{view.scenarioName}}</text>
+    </view>
+    <text class="id-note">学生只能查看本人所在宿舍的用能反馈，不能查看他人数据。</text>
+  </view>
+
+  <!-- 低碳成长记录 -->
+  <view class="section-head">
+    <text class="section-eyebrow">低碳成长</text>
+    <text class="section-title">我的成长记录</text>
+  </view>
+  <view class="card">
+    <view class="grow-stats">
+      <view class="grow-item">
+        <text class="grow-value">{{view.totalPoints}}</text>
+        <text class="grow-label">低碳积分</text>
+      </view>
+      <view class="grow-item">
+        <text class="grow-value">{{view.grade}}</text>
+        <text class="grow-label">{{view.gradeCaption}}</text>
+      </view>
+      <view class="grow-item">
+        <text class="grow-value">{{view.challengeDays}}/{{view.challengeTotalDays}}</text>
+        <text class="grow-label">挑战周进度</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <view class="record-row" wx:for="{{view.records}}" wx:key="id">
+      <view class="record-dot"></view>
+      <view class="flex-1">
+        <text class="record-title">{{item.title}}</text>
+        <text class="record-time">{{item.time}}</text>
+      </view>
+      <text class="record-points">+{{item.points}}</text>
+    </view>
+    <text class="fine-print">成长记录保存在本机，可在下方重置演示数据。</text>
+  </view>
+
+  <!-- 功能入口 -->
+  <view class="section-head">
+    <text class="section-eyebrow">更多</text>
+    <text class="section-title">演示与说明</text>
+  </view>
+  <view class="card menu-card">
+    <view class="menu-row" hover-class="menu-row-hover" bindtap="goScenario">
+      <text class="menu-glyph">⟳</text>
+      <view class="flex-1">
+        <text class="menu-title">切换演示场景</text>
+        <text class="menu-desc">当前：{{view.scenarioName}}</text>
+      </view>
+      <text class="menu-chevron">›</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-row" hover-class="menu-row-hover" bindtap="goAbout">
+      <text class="menu-glyph">◎</text>
+      <view class="flex-1">
+        <text class="menu-title">关于与数据边界</text>
+        <text class="menu-desc">能力边界 · 隐私原则 · 碳排口径</text>
+      </view>
+      <text class="menu-chevron">›</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-row" hover-class="menu-row-hover" bindtap="onReset">
+      <text class="menu-glyph menu-glyph-warn">⌫</text>
+      <view class="flex-1">
+        <text class="menu-title">重置演示数据</text>
+        <text class="menu-desc">清除本机的打卡、积分与场景选择</text>
+      </view>
+      <text class="menu-chevron">›</text>
+    </view>
+  </view>
+
+  <!-- 免责声明 -->
+  <view class="card disclaimer-card">
+    <text class="disclaimer-title">免责声明</text>
+    <text class="disclaimer-text">本小程序为参赛演示原型，全部数据为确定性仿真数据，未接入任何学校真实能源管理系统。异常提醒仅提供值得检查的线索，需人工复核，不替代漏电保护器、空气开关、消防设施或学校既有安全制度，不承诺防止火灾或杜绝事故。积分、等级与排行仅用于演示激励流程，不对应真实权益。</text>
+  </view>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

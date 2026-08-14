@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="card intro-card">
+    <text class="intro-title">5 个确定性仿真演示场景</text>
+    <text class="intro-note">场景口径与 project-facts.json 三端一致。切换后首页、趋势、低碳、我的与提醒页数据同步刷新；全部数据为本地仿真，无任何网络请求。</text>
+  </view>
+
+  <view class="card scen-card {{item.selected ? 'scen-on' : ''}}" a:for="{{list}}" a:key="key" data-key="{{item.key}}" onTap="onPick">
+    <view class="row spread scen-head">
+      <view class="row">
+        <text class="scen-ico">{{item.tone === 'warning' ? '⚠️' : '🌿'}}</text>
+        <text class="scen-name">{{item.name}}</text>
+      </view>
+      <view a:if="{{item.selected}}" class="chip chip-pos">
+        <text>✓ 当前</text>
+      </view>
+    </view>
+    <text class="scen-msg">{{item.message}}</text>
+  </view>
+
+  <view class="btn btn-primary btn-block" onTap="goHome">返回首页查看效果</view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

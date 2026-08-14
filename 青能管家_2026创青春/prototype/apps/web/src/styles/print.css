@@ -1,0 +1,150 @@
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  html {
+    scroll-padding-top: 0;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .skip-link,
+  .site-header,
+  .scenario-bar,
+  .site-footer,
+  .toast-viewport,
+  .report-toolbar {
+    display: none !important;
+  }
+
+  .app {
+    display: block;
+  }
+
+  .page {
+    min-height: 0;
+  }
+
+  .dashboard-page {
+    padding-bottom: 0;
+    background: #fff;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .report-page .dashboard-intro {
+    display: none;
+  }
+
+  .report-page .shell {
+    width: 100%;
+  }
+
+  .print-header {
+    display: grid !important;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px 16px;
+    margin: 0 0 18px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #17231f;
+  }
+
+  .print-header__brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--font-display);
+    font-size: 16px;
+  }
+
+  .print-header__title h2 {
+    margin: 0 0 4px;
+    font-family: var(--font-display);
+    font-size: 20px;
+  }
+
+  .print-header__title p {
+    margin: 0;
+    color: #555;
+    font-size: 10px;
+  }
+
+  .print-header__note {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 6px 10px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    color: #333;
+    font-size: 9px;
+  }
+
+  .report-content {
+    display: block;
+  }
+
+  .report-content > * + * {
+    margin-top: 12px;
+  }
+
+  .report-banner {
+    border-color: #999;
+    background: #f4f4f4;
+    color: #333;
+  }
+
+  .metrics-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 8px;
+  }
+
+  .metric-card {
+    min-height: 0;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .metric-card:hover {
+    transform: none;
+  }
+
+  .panel {
+    padding: 16px;
+    border: 1px solid #bbb;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .report-chart {
+    height: 220px;
+  }
+
+  .report-chart svg,
+  .recharts-responsive-container {
+    max-width: 100% !important;
+  }
+
+  .report-boundary {
+    background: #fff;
+    break-inside: avoid;
+  }
+
+  .report-note,
+  .chart-footnote {
+    color: #555;
+  }
+}

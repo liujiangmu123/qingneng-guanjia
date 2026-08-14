@@ -1,0 +1,40 @@
+<view class="page" a:if="{{vm}}">
+  <view class="card head-card">
+    <view class="row spread">
+      <view>
+        <text class="head-title">异常提醒</text>
+        <text class="muted small">当前场景：{{vm.name}}</text>
+      </view>
+      <view class="chip chip-plain" onTap="goScenario">
+        <text>切换场景 ›</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <text class="head-note">所有提醒均基于本宿舍历史基线的对比分析，只是"值得检查的线索"，需要人工复核确认；系统不识别具体电器，不推断人员是否在寝，不替代漏电保护器、空气开关等安全设施。</text>
+  </view>
+
+  <view class="card" a:for="{{vm.alerts}}" a:key="id">
+    <view class="row spread alert-top">
+      <view class="lv-badge {{item.levelClass}}">
+        <text>{{item.levelText}}</text>
+      </view>
+      <text class="muted small">{{item.time}}</text>
+    </view>
+    <text class="alert-title">{{item.title}}</text>
+    <text class="alert-body">{{item.body}}</text>
+    <view class="reason-box">
+      <text class="reason-label">可解释原因</text>
+      <text class="reason-text">{{item.reason}}</text>
+    </view>
+    <text a:if="{{item.needsReview}}" class="review-note">该提醒需人工复核，不构成安全结论。</text>
+    <view a:if="{{item.needsReview && !item.status}}" class="row alert-actions">
+      <view class="btn btn-ghost act-btn" data-id="{{item.id}}" onTap="onAck">标记已知悉</view>
+      <view class="btn btn-primary act-btn" data-id="{{item.id}}" onTap="onReview">申请人工复核</view>
+    </view>
+    <view a:if="{{item.status}}" class="chip {{item.status === 'review' ? 'chip-warn' : 'chip-pos'}} status-chip">
+      <text>{{item.statusText}}</text>
+    </view>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

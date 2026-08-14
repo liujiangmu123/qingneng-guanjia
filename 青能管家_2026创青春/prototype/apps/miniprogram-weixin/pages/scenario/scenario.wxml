@@ -1,0 +1,36 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <view class="intro-card">
+    <text class="intro-title">5 个标准演示场景</text>
+    <text class="intro-body">场景口径与 project-facts.json 的 demoScenarios 一致，全部为本地确定性仿真数据。切换后各页面将立即使用新场景数据，选择会保存在本机。</text>
+  </view>
+
+  <view
+    class="card scenario-card {{view.currentKey === item.key ? 'scenario-card-on' : ''}}"
+    wx:for="{{view.scenarios}}"
+    wx:key="key"
+    data-key="{{item.key}}"
+    bindtap="onSelect"
+  >
+    <view class="row">
+      <view class="flex-1">
+        <view class="row">
+          <text class="scenario-name">{{item.name}}</text>
+          <text class="tag tag-positive scenario-current" wx:if="{{view.currentKey === item.key}}">当前</text>
+        </view>
+        <text class="scenario-tagline">{{item.tagline}}</text>
+      </view>
+      <view class="scenario-radio {{view.currentKey === item.key ? 'scenario-radio-on' : ''}}">
+        <text class="scenario-radio-mark" wx:if="{{view.currentKey === item.key}}">✓</text>
+      </view>
+    </view>
+    <text class="scenario-message">{{item.message}}</text>
+    <view class="scenario-meta">
+      <text class="scenario-meta-item">今日 {{item.todayText}} kWh</text>
+      <text class="scenario-meta-item">基线 {{item.baselineText}} kWh</text>
+      <text class="scenario-meta-item">等级 {{item.grade}}</text>
+    </view>
+  </view>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家用户流程</title>
+  <desc id="desc">学生泳道从校园身份进入、查看用能、理解趋势、收到行动提示到获得改善反馈；宿管与后勤泳道配置规则活动、查看汇总趋势、复核异常线索并优化服务，全部围绕宿舍用能场景。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}
+    .a{fill:none;stroke:#18231F;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">用户流程｜学生少一步，服务近一步</text>
+    <text x="72" y="126" class="b" font-size="22">学生主线 + 宿管/后勤支撑线，全程只涉及宿舍用能场景，不做复杂仪表盘</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Student lane -->
+    <rect x="72" y="188" width="1456" height="404" rx="32" fill="#FFFDF8"/>
+    <rect x="72" y="188" width="120" height="404" rx="32" fill="#B7F34A"/>
+    <text x="132" y="266" text-anchor="middle" class="h" font-size="24">学生</text>
+    <text x="132" y="299" text-anchor="middle" class="h" font-size="24">主线</text>
+    <circle cx="132" cy="354" r="25" fill="#18231F"/>
+    <path d="M118 355h28M124 345h16M124 365h16" stroke="#B7F34A" stroke-width="4" stroke-linecap="round"/>
+
+    <g transform="translate(230 238)">
+      <g>
+        <circle cx="82" cy="34" r="25" fill="#18231F"/><text x="82" y="42" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">1</text>
+        <rect y="76" width="164" height="164" rx="24" fill="#F7F2E8" stroke="#D9D2C6" stroke-width="2"/>
+        <text x="82" y="118" text-anchor="middle" class="h" font-size="21">校园身份进入</text>
+        <text x="82" y="153" text-anchor="middle" class="b" font-size="16">授权绑定本宿舍</text>
+        <text x="82" y="181" text-anchor="middle" class="b" font-size="16">只看本人权限数据</text>
+        <rect x="29" y="202" width="106" height="24" rx="12" fill="#E8F7C8"/><text x="82" y="220" text-anchor="middle" fill="#2B6C55" font-size="13" font-weight="800">少一次注册</text>
+      </g>
+      <path d="M174 158h42m-14-12 14 12-14 12" class="a"/>
+      <g transform="translate(226)">
+        <circle cx="82" cy="34" r="25" fill="#18231F"/><text x="82" y="42" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">2</text>
+        <rect y="76" width="164" height="164" rx="24" fill="#F7F2E8" stroke="#D9D2C6" stroke-width="2"/>
+        <text x="82" y="118" text-anchor="middle" class="h" font-size="21">先看今日状态</text>
+        <text x="82" y="153" text-anchor="middle" class="b" font-size="16">今天用了多少</text>
+        <text x="82" y="181" text-anchor="middle" class="b" font-size="16">是否高于往常</text>
+        <path d="M31 216c25-6 32-24 57-16 25 9 30-14 50-8" fill="none" stroke="#B7F34A" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <path d="M400 158h42m-14-12 14 12-14 12" class="a"/>
+      <g transform="translate(452)">
+        <circle cx="82" cy="34" r="25" fill="#18231F"/><text x="82" y="42" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">3</text>
+        <rect y="76" width="164" height="164" rx="24" fill="#F7F2E8" stroke="#D9D2C6" stroke-width="2"/>
+        <text x="82" y="118" text-anchor="middle" class="h" font-size="21">理解趋势</text>
+        <text x="82" y="153" text-anchor="middle" class="b" font-size="16">周趋势 + 历史基线</text>
+        <text x="82" y="181" text-anchor="middle" class="b" font-size="16">用自然语言解释</text>
+        <rect x="28" y="202" width="108" height="24" rx="12" fill="#E5E0D5"/><text x="82" y="220" text-anchor="middle" class="b" font-size="13">不展示工程参数</text>
+      </g>
+      <path d="M626 158h42m-14-12 14 12-14 12" class="a"/>
+      <g transform="translate(678)">
+        <circle cx="82" cy="34" r="25" fill="#FF786A"/><text x="82" y="42" text-anchor="middle" fill="#18231F" font-size="21" font-weight="800">4</text>
+        <rect y="76" width="164" height="164" rx="24" fill="#FFE3DE" stroke="#FF786A" stroke-width="2"/>
+        <text x="82" y="118" text-anchor="middle" class="h" font-size="21">收到行动提示</text>
+        <text x="82" y="153" text-anchor="middle" fill="#8B3B35" font-size="16" font-weight="700">正常：继续保持</text>
+        <text x="82" y="181" text-anchor="middle" fill="#8B3B35" font-size="16" font-weight="700">偏离：检查长时设备</text>
+        <text x="82" y="216" text-anchor="middle" fill="#8B3B35" font-size="13" font-weight="800">不推断个人敏感行为</text>
+      </g>
+      <path d="M852 158h42m-14-12 14 12-14 12" class="a"/>
+      <g transform="translate(904)">
+        <circle cx="82" cy="34" r="25" fill="#18231F"/><text x="82" y="42" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">5</text>
+        <rect y="76" width="164" height="164" rx="24" fill="#B7F34A"/>
+        <text x="82" y="118" text-anchor="middle" class="h" font-size="21">获得改善反馈</text>
+        <text x="82" y="153" text-anchor="middle" fill="#18231F" font-size="16" font-weight="700">看见前后变化</text>
+        <text x="82" y="181" text-anchor="middle" fill="#18231F" font-size="16" font-weight="700">积分、等级、成长</text>
+        <text x="82" y="216" text-anchor="middle" fill="#18231F" font-size="13" font-weight="800">继续低碳任务</text>
+      </g>
+    </g>
+
+    <!-- School lane -->
+    <rect x="72" y="624" width="1456" height="190" rx="32" fill="#18231F"/>
+    <rect x="72" y="624" width="120" height="190" rx="32" fill="#314139"/>
+    <text x="132" y="696" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">宿管·后勤</text>
+    <text x="132" y="727" text-anchor="middle" fill="#F7F2E8" font-size="21" font-weight="800">支撑线</text>
+    <g transform="translate(236 660)">
+      <rect width="246" height="118" rx="22" fill="#314139"/><circle cx="30" cy="30" r="8" fill="#4C78E8"/>
+      <text x="50" y="37" fill="#F7F2E8" font-size="20" font-weight="800">配置规则与活动</text><text x="24" y="76" fill="#D8E0DB" font-size="16" font-weight="600">阈值、任务、积分规则</text>
+      <text x="24" y="101" fill="#D8E0DB" font-size="16" font-weight="600">按学校制度审核上线</text>
+      <path d="M260 59h50m-14-12 14 12-14 12" stroke="#4C78E8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(324)"><rect width="246" height="118" rx="22" fill="#314139"/><circle cx="30" cy="30" r="8" fill="#4C78E8"/><text x="50" y="37" fill="#F7F2E8" font-size="20" font-weight="800">查看汇总与趋势</text><text x="24" y="76" fill="#D8E0DB" font-size="16" font-weight="600">楼栋、楼层、活动效果</text><text x="24" y="101" fill="#D8E0DB" font-size="16" font-weight="600">默认聚合展示</text></g>
+      <path d="M584 59h50m-14-12 14 12-14 12" stroke="#4C78E8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(648)"><rect width="246" height="118" rx="22" fill="#FFE3DE"/><circle cx="30" cy="30" r="8" fill="#FF786A"/><text x="50" y="37" class="h" font-size="20">复核异常线索</text><text x="24" y="76" fill="#8B3B35" font-size="16" font-weight="700">授权人员按需查看</text><text x="24" y="101" fill="#8B3B35" font-size="16" font-weight="700">人工判断并留痕</text></g>
+      <path d="M908 59h50m-14-12 14 12-14 12" stroke="#4C78E8" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="translate(972)"><rect width="246" height="118" rx="22" fill="#314139"/><circle cx="30" cy="30" r="8" fill="#4C78E8"/><text x="50" y="37" fill="#F7F2E8" font-size="20" font-weight="800">优化下一轮服务</text><text x="24" y="76" fill="#D8E0DB" font-size="16" font-weight="600">调整反馈、活动与激励</text><text x="24" y="101" fill="#D8E0DB" font-size="16" font-weight="600">持续验证学生体验</text></g>
+    </g>
+    <text x="72" y="858" class="b" font-size="17">设计边界：平台提供用电安全辅助识别和风险提示，不替代漏电保护器、空气开关或人工安全处置。</text>
+  </g>
+</svg>

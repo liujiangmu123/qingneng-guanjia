@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家市场测算漏斗</title>
+  <desc id="desc">全国普通高校2,952所（教育部名单，截至2026年6月17日）为总体基数，甘肃49所为理论上限情景，三年基准情景第3年活跃19所；所有金额为价格假设下的模型测算，非官方市场规模。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">市场测算｜从全国基数到三年经营目标</text>
+    <text x="72" y="126" class="b" font-size="22">以学校为付费客户；TAM 与 SAM 为价格假设下的模型测算，非官方市场规模</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Funnel -->
+    <path d="M120 196h820L860 360H200Z" fill="#18231F"/>
+    <path d="M220 382h620L760 546H300Z" fill="#4C78E8"/>
+    <path d="M320 568h420L660 724H400Z" fill="#B7F34A"/>
+    <path d="m522 366 8 10 8-10M522 552l8 10 8-10" fill="none" stroke="#56665F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g text-anchor="middle">
+      <text x="530" y="244" fill="#F7F2E8" font-size="20" font-weight="800">TAM｜全国普通高校</text>
+      <text x="530" y="304" fill="#B7F34A" font-size="46" font-weight="800">2,952 所</text>
+      <text x="530" y="342" fill="#D8E0DB" font-size="16" font-weight="600">教育部《全国高等学校名单》· 截至 2026 年 6 月 17 日</text>
+      <text x="530" y="432" fill="#FFFDF8" font-size="19" font-weight="800">SAM｜甘肃省普通高校（理论上限情景）</text>
+      <text x="530" y="494" fill="#FFFDF8" font-size="42" font-weight="800">49 所</text>
+      <text x="530" y="530" fill="#DFE7FB" font-size="16" font-weight="600">49 × 8 万元/校/年 ≈ 392 万元/年</text>
+      <text x="530" y="616" class="h" font-size="19">SOM｜三年基准情景</text>
+      <text x="530" y="676" class="h" font-size="34">第 3 年活跃 19 所</text>
+    </g>
+
+    <rect x="250" y="744" width="560" height="52" rx="26" fill="#FFE3DE" stroke="#FF786A" stroke-width="2"/>
+    <text x="530" y="777" text-anchor="middle" fill="#8B3B35" font-size="18" font-weight="800">价格假设下的模型测算，非官方市场规模</text>
+
+    <!-- Assumptions panel -->
+    <g>
+      <rect x="1020" y="196" width="508" height="568" rx="30" fill="#FFFDF8"/>
+      <text x="1054" y="250" class="h" font-size="28">口径与假设</text>
+      <rect x="1054" y="274" width="440" height="2" fill="#D9D2C6"/>
+
+      <circle cx="1074" cy="310" r="18" fill="#18231F"/><text x="1074" y="317" text-anchor="middle" fill="#F7F2E8" font-size="15" font-weight="800">1</text>
+      <text x="1108" y="307" class="h" font-size="19">全国基数</text>
+      <text x="1108" y="336" class="b" font-size="16">普通高等学校共 2,952 所</text>
+      <text x="1108" y="362" class="b" font-size="16">教育部名单 · 截至 2026 年 6 月 17 日</text>
+
+      <circle cx="1074" cy="422" r="18" fill="#4C78E8"/><text x="1074" y="429" text-anchor="middle" fill="#FFFDF8" font-size="15" font-weight="800">2</text>
+      <text x="1108" y="419" class="h" font-size="19">价格假设</text>
+      <text x="1108" y="448" class="b" font-size="16">按 8 万元/校/年中性软件服务假设</text>
+      <text x="1108" y="474" class="b" font-size="16">TAM ≈ 2,952 × 8 万 ≈ 2.36 亿元/年</text>
+
+      <circle cx="1074" cy="534" r="18" fill="#B7F34A"/><text x="1074" y="541" text-anchor="middle" class="h" font-size="15">3</text>
+      <text x="1108" y="531" class="h" font-size="19">甘肃理论上限</text>
+      <text x="1108" y="560" class="b" font-size="16">49 所为上限情景，非可成交数量</text>
+      <text x="1108" y="586" class="b" font-size="16">须逐校核验分户数据、接口与预算</text>
+
+      <circle cx="1074" cy="646" r="18" fill="#FF786A"/><text x="1074" y="653" text-anchor="middle" class="h" font-size="15">4</text>
+      <text x="1108" y="643" class="h" font-size="19">三年经营目标</text>
+      <text x="1108" y="672" class="b" font-size="16">基准情景第 3 年活跃 19 所</text>
+      <text x="1108" y="698" class="b" font-size="16">属交付与销售计划，非市场份额</text>
+
+      <rect x="1054" y="716" width="440" height="34" rx="17" fill="#FFE3DE"/>
+      <text x="1078" y="739" fill="#8B3B35" font-size="14" font-weight="800">仅含软件与运营服务，不含表计与配电改造</text>
+    </g>
+
+    <text x="72" y="832" class="b" font-size="15">来源：教育部《全国高等学校名单》（截至2026年6月17日）；测算过程与敏感性分析详见商业计划书市场章节。</text>
+    <text x="72" y="862" fill="#18231F" font-size="17" font-weight="800">根据公开资料及项目假设测算</text>
+  </g>
+</svg>

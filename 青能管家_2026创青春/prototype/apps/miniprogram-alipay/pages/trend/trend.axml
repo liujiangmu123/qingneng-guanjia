@@ -1,0 +1,93 @@
+<view class="page" a:if="{{vm}}">
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">本周 7 天用电（kWh）</text>
+      <view class="chip chip-plain">
+        <text>{{vm.shortName}}场景</text>
+      </view>
+    </view>
+    <view class="bars">
+      <view class="bar-col" a:for="{{vm.weekBars}}" a:key="label">
+        <text class="bar-value">{{item.value}}</text>
+        <view class="bar {{item.cls}}" style="height: {{item.h}}rpx;"></view>
+        <text class="bar-label">{{item.label}}</text>
+      </view>
+    </view>
+    <text class="muted">{{vm.conclusion}}</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">本月趋势（周累计，kWh）</text>
+    </view>
+    <view class="mrow" a:for="{{vm.monthRows}}" a:key="label">
+      <text class="mrow-label">{{item.label}}</text>
+      <view class="track">
+        <view class="fill {{item.current ? '' : 'fill-base'}}" style="width: {{item.w}}%;"></view>
+      </view>
+      <text class="mrow-value">{{item.value}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">同比 / 环比</text>
+    </view>
+    <view class="row stat-row">
+      <view class="stat-box">
+        <text class="stat-label">环比上周</text>
+        <text class="stat-num {{vm.momUp ? 'txt-warn' : 'txt-pos'}}">{{vm.momText}}</text>
+        <text class="muted small">上周 {{vm.prevWeek}} → 本周 {{vm.weekTotal}}</text>
+      </view>
+      <view class="stat-gap"></view>
+      <view class="stat-box">
+        <text class="stat-label">同比去年同期</text>
+        <text class="stat-num {{vm.yoyUp ? 'txt-warn' : 'txt-pos'}}">{{vm.yoyText}}</text>
+        <text class="muted small">去年同期 {{vm.lastYearWeek}} kWh</text>
+      </view>
+    </view>
+    <text class="muted small">同比与环比均为确定性仿真口径，仅用于演示。</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">今日分时段构成</text>
+      <text class="muted small">合计 {{vm.today}} kWh</text>
+    </view>
+    <view class="stack">
+      <view class="seg" a:for="{{vm.categories}}" a:key="name" style="width: {{item.share}}%; background-color: {{item.color}};"></view>
+    </view>
+    <view class="legend-row" a:for="{{vm.categories}}" a:key="name">
+      <view class="row legend-left">
+        <view class="legend-dot" style="background-color: {{item.color}};"></view>
+        <view class="legend-main">
+          <text class="legend-name">{{item.name}}</text>
+          <text class="muted small">{{item.hint}}</text>
+        </view>
+      </view>
+      <text class="legend-value">{{item.value}} kWh · {{item.share}}%</text>
+    </view>
+    <view class="divider"></view>
+    <text class="muted small">时段构成来自分户电表时序数据，不做电器级识别。</text>
+  </view>
+
+  <view class="card carbon-card">
+    <view class="title-row">
+      <text class="card-title">碳排折算（教育性估算）</text>
+    </view>
+    <view class="row carbon-row">
+      <view class="carbon-box">
+        <text class="carbon-num">{{vm.carbon}}</text>
+        <text class="muted small">今日 kg CO₂</text>
+      </view>
+      <view class="stat-gap"></view>
+      <view class="carbon-box">
+        <text class="carbon-num">{{vm.weekCarbon}}</text>
+        <text class="muted small">本周 kg CO₂</text>
+      </view>
+    </view>
+    <text class="muted small">折算系数 {{vm.factor}} kgCO₂/kWh，{{vm.factorScope}}；不用于任何碳交易或核算结论。</text>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

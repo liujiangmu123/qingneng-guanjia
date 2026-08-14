@@ -1,0 +1,102 @@
+.mrow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18rpx;
+}
+
+.mrow-label {
+  width: 110rpx;
+  font-size: 24rpx;
+  color: #7C8B84;
+}
+
+.mrow-value {
+  width: 90rpx;
+  text-align: right;
+  font-size: 24rpx;
+  color: #1F2E28;
+}
+
+.stat-row {
+  align-items: stretch;
+  margin-bottom: 16rpx;
+}
+
+.stat-box {
+  flex: 1;
+  background: #F6FAF7;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-gap {
+  width: 20rpx;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #7C8B84;
+  margin-bottom: 8rpx;
+}
+
+.stat-num {
+  font-size: 44rpx;
+  font-weight: 700;
+  margin-bottom: 6rpx;
+}
+
+.txt-pos {
+  color: #167856;
+}
+
+.txt-warn {
+  color: #B4690E;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14rpx;
+}
+
+.legend-left {
+  flex: 1;
+}
+
+.legend-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.legend-name {
+  font-size: 26rpx;
+  color: #1F2E28;
+}
+
+.legend-value {
+  font-size: 24rpx;
+  color: #4B5D55;
+}
+
+.carbon-row {
+  margin-bottom: 16rpx;
+}
+
+.carbon-box {
+  flex: 1;
+  background: #F0F7F2;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.carbon-num {
+  font-size: 52rpx;
+  font-weight: 700;
+  color: #167856;
+}

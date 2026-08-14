@@ -1,0 +1,101 @@
+<view class="page" a:if="{{vm}}">
+  <view class="card points-card">
+    <view class="row spread">
+      <view>
+        <text class="points-tag">当前低碳积分</text>
+        <text class="points-num">{{vm.totalPoints}}</text>
+        <text class="points-caption">{{vm.grade}} · {{vm.gradeCaption}}</text>
+      </view>
+      <text class="points-ico">🌿</text>
+    </view>
+    <view class="track points-track">
+      <view class="fill points-fill" style="width: {{vm.gradePct}}%;"></view>
+    </view>
+    <text class="points-note">积分来自打卡、任务与基线改善，仅用于演示与教育激励，不代表真实权益。</text>
+  </view>
+
+  <view a:if="{{vm.improveBonus}}" class="card improve-card">
+    <text class="improve-title">🌱 改善奖励闭环</text>
+    <text class="improve-line">本周相对自身基线改善 {{vm.improveBonus.pct}}% → 获得 {{vm.improveBonus.points}} 低碳积分</text>
+    <text class="muted small">只与自身历史基线比较，不做个人道德化排名；结果为仿真口径。</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">每日低碳打卡</text>
+      <view class="chip chip-plain">
+        <text>已坚持 {{vm.challengeDays}} 天</text>
+      </view>
+    </view>
+    <view class="row spread">
+      <text class="muted">今日完成一次打卡，+{{vm.checkInPoints}} 积分</text>
+      <view a:if="{{!vm.checkedIn}}" class="btn btn-primary btn-sm" onTap="onCheckIn">立即打卡</view>
+      <view a:else class="btn btn-disabled btn-sm">今日已打卡</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">低碳任务</text>
+      <text class="muted small">每日可完成一次</text>
+    </view>
+    <view class="task-item" a:for="{{vm.tasks}}" a:key="id">
+      <view class="task-glyph">
+        <text>{{item.glyph}}</text>
+      </view>
+      <view class="task-main">
+        <text class="task-title">{{item.title}}</text>
+        <text class="muted small">{{item.description}} · +{{item.points}} 分</text>
+      </view>
+      <view a:if="{{!item.done}}" class="btn btn-ghost btn-sm" data-id="{{item.id}}" onTap="onTask">完成</view>
+      <view a:else class="btn btn-disabled btn-sm">已完成</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">积分明细</text>
+      <text class="muted small">最近记录</text>
+    </view>
+    <view class="ledger-row" a:for="{{vm.ledger}}" a:key="id">
+      <view class="ledger-main">
+        <text class="ledger-title">{{item.title}}</text>
+        <text class="muted small">{{item.time}}</text>
+      </view>
+      <text class="ledger-delta">+{{item.delta}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">匿名排行榜</text>
+      <text class="muted small">相对自身基线改善幅度</text>
+    </view>
+    <view class="board-row {{item.self ? 'board-self' : ''}}" a:for="{{vm.board}}" a:key="code">
+      <text class="board-rank">{{index + 1}}</text>
+      <text class="board-code">{{item.code}}</text>
+      <text class="board-imp {{item.up ? 'txt-pos' : 'txt-warn'}}">{{item.impText}}</text>
+    </view>
+    <view class="divider"></view>
+    <text class="muted small">同类型宿舍匿名代号展示，只比较各自相对基线的改善，不公开个人信息。</text>
+  </view>
+
+  <view class="card challenge-card">
+    <view class="title-row">
+      <text class="card-title">低碳挑战周</text>
+      <view class="chip {{vm.scenarioKey === 'challenge' ? 'chip-pos' : 'chip-plain'}}">
+        <text>{{vm.scenarioKey === 'challenge' ? '进行中' : '可参与'}}</text>
+      </view>
+    </view>
+    <text class="challenge-line">连续 {{vm.challengeTotal}} 天完成打卡与任意一项低碳任务，即可点亮挑战徽章。</text>
+    <view class="row challenge-progress-row">
+      <view class="track">
+        <view class="fill" style="width: {{vm.challengePct}}%;"></view>
+      </view>
+      <text class="challenge-days">{{vm.challengeDays}}/{{vm.challengeTotal}} 天</text>
+    </view>
+    <text class="muted small">活动以匿名、同类型宿舍和自身改善为原则，结果为仿真数据，不代表真实节能成效。</text>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="card brand-card">
+    <text class="brand-name">青能管家</text>
+    <text class="brand-line">基于校园用能数据的高校宿舍低碳生活服务平台</text>
+    <text class="brand-mode">B2B2C：学校购买服务，学生免费使用</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">数据声明</text>
+    </view>
+    <text class="para">本小程序为参赛演示原型，全部电量、基线、异常、积分、排行与活动数据均为确定性原型仿真数据，未接入任何学校真实能源管理系统；演示不代表真实试点、签约、营收或实测节能率。正式产品将采用数据适配层，按学校条件支持 API、数据库只读视图、文件交换或既有能源平台接口。</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">能力边界</text>
+    </view>
+    <view class="li-row" a:for="{{boundaries}}" a:key="*this">
+      <text class="li-dot">·</text>
+      <text class="li-text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">隐私与数据使用原则</text>
+    </view>
+    <view class="li-row" a:for="{{privacy}}" a:key="*this">
+      <text class="li-dot">·</text>
+      <text class="li-text">{{item}}</text>
+    </view>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

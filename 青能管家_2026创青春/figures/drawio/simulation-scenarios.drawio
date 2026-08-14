@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="simulation-scenarios" name="仿真场景">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0" background="#F7F2E8">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdrTitle" value="仿真场景｜一套数据，验证完整业务逻辑" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="36" width="1000" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="青能管家 · 2026创青春 · 数据口径见 project-facts.json" style="rounded=1;absoluteArcSize=1;arcSize=24;html=1;fillColor=#FFFDF8;strokeColor=#D9D2C6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#56665F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1148" y="14" width="380" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="simPill" value="原型仿真数据" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#18231F;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#F7F2E8;align=left;spacingLeft=44;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1266" y="52" width="262" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="simPillDot" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="68" width="12" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrSub" value="所有曲线与结果仅用于功能演示，不代表真实学校运行或已实现节能效果" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="94" width="980" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrRule" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="140" width="1456" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="176" width="456" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="c1Badge" value="1" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="92" y="196" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c1T" value="正常宿舍" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="144" y="202" width="220" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c1D" value="用能处于该宿舍历史合理区间" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="100" y="246" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c1AxisY" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="288" width="2" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c1AxisX" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="396" width="400" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c1Curve" value="" style="html=1;curved=1;endArrow=none;startArrow=none;strokeColor=#2B6C55;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="104" y="384" as="sourcePoint" />
+            <mxPoint x="496" y="322" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="196" y="378" />
+              <mxPoint x="288" y="356" />
+              <mxPoint x="384" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1Chip" value="状态：在合理区间" style="rounded=1;absoluteArcSize=1;arcSize=22;html=1;fillColor=#E8F7C8;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#2B6C55;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="100" y="410" width="170" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="552" y="176" width="456" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="c2Badge" value="2" style="ellipse;html=1;fillColor=#FF786A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="572" y="196" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2T" value="晚间持续高负荷" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="624" y="202" width="260" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c2D" value="晚间用能持续高于历史同时段基线" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="580" y="246" width="360" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c2AxisY" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="580" y="288" width="2" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c2AxisX" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="580" y="396" width="400" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c2Curve" value="" style="html=1;rounded=1;endArrow=none;startArrow=none;strokeColor=#FF786A;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="584" y="382" as="sourcePoint" />
+            <mxPoint x="976" y="306" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="676" y="370" />
+              <mxPoint x="748" y="354" />
+              <mxPoint x="766" y="306" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2Chip" value="建议检查长时间运行设备" style="rounded=1;absoluteArcSize=1;arcSize=22;html=1;fillColor=#FFE3DE;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="580" y="410" width="240" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1032" y="176" width="496" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="c3Badge" value="3" style="ellipse;html=1;fillColor=#FF786A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1052" y="196" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c3T" value="深夜异常持续负荷" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#F7F2E8;" vertex="1" parent="1">
+          <mxGeometry x="1104" y="202" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c3D" value="当前用能明显高于历史同时段基线" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#D8E0DB;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="246" width="360" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c3AxisY" value="" style="rounded=0;html=1;fillColor=#56665F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="288" width="2" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c3AxisX" value="" style="rounded=0;html=1;fillColor=#56665F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="396" width="440" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c3Curve" value="" style="html=1;rounded=1;endArrow=none;startArrow=none;strokeColor=#FF786A;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1064" y="383" as="sourcePoint" />
+            <mxPoint x="1496" y="372" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1192" y="383" />
+              <mxPoint x="1210" y="327" />
+              <mxPoint x="1376" y="327" />
+              <mxPoint x="1391" y="372" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3Chip" value="提示检查是否有长时间运行设备" style="rounded=1;absoluteArcSize=1;arcSize=22;html=1;fillColor=#FFE3DE;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="410" width="330" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="480" width="696" height="282" as="geometry" />
+        </mxCell>
+        <mxCell id="c4Badge" value="4" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="92" y="500" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c4T" value="节能改善" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="144" y="506" width="220" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c4D" value="本周相对自身合理基线改善，获得低碳积分" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="100" y="550" width="420" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c4Axis" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="110" y="706" width="620" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c4Base" value="" style="html=1;curved=1;endArrow=none;startArrow=none;strokeColor=#56665F;strokeWidth=4;opacity=55;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="632" as="sourcePoint" />
+            <mxPoint x="738" y="580" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="270" y="626" />
+              <mxPoint x="430" y="622" />
+              <mxPoint x="590" y="606" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4Improve" value="" style="html=1;curved=1;endArrow=none;startArrow=none;strokeColor=#B7F34A;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="672" as="sourcePoint" />
+            <mxPoint x="738" y="596" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="270" y="662" />
+              <mxPoint x="430" y="650" />
+              <mxPoint x="590" y="624" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4Dot1" value="" style="ellipse;html=1;fillColor=#56665F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="110" y="724" width="12" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="c4L1" value="基线周" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="128" y="718" width="70" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c4Dot2" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="210" y="724" width="12" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="c4L2" value="改善周" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="228" y="718" width="70" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c4Chip" value="积分与等级提升" style="rounded=1;absoluteArcSize=1;arcSize=24;html=1;fillColor=#E8F7C8;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontStyle=1;fontColor=#2B6C55;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="572" y="716" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="792" y="480" width="736" height="282" as="geometry" />
+        </mxCell>
+        <mxCell id="c5Badge" value="5" style="ellipse;html=1;fillColor=#18231F;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#B7F34A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="812" y="500" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c5T" value="低碳挑战周" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="864" y="506" width="240" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="c5D" value="以匿名、同类型宿舍和自身改善为原则展示活动效果" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="820" y="550" width="560" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#F7F2E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="824" y="600" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="m1T" value="活动发布" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="844" y="614" width="150" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="m1B" value="任务与公平规则" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="844" y="648" width="150" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#F7F2E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1087" y="600" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="m2T" value="学生参与" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="614" width="150" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="m2B" value="反馈与积分" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="1107" y="648" width="150" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="600" width="146" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="m3T" value="效果复盘" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#F7F2E8;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="614" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="m3B" value="汇总趋势" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#D8E0DB;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="648" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="eM12" value="" style="html=1;endArrow=blockThin;endFill=1;strokeColor=#18231F;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="m1" target="m2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eM23" value="" style="html=1;endArrow=blockThin;endFill=1;strokeColor=#18231F;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="m2" target="m3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="foot1" value="边界：仅基于用能序列描述偏离，不推断宿舍是否无人，不替代任何电气保护装置。" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="792" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="foot2" value="另：Web 原型内置数据质量异常演示（计量缺失与异常值处理），本图未展开。" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="822" width="900" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="foot3" value="原型仿真数据" style="text;html=1;align=right;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="792" width="328" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

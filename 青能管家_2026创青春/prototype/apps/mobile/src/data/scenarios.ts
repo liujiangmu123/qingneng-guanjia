@@ -1,0 +1,293 @@
+import type { Scenario, ScenarioKey } from '../types';
+
+/**
+ * 用电量 → 碳排放的教育性估算口径（甘肃省 2023 年电力平均二氧化碳排放因子）。
+ * 仅用于原型展示，不用于任何碳交易或核算结论。
+ */
+export const CARBON_FACTOR_KG_PER_KWH = 0.4471;
+export const CARBON_FACTOR_SCOPE = '甘肃省 2023 年电力平均二氧化碳排放因子';
+
+/** 5 个本地确定性仿真场景，口径与 project-facts.json 保持一致。 */
+export const SCENARIOS: Scenario[] = [
+  {
+    key: 'normal',
+    name: '正常宿舍',
+    shortName: '正常',
+    tagline: '用电处于自身历史合理区间',
+    today: 3.6,
+    baseline: 4.2,
+    delta: -14,
+    status: '运行正常',
+    tone: 'positive',
+    grade: 'A',
+    gradeCaption: '低碳达人',
+    points: 1260,
+    carbon: 1.61,
+    trend: [
+      { label: '00', value: 0.22 },
+      { label: '03', value: 0.38 },
+      { label: '06', value: 0.41 },
+      { label: '09', value: 0.54 },
+      { label: '12', value: 0.65 },
+      { label: '15', value: 0.58 },
+      { label: '18', value: 0.49 },
+      { label: '21', value: 0.33 },
+    ],
+    weekTrend: [
+      { label: '一', value: 4.1 },
+      { label: '二', value: 3.8 },
+      { label: '三', value: 3.6 },
+      { label: '四', value: 4.0 },
+      { label: '五', value: 3.5 },
+      { label: '六', value: 3.2 },
+      { label: '日', value: 3.6 },
+    ],
+    monthTrend: [
+      { label: '第1周', value: 27.8 },
+      { label: '第2周', value: 26.4 },
+      { label: '第3周', value: 25.9 },
+      { label: '本周', value: 25.0 },
+    ],
+    categories: [
+      { name: '深夜', value: 0.6, share: 17, color: '#4D9B79', hint: '00:00—06:00' },
+      { name: '早间', value: 0.5, share: 14, color: '#8EBA62', hint: '06:00—09:00' },
+      { name: '白天', value: 1.2, share: 33, color: '#E6B85C', hint: '09:00—18:00' },
+      { name: '晚间', value: 1.3, share: 36, color: '#92A8A0', hint: '18:00—24:00' },
+    ],
+    conclusion: '本周用电缓慢下降，晚间时段的变化最明显。',
+    reason: '最近 4 天均低于个人同类时段基线，且没有连续高负荷区间。',
+    suggestion: '保持离开宿舍前检查照明、风扇与电脑是否关闭。',
+    alertTime: '今天 21:40',
+    alertTitle: '今日用电运行平稳',
+    alertBody: '各时段均在仿真基线合理范围内，暂时不需要处理。',
+  },
+  {
+    key: 'evening-high',
+    name: '晚间持续高负荷',
+    shortName: '晚间高负荷',
+    tagline: '晚间用电持续高于自身历史基线',
+    today: 6.8,
+    baseline: 4.3,
+    delta: 58,
+    status: '需要关注',
+    tone: 'warning',
+    grade: 'C',
+    gradeCaption: '改善空间大',
+    points: 1088,
+    carbon: 3.04,
+    trend: [
+      { label: '00', value: 0.25 },
+      { label: '03', value: 0.42 },
+      { label: '06', value: 0.55 },
+      { label: '09', value: 0.78 },
+      { label: '12', value: 1.1 },
+      { label: '15', value: 1.42 },
+      { label: '18', value: 1.35 },
+      { label: '21', value: 0.93 },
+    ],
+    weekTrend: [
+      { label: '一', value: 4.2 },
+      { label: '二', value: 4.5 },
+      { label: '三', value: 4.8 },
+      { label: '四', value: 5.2 },
+      { label: '五', value: 5.8 },
+      { label: '六', value: 6.3 },
+      { label: '日', value: 6.8 },
+    ],
+    monthTrend: [
+      { label: '第1周', value: 27.1 },
+      { label: '第2周', value: 29.3 },
+      { label: '第3周', value: 32.8 },
+      { label: '本周', value: 37.6 },
+    ],
+    categories: [
+      { name: '深夜', value: 0.5, share: 7, color: '#D9854F', hint: '00:00—06:00' },
+      { name: '早间', value: 0.8, share: 12, color: '#E6B85C', hint: '06:00—09:00' },
+      { name: '白天', value: 1.5, share: 22, color: '#8EBA62', hint: '09:00—18:00' },
+      { name: '晚间', value: 4.0, share: 59, color: '#92A8A0', hint: '18:00—24:00，持续偏高' },
+    ],
+    conclusion: '近 3 天用电连续上升，晚间时段贡献了主要增量。',
+    reason: '18:00—24:00 的仿真用电持续高于自身基线，并非一次短暂波动。',
+    suggestion: '检查是否存在长时间运行设备，并在不影响正常需求的前提下调整。',
+    alertTime: '今天 20:35',
+    alertTitle: '晚间用电持续偏高',
+    alertBody: '仿真曲线连续 2 小时高于自身基线 40%，建议先自查并持续观察。',
+  },
+  {
+    key: 'late-night',
+    name: '深夜异常持续负荷',
+    shortName: '深夜异常',
+    tagline: '深夜用电未按自身历史规律回落',
+    today: 5.1,
+    baseline: 4.2,
+    delta: 21,
+    status: '需人工复核',
+    tone: 'warning',
+    grade: 'B',
+    gradeCaption: '节能进阶',
+    points: 1165,
+    carbon: 2.28,
+    trend: [
+      { label: '00', value: 0.2 },
+      { label: '03', value: 0.36 },
+      { label: '06', value: 0.43 },
+      { label: '09', value: 0.61 },
+      { label: '12', value: 0.72 },
+      { label: '15', value: 0.83 },
+      { label: '18', value: 1.02 },
+      { label: '21', value: 0.93 },
+    ],
+    weekTrend: [
+      { label: '一', value: 4.1 },
+      { label: '二', value: 4.0 },
+      { label: '三', value: 4.4 },
+      { label: '四', value: 4.5 },
+      { label: '五', value: 4.8 },
+      { label: '六', value: 5.0 },
+      { label: '日', value: 5.1 },
+    ],
+    monthTrend: [
+      { label: '第1周', value: 27.4 },
+      { label: '第2周', value: 28.0 },
+      { label: '第3周', value: 29.7 },
+      { label: '本周', value: 31.9 },
+    ],
+    categories: [
+      { name: '深夜', value: 1.8, share: 35, color: '#D9854F', hint: '00:00—06:00，未按历史规律回落' },
+      { name: '早间', value: 0.7, share: 14, color: '#4D9B79', hint: '06:00—09:00' },
+      { name: '白天', value: 1.2, share: 24, color: '#8EBA62', hint: '09:00—18:00' },
+      { name: '晚间', value: 1.4, share: 27, color: '#92A8A0', hint: '18:00—24:00' },
+    ],
+    conclusion: '总量只略有上升，但深夜持续负荷更值得优先检查。',
+    reason: '仿真数据在 00:00 后仍明显高于本宿舍历史同时段，系统不推断具体电器。',
+    suggestion: '检查是否存在长时间运行设备；确认属于正常需求时可标记为已知情况。',
+    alertTime: '今天 00:25',
+    alertTitle: '发现深夜持续负荷',
+    alertBody: '这是基于历史基线的仿真提示，只提供人工复核线索。',
+  },
+  {
+    key: 'improving',
+    name: '节能改善',
+    shortName: '改善',
+    tagline: '本周相对自身历史基线有所改善',
+    today: 2.7,
+    baseline: 4.2,
+    delta: -36,
+    status: '改善中',
+    tone: 'positive',
+    grade: 'A+',
+    gradeCaption: '低碳进步者',
+    points: 1428,
+    carbon: 1.21,
+    trend: [
+      { label: '00', value: 0.18 },
+      { label: '03', value: 0.25 },
+      { label: '06', value: 0.3 },
+      { label: '09', value: 0.42 },
+      { label: '12', value: 0.48 },
+      { label: '15', value: 0.45 },
+      { label: '18', value: 0.37 },
+      { label: '21', value: 0.25 },
+    ],
+    weekTrend: [
+      { label: '一', value: 3.8 },
+      { label: '二', value: 3.6 },
+      { label: '三', value: 3.3 },
+      { label: '四', value: 3.2 },
+      { label: '五', value: 3.0 },
+      { label: '六', value: 2.9 },
+      { label: '日', value: 2.7 },
+    ],
+    monthTrend: [
+      { label: '第1周', value: 26.8 },
+      { label: '第2周', value: 24.9 },
+      { label: '第3周', value: 23.2 },
+      { label: '本周', value: 21.5 },
+    ],
+    categories: [
+      { name: '深夜', value: 0.3, share: 11, color: '#8EBA62', hint: '00:00—06:00' },
+      { name: '早间', value: 0.4, share: 15, color: '#4D9B79', hint: '06:00—09:00' },
+      { name: '白天', value: 0.8, share: 30, color: '#E6B85C', hint: '09:00—18:00' },
+      { name: '晚间', value: 1.2, share: 44, color: '#92A8A0', hint: '18:00—24:00' },
+    ],
+    conclusion: '本周连续 6 天低于自身历史基线，改善趋势较稳定。',
+    reason: '多个时段都低于自身基线，不依赖单一异常低值，但仍不能证明因果关系。',
+    suggestion: '继续保持一个容易完成的节能行动，并观察后续一周趋势。',
+    alertTime: '今天 21:15',
+    alertTitle: '本周改善趋势已记录',
+    alertBody: '今日仿真值较自身基线低 36%，积分只用于演示。',
+  },
+  {
+    key: 'challenge',
+    name: '低碳挑战周',
+    shortName: '挑战周',
+    tagline: '以匿名、同类型宿舍和自身改善展示活动效果',
+    today: 3.0,
+    baseline: 4.2,
+    delta: -28,
+    status: '挑战进行中',
+    tone: 'positive',
+    grade: 'A',
+    gradeCaption: '挑战参与者',
+    points: 1375,
+    carbon: 1.34,
+    trend: [
+      { label: '00', value: 0.4 },
+      { label: '03', value: 0.3 },
+      { label: '06', value: 0.3 },
+      { label: '09', value: 0.3 },
+      { label: '12', value: 0.4 },
+      { label: '15', value: 0.6 },
+      { label: '18', value: 0.4 },
+      { label: '21', value: 0.3 },
+    ],
+    weekTrend: [
+      { label: '一', value: 4.2 },
+      { label: '二', value: 4.0 },
+      { label: '三', value: 3.8 },
+      { label: '四', value: 3.6 },
+      { label: '五', value: 3.4 },
+      { label: '六', value: 3.2 },
+      { label: '日', value: 3.0 },
+    ],
+    monthTrend: [
+      { label: '第1周', value: 27.5 },
+      { label: '第2周', value: 25.8 },
+      { label: '第3周', value: 24.1 },
+      { label: '本周', value: 22.2 },
+    ],
+    categories: [
+      { name: '深夜', value: 0.4, share: 13, color: '#E6B85C', hint: '00:00—06:00' },
+      { name: '早间', value: 0.5, share: 17, color: '#92A8A0', hint: '06:00—09:00' },
+      { name: '白天', value: 0.9, share: 30, color: '#8EBA62', hint: '09:00—18:00' },
+      { name: '晚间', value: 1.2, share: 40, color: '#4D9B79', hint: '18:00—24:00' },
+    ],
+    conclusion: '挑战周用电持续改善，活动数据仍需以固定基线和完整样本复核。',
+    reason: '仅与本宿舍历史基线及同类型匿名宿舍比较，不使用个人排名。',
+    suggestion: '完成今天的低碳行动，并在活动结束后查看完整周期结果。',
+    alertTime: '今天 21:10',
+    alertTitle: '低碳挑战周进度更新',
+    alertBody: '当前仿真活动期低于基线 28%，该结果不代表真实节能成效。',
+  },
+];
+
+export function getScenario(key: ScenarioKey): Scenario {
+  return SCENARIOS.find((item) => item.key === key) ?? SCENARIOS[0];
+}
+
+/**
+ * 下拉刷新时对“今日曲线”的尾点做轻微扰动（factor 为尾点乘数），
+ * 仅影响展示曲线，不改变今日总量、基线与结论口径。
+ */
+export function withTrendTailFactor(scenario: Scenario, factor: number | undefined): Scenario {
+  if (!factor || factor === 1) {
+    return scenario;
+  }
+  const lastIndex = scenario.trend.length - 1;
+  const trend = scenario.trend.map((point, index) =>
+    index === lastIndex
+      ? { ...point, value: Math.max(0.05, Math.round(point.value * factor * 100) / 100) }
+      : point,
+  );
+  return { ...scenario, trend };
+}

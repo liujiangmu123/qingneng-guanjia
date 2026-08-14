@@ -1,0 +1,51 @@
+.brand-card {
+  background: linear-gradient(135deg, #10593F, #167856);
+  color: #FFFFFF;
+}
+
+.brand-name {
+  display: block;
+  font-size: 44rpx;
+  font-weight: 700;
+  margin-bottom: 10rpx;
+}
+
+.brand-line {
+  display: block;
+  font-size: 26rpx;
+  opacity: 0.92;
+  margin-bottom: 6rpx;
+}
+
+.brand-mode {
+  display: block;
+  font-size: 22rpx;
+  opacity: 0.8;
+}
+
+.para {
+  display: block;
+  font-size: 26rpx;
+  color: #4B5D55;
+  line-height: 1.8;
+}
+
+.li-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 14rpx;
+}
+
+.li-dot {
+  width: 32rpx;
+  font-size: 30rpx;
+  color: #167856;
+  font-weight: 700;
+}
+
+.li-text {
+  flex: 1;
+  font-size: 25rpx;
+  color: #4B5D55;
+  line-height: 1.7;
+}

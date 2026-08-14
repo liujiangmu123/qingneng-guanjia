@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="logo-lockup" name="横版组合标志">
+    <mxGraphModel dx="1200" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="420" math="0" shadow="0" background="#F7F2E8">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="note" value="青能管家 · 2026创青春 · 数据口径见 project-facts.json" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFFDF8;strokeColor=#D9D2C6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="24" y="12" width="460" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bgCard" value="" style="rounded=1;absoluteArcSize=1;arcSize=80;html=1;fillColor=#F7F2E8;strokeColor=#E5E0D5;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="0" y="52" width="1200" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="markSquare" value="" style="rounded=1;absoluteArcSize=1;arcSize=120;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="58" y="96" width="272" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="window" value="" style="rounded=1;absoluteArcSize=1;arcSize=32;html=1;fillColor=#F7F2E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="130" y="172" width="128" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="mullionV" value="" style="rounded=0;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="189" y="172" width="10" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="mullionH" value="" style="rounded=0;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="130" y="207" width="128" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="trend" value="" style="html=1;curved=1;endArrow=none;startArrow=none;strokeColor=#B7F34A;strokeWidth=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="136" y="256" as="sourcePoint" />
+            <mxPoint x="247" y="241" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="179" y="239" />
+              <mxPoint x="218" y="259" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="node1" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="129" y="249" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="node2" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="172" y="232" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="node3" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="211" y="252" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="nodeBig" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="236" y="230" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="plusV" value="" style="rounded=1;absoluteArcSize=1;arcSize=8;html=1;fillColor=#FF786A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="272" y="131" width="8" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="plusH" value="" style="rounded=1;absoluteArcSize=1;arcSize=8;html=1;fillColor=#FF786A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="266" y="137" width="20" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="brandName" value="青能管家" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=88;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="380" y="120" width="580" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="underline" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="392" y="256" width="70" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="tagline" value="校园用能数据 · 青年低碳生活服务" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=26;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="386" y="284" width="680" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

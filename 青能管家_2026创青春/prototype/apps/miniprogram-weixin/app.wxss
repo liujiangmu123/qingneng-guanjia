@@ -1,0 +1,128 @@
+/* 青能管家 · 全局样式（绿色青年科技风） */
+page {
+  background: #F3F6F2;
+  color: #1F2A26;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.page-wrap {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24rpx 28rpx 56rpx;
+}
+
+/* 卡片 */
+.card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  box-sizing: border-box;
+  box-shadow: 0 6rpx 24rpx rgba(18, 58, 46, 0.05);
+}
+.card + .card {
+  margin-top: 20rpx;
+}
+
+/* 区块标题 */
+.section-head {
+  margin: 36rpx 6rpx 18rpx;
+}
+.section-eyebrow {
+  display: block;
+  font-size: 20rpx;
+  color: #167856;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+.section-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #123A2E;
+  margin-top: 4rpx;
+}
+
+/* 标签 */
+.tag {
+  display: inline-block;
+  padding: 4rpx 18rpx;
+  border-radius: 999rpx;
+  font-size: 20rpx;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.tag-positive {
+  background: #E7F2EC;
+  color: #167856;
+}
+.tag-warning {
+  background: #FBF1E8;
+  color: #C25E2E;
+}
+.tag-calm {
+  background: #EAF1F7;
+  color: #3F729E;
+}
+.tag-neutral {
+  background: #EFF2F0;
+  color: #5F6F68;
+}
+
+/* 按钮（view 实现，避免原生 button 默认样式） */
+.btn {
+  display: inline-block;
+  padding: 16rpx 34rpx;
+  border-radius: 18rpx;
+  font-size: 26rpx;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.5;
+}
+.btn-primary {
+  background: #167856;
+  color: #FFFFFF;
+}
+.btn-ghost {
+  background: #EFF5F1;
+  color: #167856;
+}
+.btn-disabled {
+  background: #E3E9E5;
+  color: #9AA7A1;
+}
+.btn-hover {
+  opacity: 0.82;
+}
+
+/* 通用排版 */
+.row {
+  display: flex;
+  align-items: center;
+}
+.flex-1 {
+  flex: 1;
+}
+.muted {
+  color: #5F6F68;
+  font-size: 24rpx;
+}
+.subtle {
+  color: #8A968F;
+  font-size: 22rpx;
+}
+.divider {
+  height: 2rpx;
+  background: #EDF1EE;
+  margin: 22rpx 0;
+}
+
+/* 数据页底部声明 */
+.sim-footer {
+  margin-top: 40rpx;
+  padding-bottom: 12rpx;
+  text-align: center;
+  color: #9AA7A1;
+  font-size: 20rpx;
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家高校宿舍低碳生活主视觉</title>
+  <desc id="desc">高校宿舍窗格与绿色数据轨迹相连，两名青年通过手机理解用能，窗内呈现阅读、随手关灯、自然晾晒和绿色植物等低碳生活。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .line{fill:none;stroke:#18231F;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <circle cx="1444" cy="82" r="184" fill="#E9E3D8"/>
+  <circle cx="145" cy="800" r="250" fill="#EFE9DE"/>
+  <path d="M0 758c188-55 362-49 524 17 188 76 381 70 572 10 185-58 329-56 504-10v125H0Z" fill="#E1DBD0"/>
+  <g class="cn">
+    <rect x="72" y="66" width="190" height="44" rx="22" fill="#18231F"/>
+    <circle cx="98" cy="88" r="8" fill="#B7F34A"/>
+    <text x="120" y="97" fill="#F7F2E8" font-size="20" font-weight="700" letter-spacing="2">青年低碳新场景</text>
+    <text x="72" y="212" fill="#18231F" font-size="72" font-weight="800">让校园用能数据</text>
+    <text x="72" y="304" fill="#18231F" font-size="72" font-weight="800">走进青年日常</text>
+    <rect x="76" y="340" width="88" height="12" rx="6" fill="#B7F34A"/>
+    <text x="72" y="410" fill="#56665F" font-size="30" font-weight="600">看得见 · 看得懂 · 愿参与</text>
+  </g>
+  <g transform="translate(690 112)">
+    <path d="M110 96 398 0l288 96v626H110Z" fill="#18231F"/>
+    <path d="M86 96h624" stroke="#18231F" stroke-width="26" stroke-linecap="round"/>
+    <g>
+      <rect x="150" y="136" width="216" height="150" rx="20" fill="#F7F2E8"/>
+      <rect x="430" y="136" width="216" height="150" rx="20" fill="#DED8CC"/>
+      <rect x="150" y="326" width="216" height="150" rx="20" fill="#DED8CC"/>
+      <rect x="430" y="326" width="216" height="150" rx="20" fill="#F7F2E8"/>
+      <rect x="150" y="516" width="216" height="150" rx="20" fill="#F7F2E8"/>
+      <rect x="430" y="516" width="216" height="150" rx="20" fill="#DED8CC"/>
+    </g>
+    <g stroke="#18231F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="238" cy="188" r="20" fill="#FFB59B" stroke="none"/>
+      <path d="M210 224c17-16 46-16 63 0v38h-63Z" fill="#2B6C55" stroke="none"/>
+      <path d="m196 225 37 13 37-13v34l-37 13-37-13Z" fill="#B7F34A" stroke="none"/>
+      <path d="M496 211h44l-9-38h-26Z" fill="none"/>
+      <path d="M518 211v38M499 249h38" fill="none"/>
+      <circle cx="583" cy="193" r="20" fill="#FFB59B" stroke="none"/>
+      <path d="M555 229c17-15 43-15 60 0v38h-60Z" fill="#F7F2E8" stroke="none"/>
+      <path d="m555 229-28-17" fill="none" stroke="#FF786A"/>
+      <circle cx="525" cy="210" r="8" fill="#FF786A" stroke="none"/>
+      <path d="M180 440h156" fill="none"/>
+      <path d="M230 366h44l8 74h-60Z" fill="#B7F34A" stroke="none"/>
+      <rect x="237" y="348" width="30" height="20" fill="#18231F" stroke="none"/>
+      <circle cx="310" cy="385" r="20" fill="#FFB59B" stroke="none"/>
+      <path d="M282 420c17-15 43-15 60 0v20h-60Z" fill="#2B6C55" stroke="none"/>
+      <path d="M466 455h146" fill="none"/>
+      <circle cx="497" cy="376" r="19" fill="#FFB59B" stroke="none"/>
+      <circle cx="579" cy="376" r="19" fill="#FFB59B" stroke="none"/>
+      <path d="M471 413c16-14 38-14 54 0v42h-54ZM553 413c16-14 38-14 54 0v42h-54Z" fill="#2B6C55" stroke="none"/>
+      <rect x="519" y="401" width="38" height="53" rx="5" fill="#18231F" stroke="none"/>
+      <path d="m526 439 8-12 7 7 9-21" fill="none" stroke="#B7F34A" stroke-width="5"/>
+      <path d="M175 638h166" fill="none"/>
+      <path d="M269 634c0-38 18-67 51-86M278 605c-29 0-46-16-50-40 28-3 48 13 50 40ZM298 579c-2-26 12-44 35-50 6 25-5 44-35 50Z" fill="#2B6C55" stroke="#2B6C55" stroke-width="5"/>
+      <path d="M262 633h72l-10 29h-52Z" fill="#FF786A" stroke="none"/>
+      <path d="M462 554h158M474 628h134" fill="none"/>
+      <path d="m482 554 17 20 18-20 18 20 18-20 18 20 18-20" fill="none" stroke="#B7F34A"/>
+      <path d="M492 590h36v38h-36ZM551 586h37v42h-37Z" fill="#F7F2E8" stroke="none"/>
+    </g>
+    <rect x="360" y="608" width="76" height="114" rx="38" fill="#F7F2E8"/>
+  </g>
+  <path d="M455 544c76-32 116-103 193-85 86 20 96 112 195 86 92-24 100-124 191-100 75 20 83 97 170 85 80-11 100-76 174-77 68 0 104 43 149 40" fill="none" stroke="#B7F34A" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#B7F34A" stroke="#18231F" stroke-width="7">
+    <circle cx="455" cy="544" r="16"/><circle cx="648" cy="459" r="16"/><circle cx="843" cy="545" r="16"/>
+    <circle cx="1034" cy="445" r="16"/><circle cx="1204" cy="530" r="16"/><circle cx="1378" cy="453" r="16"/><circle cx="1527" cy="493" r="16"/>
+  </g>
+  <path d="m1517 473 28 20-30 16" class="line"/>
+  <g transform="translate(128 486)">
+    <circle cx="124" cy="67" r="47" fill="#FFB59B"/>
+    <path d="M81 64c4-49 82-64 99-9-27-13-47-18-85 4Z" fill="#18231F"/>
+    <path d="M69 140c29-29 84-32 115 0l34 200H32Z" fill="#18231F"/>
+    <path d="M84 144c25-17 64-17 90 0l-13 72H99Z" fill="#2B6C55"/>
+    <path d="m86 226-61 62M167 224l65 51M66 340l-25 77M184 340l27 77M28 417h56M184 417h55" class="line"/>
+    <rect x="209" y="225" width="70" height="116" rx="14" fill="#F7F2E8" stroke="#18231F" stroke-width="8" transform="rotate(8 244 283)"/>
+    <path d="m222 300 12-18 12 8 16-31" fill="none" stroke="#B7F34A" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(431 596)">
+    <circle cx="84" cy="38" r="36" fill="#FFB59B"/>
+    <path d="M51 38C50 0 111-8 122 30c-25-6-42-4-71 8Z" fill="#18231F"/>
+    <path d="M38 94c24-23 68-24 92 0l24 164H14Z" fill="#FF786A"/>
+    <path d="m44 118-63 77M125 118l58 72M38 258l-18 62M129 258l18 62M5 320h49M124 320h48" class="line"/>
+    <path d="M-13 190h55l21 38H2Z" fill="#B7F34A" stroke="#18231F" stroke-width="7"/>
+  </g>
+  <g class="cn" transform="translate(72 847)">
+    <circle cx="8" cy="-8" r="7" fill="#B7F34A"/>
+    <text x="28" y="0" fill="#56665F" font-size="20" font-weight="600">存量数据复用 · 学生友好反馈 · 校园绿色激励</text>
+  </g>
+</svg>

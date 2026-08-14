@@ -1,0 +1,73 @@
+<view class="page-wrap">
+
+  <!-- 头部 -->
+  <view class="about-hero">
+    <view class="about-logo">
+      <text class="about-logo-glyph">青</text>
+    </view>
+    <text class="about-name">青能管家</text>
+    <text class="about-tagline">青春低碳 · 能源助手 · 参赛演示原型</text>
+    <text class="about-oneliner">复用高校已有的宿舍分户用能数据，把后台计量转化为学生看得懂、愿参与、能改善的低碳生活服务。</text>
+  </view>
+
+  <!-- 数据来源 -->
+  <view class="section-head">
+    <text class="section-eyebrow">数据来源</text>
+    <text class="section-title">演示数据从哪里来</text>
+  </view>
+  <view class="card">
+    <text class="about-text">本小程序内的电量、基线、异常、积分与活动数据全部为本地确定性仿真数据，用于业务逻辑和产品功能验证；未接入任何学校真实能源管理系统，也没有任何网络请求。实际部署阶段将根据学校既有分户计量系统的数据条件进行接口适配。</text>
+  </view>
+
+  <!-- 能力边界 -->
+  <view class="section-head">
+    <text class="section-eyebrow">能力边界</text>
+    <text class="section-title">我们不做什么</text>
+  </view>
+  <view class="card">
+    <view class="bullet-row" wx:for="{{boundaries}}" wx:key="*this">
+      <text class="bullet-mark">—</text>
+      <text class="bullet-text flex-1">{{item}}</text>
+    </view>
+  </view>
+
+  <!-- 隐私原则 -->
+  <view class="section-head">
+    <text class="section-eyebrow">隐私保护</text>
+    <text class="section-title">隐私六原则</text>
+  </view>
+  <view class="card">
+    <view class="privacy-row" wx:for="{{privacy}}" wx:key="name">
+      <text class="privacy-name">{{item.name}}</text>
+      <text class="privacy-summary flex-1">{{item.summary}}</text>
+    </view>
+  </view>
+
+  <!-- 碳排口径 -->
+  <view class="section-head">
+    <text class="section-eyebrow">估算口径</text>
+    <text class="section-title">碳排放怎么折算</text>
+  </view>
+  <view class="card">
+    <view class="factor-row">
+      <text class="factor-value">{{carbonFactor}}</text>
+      <text class="factor-unit">kgCO₂/kWh</text>
+    </view>
+    <text class="about-text">{{carbonScope}}，来源于生态环境部、国家统计局发布的 2023 年电力二氧化碳排放因子公告。仅用于用电量到碳排放量的教育性估算展示，不用于任何碳交易或核算结论。</text>
+  </view>
+
+  <!-- 部署承诺 -->
+  <view class="section-head">
+    <text class="section-eyebrow">部署承诺</text>
+    <text class="section-title">正式部署时怎么做</text>
+  </view>
+  <view class="card">
+    <view class="bullet-row" wx:for="{{deployment}}" wx:key="*this">
+      <text class="bullet-mark">—</text>
+      <text class="bullet-text flex-1">{{item}}</text>
+    </view>
+  </view>
+
+  <text class="about-version">2026 年“创青春”甘肃省青年创新创业大赛参赛项目 · 演示版本 0.2.0</text>
+  <view class="sim-footer">{{notice}}</view>
+</view>

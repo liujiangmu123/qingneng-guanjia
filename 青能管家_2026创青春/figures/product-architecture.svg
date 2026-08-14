@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家产品架构</title>
+  <desc id="desc">宿舍既有计量数据经数据适配层的API、文件交换与数据库只读视图进入时序分析与可解释规则，形成学生端趋势、提醒、建议、积分反馈和学校端统计、复核、活动评价闭环，隐私与权限治理贯穿全链路。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}
+    .a{fill:none;stroke:#18231F;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="82" class="h" font-size="46">产品架构｜复用数据，不重复造表</text>
+    <text x="72" y="124" class="b" font-size="22">目标产品架构 · 实际部署按高校既有计量系统的数据开放条件完成适配</text>
+    <rect x="72" y="150" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Data sources -->
+    <rect x="72" y="184" width="108" height="34" rx="17" fill="#18231F"/>
+    <text x="91" y="208" fill="#F7F2E8" font-size="18" font-weight="800">01 数据源</text>
+    <g transform="translate(210 174)">
+      <g><rect width="246" height="92" rx="20" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/><circle cx="40" cy="46" r="20" fill="#E5E0D5"/><text x="74" y="42" class="h" font-size="21">分户智能电表</text><text x="74" y="67" class="b" font-size="16">既有计量数据</text></g>
+      <g transform="translate(262)"><rect width="246" height="92" rx="20" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/><circle cx="40" cy="46" r="20" fill="#E5E0D5"/><text x="74" y="42" class="h" font-size="21">集中抄表系统</text><text x="74" y="67" class="b" font-size="16">宿舍 / 楼栋维度</text></g>
+      <g transform="translate(524)"><rect width="246" height="92" rx="20" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/><circle cx="40" cy="46" r="20" fill="#E5E0D5"/><text x="74" y="42" class="h" font-size="21">校园能源平台</text><text x="74" y="67" class="b" font-size="16">按校开放条件</text></g>
+      <g transform="translate(786)"><rect width="246" height="92" rx="20" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/><circle cx="40" cy="46" r="20" fill="#E5E0D5"/><text x="74" y="42" class="h" font-size="21">数据文件</text><text x="74" y="67" class="b" font-size="16">定时 / 批量交换</text></g>
+    </g>
+    <path d="M728 274v25m-11-10 11 11 11-11" class="a"/>
+
+    <!-- Adapter -->
+    <rect x="72" y="314" width="108" height="34" rx="17" fill="#18231F"/>
+    <text x="91" y="338" fill="#F7F2E8" font-size="18" font-weight="800">02 适配层</text>
+    <rect x="210" y="304" width="1032" height="92" rx="22" fill="#18231F"/>
+    <g fill="#F7F2E8" font-size="18" font-weight="700">
+      <text x="252" y="358">API / 文件交换 / 只读视图</text>
+      <text x="524" y="358">字段映射与单位统一</text>
+      <text x="786" y="358">缺失、异常值校验</text>
+    </g>
+    <rect x="1001" y="326" width="215" height="48" rx="14" fill="#B7F34A"/>
+    <text x="1025" y="357" fill="#18231F" font-size="18" font-weight="800">宿舍时序数据标准层</text>
+    <rect x="1268" y="304" width="260" height="92" rx="22" fill="#FFE3DE" stroke="#FF786A" stroke-width="2"/>
+    <text x="1290" y="340" class="h" font-size="17">部署事实边界</text>
+    <text x="1290" y="368" fill="#8B3B35" font-size="16" font-weight="700">当前未宣称接入真实学校接口</text>
+    <path d="M728 404v25m-11-10 11 11 11-11" class="a"/>
+
+    <!-- Core -->
+    <rect x="72" y="444" width="108" height="34" rx="17" fill="#18231F"/>
+    <text x="91" y="468" fill="#F7F2E8" font-size="18" font-weight="800">03 服务核</text>
+    <rect x="210" y="434" width="1032" height="146" rx="24" fill="#E5E0D5"/>
+    <g transform="translate(232 455)">
+      <g><rect width="184" height="104" rx="18" fill="#FFFDF8"/><circle cx="28" cy="30" r="8" fill="#B7F34A"/><text x="46" y="37" class="h" font-size="18">时序整理</text><text x="20" y="70" class="b" font-size="15">日 / 周 / 月趋势</text><text x="20" y="91" class="b" font-size="15">时间粒度对齐</text></g>
+      <g transform="translate(200)"><rect width="184" height="104" rx="18" fill="#FFFDF8"/><circle cx="28" cy="30" r="8" fill="#B7F34A"/><text x="46" y="37" class="h" font-size="18">动态基线</text><text x="20" y="70" class="b" font-size="15">自身历史为主</text><text x="20" y="91" class="b" font-size="15">同类型宿舍参考</text></g>
+      <g transform="translate(400)"><rect width="184" height="104" rx="18" fill="#FFFDF8"/><circle cx="28" cy="30" r="8" fill="#FF786A"/><text x="46" y="37" class="h" font-size="18">可解释规则</text><text x="20" y="70" class="b" font-size="15">持续高负荷</text><text x="20" y="91" class="b" font-size="15">时段 / 历史偏离</text></g>
+      <g transform="translate(600)"><rect width="184" height="104" rx="18" fill="#FFFDF8"/><circle cx="28" cy="30" r="8" fill="#B7F34A"/><text x="46" y="37" class="h" font-size="18">反馈引擎</text><text x="20" y="70" class="b" font-size="15">提醒 / 建议</text><text x="20" y="91" class="b" font-size="15">改善评价</text></g>
+      <g transform="translate(800)"><rect width="184" height="104" rx="18" fill="#FFFDF8"/><circle cx="28" cy="30" r="8" fill="#B7F34A"/><text x="46" y="37" class="h" font-size="18">激励引擎</text><text x="20" y="70" class="b" font-size="15">积分 / 等级</text><text x="20" y="91" class="b" font-size="15">任务 / 活动</text></g>
+    </g>
+    <rect x="1268" y="434" width="260" height="146" rx="22" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+    <text x="1290" y="470" class="h" font-size="18">治理贯穿全链路</text>
+    <text x="1290" y="503" class="b" font-size="16">最小数据使用</text><text x="1290" y="530" class="b" font-size="16">身份 / 权限 / 审计</text><text x="1290" y="557" class="b" font-size="16">事件留痕与人工复核</text>
+    <path d="M728 589v24m-11-10 11 11 11-11" class="a"/>
+
+    <!-- Experiences -->
+    <rect x="72" y="628" width="108" height="34" rx="17" fill="#18231F"/>
+    <text x="91" y="652" fill="#F7F2E8" font-size="18" font-weight="800">04 双端</text>
+    <rect x="210" y="618" width="500" height="154" rx="24" fill="#B7F34A"/>
+    <text x="244" y="662" class="h" font-size="26">学生端｜低碳生活服务</text>
+    <text x="244" y="704" fill="#18231F" font-size="18" font-weight="700">今日用电 · 趋势 · 提醒 · 建议</text>
+    <text x="244" y="738" fill="#18231F" font-size="18" font-weight="700">积分 · 等级 · 任务 · 成长记录</text>
+    <rect x="742" y="618" width="500" height="154" rx="24" fill="#18231F"/>
+    <text x="776" y="662" fill="#F7F2E8" font-size="26" font-weight="800">学校端｜管理闭环</text>
+    <rect x="1100" y="634" width="108" height="32" rx="16" fill="#4C78E8"/>
+    <text x="1124" y="656" fill="#FFFDF8" font-size="15" font-weight="800">管理视角</text>
+    <text x="776" y="704" fill="#D8E0DB" font-size="18" font-weight="700">楼栋统计 · 异常线索复核 · 活动评价</text>
+    <text x="776" y="738" fill="#D8E0DB" font-size="18" font-weight="700">权限查看 · 事件留痕 · 人工复核</text>
+    <rect x="1268" y="618" width="260" height="154" rx="22" fill="#FFE3DE" stroke="#FF786A" stroke-width="2"/>
+    <text x="1290" y="655" class="h" font-size="18">安全表述边界</text>
+    <text x="1290" y="688" fill="#8B3B35" font-size="16" font-weight="700">仅提供风险提示与</text><text x="1290" y="714" fill="#8B3B35" font-size="16" font-weight="700">人工复核线索，不替代</text><text x="1290" y="740" fill="#8B3B35" font-size="16" font-weight="700">任何电气保护装置</text>
+    <text x="72" y="842" class="b" font-size="18">学生是直接用户，学校是主要付费客户；数据服务化，不把学生端做成电气仪表盘。</text>
+  </g>
+</svg>

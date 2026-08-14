@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家商业模式</title>
+  <desc id="desc">B2B2C模式：学校付费采购，学生免费使用；收入组合为单楼栋试点1.5万至3万元3个月、年度SaaS订阅基础费3万元加床位数乘4至8元每年（典型8万元每校每年）、接口与初始部署2万至8万元一次性，均为模型测算价格。</desc>
+  <style>.cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}.h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}</style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">商业模式｜学校购买服务，学生免费使用</text>
+    <text x="72" y="126" class="b" font-size="22">B2B2C：以软件服务与持续运营为主，不依赖学生个人订阅</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Main actors -->
+    <g transform="translate(72 204)">
+      <rect width="370" height="302" rx="30" fill="#FFFDF8"/>
+      <circle cx="56" cy="58" r="30" fill="#DFE7FB"/>
+      <path d="M40 68V47h32v21M35 68h42M47 55h5m8 0h5" fill="none" stroke="#18231F" stroke-width="4" stroke-linecap="round"/>
+      <text x="106" y="57" class="h" font-size="28">高校｜付费客户</text>
+      <text x="32" y="116" class="h" font-size="19">提供</text>
+      <text x="32" y="150" class="b" font-size="17">校内协调与合规边界</text>
+      <text x="32" y="180" class="b" font-size="17">既有计量系统开放条件</text>
+      <text x="32" y="210" class="b" font-size="17">低碳活动与权益规则</text>
+      <rect x="32" y="242" width="306" height="34" rx="17" fill="#DFE7FB"/>
+      <text x="52" y="266" fill="#18231F" font-size="15" font-weight="800">采购：部署、软件与运营服务</text>
+    </g>
+
+    <g transform="translate(615 204)">
+      <rect width="370" height="302" rx="30" fill="#18231F"/>
+      <circle cx="56" cy="58" r="30" fill="#B7F34A"/>
+      <path d="M42 48h28v23H42ZM56 48v23M42 59h28" fill="none" stroke="#18231F" stroke-width="4"/>
+      <text x="106" y="57" fill="#F7F2E8" font-size="28" font-weight="800">青能管家｜平台</text>
+      <text x="32" y="116" fill="#B7F34A" font-size="19" font-weight="800">交付</text>
+      <text x="32" y="150" fill="#D8E0DB" font-size="17" font-weight="600">数据适配与宿舍用能分析</text>
+      <text x="32" y="180" fill="#D8E0DB" font-size="17" font-weight="600">学生端与学校管理端</text>
+      <text x="32" y="210" fill="#D8E0DB" font-size="17" font-weight="600">活动工具、培训与持续运维</text>
+      <rect x="32" y="242" width="306" height="34" rx="17" fill="#314139"/>
+      <text x="52" y="266" fill="#F7F2E8" font-size="15" font-weight="800">价值：服务 + 教育 + 管理 + 改善</text>
+    </g>
+
+    <g transform="translate(1158 204)">
+      <rect width="370" height="302" rx="30" fill="#B7F34A"/>
+      <circle cx="56" cy="58" r="30" fill="#18231F"/>
+      <circle cx="56" cy="51" r="9" fill="#B7F34A"/><path d="M40 73c5-15 27-15 32 0" fill="none" stroke="#B7F34A" stroke-width="4" stroke-linecap="round"/>
+      <text x="106" y="57" class="h" font-size="28">学生｜直接用户</text>
+      <text x="32" y="116" class="h" font-size="19">获得</text>
+      <text x="32" y="150" fill="#18231F" font-size="17" font-weight="700">趋势、提醒与节能建议</text>
+      <text x="32" y="180" fill="#18231F" font-size="17" font-weight="700">积分、等级与低碳任务</text>
+      <text x="32" y="210" fill="#18231F" font-size="17" font-weight="700">可见的个人与宿舍改善</text>
+      <rect x="32" y="242" width="306" height="34" rx="17" fill="#18231F"/>
+      <text x="94" y="266" fill="#F7F2E8" font-size="15" font-weight="800">学生端免费使用</text>
+    </g>
+
+    <!-- Exchange arrows -->
+    <path d="M454 332h145m-18-14 18 14-18 14M997 332h145m-18-14 18 14-18 14" fill="none" stroke="#18231F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="526" y="302" text-anchor="middle" class="b" font-size="15">合同与服务费</text>
+    <text x="1069" y="302" text-anchor="middle" class="b" font-size="15">免费低碳服务</text>
+    <path d="M1142 402H997m18-14-18 14 18 14" fill="none" stroke="#2B6C55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1069" y="438" text-anchor="middle" class="b" font-size="15">参与与改善反馈</text>
+
+    <!-- Revenue -->
+    <rect x="72" y="548" width="920" height="222" rx="30" fill="#FFFDF8"/>
+    <text x="104" y="594" class="h" font-size="27">收入组合｜按学校条件模块化</text>
+    <g transform="translate(104 618)">
+      <rect width="264" height="136" rx="20" fill="#E5E0D5"/>
+      <text x="20" y="36" class="h" font-size="19">单楼栋试点</text>
+      <text x="20" y="64" class="b" font-size="15">3 个月概念验证与数据适配</text>
+      <text x="20" y="88" class="b" font-size="15">试点费可部分抵扣正式合同</text>
+      <text x="20" y="120" class="h" font-size="18">1.5 至 3 万元 / 3 个月</text>
+      <g transform="translate(284)">
+        <rect width="264" height="136" rx="20" fill="#B7F34A"/>
+        <text x="20" y="36" class="h" font-size="19">年度 SaaS 订阅</text>
+        <text x="20" y="64" fill="#18231F" font-size="15" font-weight="700">基础费 3 万元/年，含运维培训</text>
+        <text x="20" y="88" fill="#18231F" font-size="15" font-weight="700">＋ 床位数 × 4 至 8 元/年</text>
+        <text x="20" y="120" class="h" font-size="18">典型 8 万元 / 校 / 年</text>
+      </g>
+      <g transform="translate(568)">
+        <rect width="264" height="136" rx="20" fill="#18231F"/>
+        <text x="20" y="36" fill="#F7F2E8" font-size="19" font-weight="800">接口与初始部署</text>
+        <text x="20" y="64" fill="#D8E0DB" font-size="15" font-weight="600">对接既有计量系统与初始化</text>
+        <text x="20" y="88" fill="#D8E0DB" font-size="15" font-weight="600">按学校数据开放条件评估</text>
+        <text x="20" y="120" fill="#B7F34A" font-size="18" font-weight="800">2 至 8 万元 / 一次性</text>
+      </g>
+    </g>
+
+    <!-- Ecosystem -->
+    <rect x="1024" y="548" width="504" height="222" rx="30" fill="#FFE3DE"/>
+    <text x="1056" y="594" class="h" font-size="27">可选生态合作</text>
+    <text x="1056" y="638" fill="#8B3B35" font-size="17" font-weight="700">校园文创 · 打印额度 · 活动权益</text>
+    <text x="1056" y="674" fill="#8B3B35" font-size="17" font-weight="700">学校、服务单位与后续伙伴共同设计</text>
+    <rect x="1056" y="706" width="440" height="34" rx="17" fill="#FFFDF8"/>
+    <text x="1077" y="730" fill="#8B3B35" font-size="15" font-weight="800">当前不承诺已有商户或权益合作</text>
+
+    <text x="72" y="820" class="b" font-size="15">价格为项目商业模型测算，不代表已成交价格；实际报价取决于接口、部署范围与采购要求。</text>
+    <text x="72" y="850" fill="#18231F" font-size="17" font-weight="800">根据公开资料及项目假设测算</text>
+  </g>
+</svg>

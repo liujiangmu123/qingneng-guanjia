@@ -1,0 +1,118 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <!-- 积分主卡 -->
+  <view class="points-hero">
+    <view class="points-orb"></view>
+    <view class="row">
+      <view class="flex-1">
+        <text class="points-label">我的低碳积分</text>
+        <text class="points-value">{{view.totalPoints}}</text>
+      </view>
+      <view class="points-badge">
+        <text class="points-badge-glyph">星</text>
+      </view>
+    </view>
+    <text class="points-caption">原型积分不可兑换，不对应真实权益</text>
+  </view>
+
+  <!-- 挑战周 -->
+  <view class="card week-card">
+    <view class="row">
+      <view class="flex-1">
+        <text class="week-overline">校园低碳挑战周</text>
+        <text class="week-title">把低碳习惯坚持 7 天</text>
+      </view>
+      <text class="tag tag-positive">{{view.challengeDays}}/{{view.challengeTotalDays}} 天</text>
+    </view>
+    <view class="day-dots">
+      <view class="day-item" wx:for="{{view.days}}" wx:key="label">
+        <view class="day-circle {{item.done ? 'day-circle-done' : ''}}">
+          <text class="day-circle-text {{item.done ? 'day-circle-text-done' : ''}}">{{item.done ? '✓' : item.label}}</text>
+        </view>
+        <text class="day-label">{{item.label}}</text>
+      </view>
+    </view>
+    <view class="week-footer">
+      <text class="week-hint flex-1">{{view.checkedIn ? '今天已打卡，明天继续保持' : '今天完成任意节能行动即可打卡'}}</text>
+      <view
+        class="btn {{view.checkedIn ? 'btn-disabled' : 'btn-primary'}}"
+        hover-class="{{view.checkedIn ? '' : 'btn-hover'}}"
+        bindtap="onCheckIn"
+      >{{view.checkedIn ? '今日已打卡' : '今日打卡 +' + view.checkInPoints}}</view>
+    </view>
+  </view>
+
+  <!-- 分组切换 -->
+  <view class="seg">
+    <view class="seg-item {{tab === 'tasks' ? 'seg-item-on' : ''}}" data-tab="tasks" bindtap="switchView">
+      今日任务 {{view.doneCount}}/{{view.taskCount}}
+    </view>
+    <view class="seg-item {{tab === 'history' ? 'seg-item-on' : ''}}" data-tab="history" bindtap="switchView">
+      积分明细
+    </view>
+    <view class="seg-item {{tab === 'rank' ? 'seg-item-on' : ''}}" data-tab="rank" bindtap="switchView">
+      匿名排行
+    </view>
+  </view>
+
+  <!-- 今日任务 -->
+  <block wx:if="{{tab === 'tasks'}}">
+    <view
+      class="card task-card {{item.done ? 'task-card-done' : ''}}"
+      wx:for="{{view.tasks}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bindtap="onToggleTask"
+    >
+      <view class="task-glyph {{item.done ? 'task-glyph-done' : ''}}">
+        <text class="task-glyph-text {{item.done ? 'task-glyph-text-done' : ''}}">{{item.done ? '✓' : item.glyph}}</text>
+      </view>
+      <view class="flex-1 task-info">
+        <text class="task-title">{{item.title}}</text>
+        <text class="task-desc">{{item.description}}</text>
+      </view>
+      <view class="point-pill {{item.done ? 'point-pill-done' : ''}}">
+        <text class="point-pill-text {{item.done ? 'point-pill-text-done' : ''}}">{{item.done ? '已完成' : '+' + item.points}}</text>
+      </view>
+    </view>
+    <view class="all-done-banner" wx:if="{{view.allDone}}">
+      <text class="all-done-glyph">叶</text>
+      <text class="all-done-text flex-1">今日任务全部完成，积分已记入本机。明天会有同样的三件小事等你。</text>
+    </view>
+    <text class="list-note">任务可反复完成与取消，便于演示界面状态；积分只用于演示激励流程。</text>
+  </block>
+
+  <!-- 积分明细 -->
+  <block wx:if="{{tab === 'history'}}">
+    <view class="card">
+      <view class="history-row" wx:for="{{view.history}}" wx:key="id">
+        <view class="history-icon">
+          <text class="history-icon-text">+</text>
+        </view>
+        <view class="flex-1">
+          <text class="history-title">{{item.title}}</text>
+          <text class="history-time">{{item.time}}</text>
+        </view>
+        <text class="history-points">+{{item.points}}</text>
+      </view>
+      <text class="list-note">以上均为原型积分记录，不对应真实账户。</text>
+    </view>
+  </block>
+
+  <!-- 匿名排行 -->
+  <block wx:if="{{tab === 'rank'}}">
+    <view class="card">
+      <text class="rank-intro">匿名宿舍代号 · 仅同类型宿舍比较 · 以相对自身基线的改善为排序依据</text>
+      <view class="rank-row {{item.self ? 'rank-row-self' : ''}}" wx:for="{{view.leaderboard}}" wx:key="name">
+        <view class="rank-num {{item.top ? 'rank-num-top' : ''}}">
+          <text class="rank-num-text">{{item.rank}}</text>
+        </view>
+        <text class="rank-name flex-1">{{item.name}}</text>
+        <text class="rank-delta {{item.improved ? 'rank-delta-good' : 'rank-delta-bad'}}">{{item.deltaText}}</text>
+      </view>
+      <text class="list-note">排行榜默认使用匿名宿舍代号，不展示个人身份，不做个人道德化排名。</text>
+    </view>
+  </block>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

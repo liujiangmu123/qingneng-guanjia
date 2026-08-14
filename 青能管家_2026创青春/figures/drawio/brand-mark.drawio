@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="brand-mark" name="品牌标志">
+    <mxGraphModel dx="800" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="560" pageHeight="600" math="0" shadow="0" background="#F7F2E8">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="note" value="青能管家 · 2026创青春 · 数据口径见 project-facts.json" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFFDF8;strokeColor=#D9D2C6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="24" y="14" width="512" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="bgSquare" value="" style="rounded=1;absoluteArcSize=1;arcSize=224;html=1;fillColor=#F7F2E8;strokeColor=#E5E0D5;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="24" y="64" width="512" height="512" as="geometry" />
+        </mxCell>
+        <mxCell id="building" value="" style="rounded=1;absoluteArcSize=1;arcSize=88;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="160" y="168" width="240" height="304" as="geometry" />
+        </mxCell>
+        <mxCell id="window" value="" style="rounded=1;absoluteArcSize=1;arcSize=32;html=1;fillColor=#F7F2E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="202" y="210" width="156" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="mullionV" value="" style="rounded=0;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="272" y="210" width="16" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="mullionH" value="" style="rounded=0;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="202" y="288" width="156" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="baseHint" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;fillColor=#F7F2E8;strokeColor=none;opacity=30;" vertex="1" parent="1">
+          <mxGeometry x="208" y="414" width="144" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="trend" value="" style="html=1;curved=1;endArrow=none;startArrow=none;strokeColor=#B7F34A;strokeWidth=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="214" y="343" as="sourcePoint" />
+            <mxPoint x="365" y="328" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="275" y="320" />
+              <mxPoint x="328" y="349" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="node1" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="203" y="332" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="node2" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="264" y="309" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="node3" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="317" y="338" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="nodeBig" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="348" y="311" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="plusV" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#FF786A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="376" y="157" width="12" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="plusH" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#FF786A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="368" y="165" width="28" height="12" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

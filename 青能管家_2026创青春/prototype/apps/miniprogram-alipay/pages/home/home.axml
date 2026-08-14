@@ -1,0 +1,124 @@
+<view class="page" a:if="{{vm}}">
+  <view class="banner {{vm.tone === 'warning' ? 'banner-warn' : 'banner-pos'}}" onTap="goScenario">
+    <view class="banner-main">
+      <text class="banner-tag">当前演示场景</text>
+      <text class="banner-name">{{vm.name}}</text>
+      <text class="banner-line">{{vm.tagline}}</text>
+    </view>
+    <text class="banner-arrow">›</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">今日用电</text>
+      <text class="muted small">更新于 {{vm.alertTime}}（仿真）</text>
+    </view>
+    <view class="row big-row">
+      <text class="big-num">{{vm.today}}</text>
+      <text class="big-unit">kWh</text>
+      <view class="chip {{vm.deltaUp ? 'chip-warn' : 'chip-pos'}}">
+        <text>较自身基线 {{vm.deltaText}}</text>
+      </view>
+    </view>
+    <view class="cmp-row">
+      <text class="cmp-label">今日</text>
+      <view class="track">
+        <view class="fill {{vm.deltaUp ? 'fill-warn' : ''}}" style="width: {{vm.todayPct}}%;"></view>
+      </view>
+      <text class="cmp-value">{{vm.today}}</text>
+    </view>
+    <view class="cmp-row">
+      <text class="cmp-label">自身基线</text>
+      <view class="track">
+        <view class="fill fill-base" style="width: {{vm.basePct}}%;"></view>
+      </view>
+      <text class="cmp-value">{{vm.baseline}}</text>
+    </view>
+    <text class="muted small">约折算 {{vm.carbon}} kg CO₂（按 {{vm.factor}} kgCO₂/kWh 估算）</text>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">实时状态</text>
+      <view class="row">
+        <view class="dot {{vm.tone === 'warning' ? 'dot-warn' : 'dot-pos'}}"></view>
+        <text class="status-text {{vm.tone === 'warning' ? 'txt-warn' : 'txt-pos'}}">{{vm.status}}</text>
+      </view>
+    </view>
+    <view class="bars bars-mini">
+      <view class="bar-col" a:for="{{vm.homeBars}}" a:key="label">
+        <view class="bar" style="height: {{item.h}}rpx;"></view>
+        <text class="bar-label">{{item.label}}</text>
+      </view>
+    </view>
+    <text class="muted small center-note">今日 24 小时用电分布（每 3 小时，kWh，仿真）</text>
+    <view class="divider"></view>
+    <text class="tip-line">{{vm.suggestion}}</text>
+  </view>
+
+  <view a:if="{{vm.unhandled > 0}}" class="card alert-entry" onTap="goAlerts">
+    <view class="row spread">
+      <view class="row">
+        <text class="alert-ico">🔔</text>
+        <view class="alert-entry-main">
+          <text class="alert-entry-title">{{vm.unhandled}} 条提醒待人工复核</text>
+          <text class="muted small">仅为值得检查的线索，不构成安全结论</text>
+        </view>
+      </view>
+      <text class="banner-arrow dark">›</text>
+    </view>
+  </view>
+
+  <view a:if="{{vm.improveBonus}}" class="card bonus-entry" onTap="goTasks">
+    <view class="row spread">
+      <view class="row">
+        <text class="alert-ico">🌱</text>
+        <view class="alert-entry-main">
+          <text class="alert-entry-title">相对自身基线改善 {{vm.improveBonus.pct}}%</text>
+          <text class="muted small">已获得 {{vm.improveBonus.points}} 低碳积分，点击查看明细</text>
+        </view>
+      </view>
+      <text class="banner-arrow dark">›</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title-row">
+      <text class="card-title">本周概览</text>
+      <view class="chip {{vm.momUp ? 'chip-warn' : 'chip-pos'}}">
+        <text>环比上周 {{vm.momText}}</text>
+      </view>
+    </view>
+    <view class="bars">
+      <view class="bar-col" a:for="{{vm.weekBars}}" a:key="label">
+        <text class="bar-value">{{item.value}}</text>
+        <view class="bar {{item.cls}}" style="height: {{item.h}}rpx;"></view>
+        <text class="bar-label">{{item.label}}</text>
+      </view>
+    </view>
+    <text class="muted">{{vm.conclusion}}</text>
+  </view>
+
+  <view class="card grade-card">
+    <view class="row spread">
+      <view>
+        <text class="grade-tag">宿舍低碳等级</text>
+        <view class="row grade-row">
+          <text class="grade-big">{{vm.grade}}</text>
+          <text class="grade-caption">{{vm.gradeCaption}}</text>
+        </view>
+      </view>
+      <view class="grade-points" onTap="goTasks">
+        <text class="grade-points-num">{{vm.totalPoints}}</text>
+        <text class="grade-points-label">低碳积分 ›</text>
+      </view>
+    </view>
+    <view class="track grade-track">
+      <view class="fill grade-fill" style="width: {{vm.gradePct}}%;"></view>
+    </view>
+    <text class="grade-note" a:if="{{vm.gradeGap > 0}}">距下一等级还需 {{vm.gradeGap}} 分（演示口径）</text>
+    <text class="grade-note" a:else>已达当前演示最高等级</text>
+  </view>
+
+  <text class="footer-note">原型仿真数据，未接入学校真实系统</text>
+</view>

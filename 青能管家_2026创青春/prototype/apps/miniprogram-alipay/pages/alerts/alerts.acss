@@ -1,0 +1,100 @@
+.head-card {
+  border-left: 8rpx solid #167856;
+}
+
+.head-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  margin-bottom: 4rpx;
+}
+
+.head-note {
+  font-size: 24rpx;
+  color: #4B5D55;
+  line-height: 1.7;
+}
+
+.alert-top {
+  margin-bottom: 16rpx;
+}
+
+.lv-badge {
+  display: inline-flex;
+  padding: 6rpx 18rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+}
+
+.lv-warn {
+  background: #FBEBD9;
+  color: #B4690E;
+}
+
+.lv-info {
+  background: #E7F3EC;
+  color: #167856;
+}
+
+.lv-done {
+  background: #F0F4F1;
+  color: #5D6E66;
+}
+
+.alert-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.alert-body {
+  display: block;
+  font-size: 26rpx;
+  color: #4B5D55;
+  line-height: 1.6;
+  margin-bottom: 16rpx;
+}
+
+.reason-box {
+  background: #F6FAF7;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.reason-label {
+  display: block;
+  font-size: 22rpx;
+  color: #167856;
+  font-weight: 600;
+  margin-bottom: 6rpx;
+}
+
+.reason-text {
+  display: block;
+  font-size: 24rpx;
+  color: #4B5D55;
+  line-height: 1.6;
+}
+
+.review-note {
+  display: block;
+  font-size: 22rpx;
+  color: #B4690E;
+  margin-bottom: 16rpx;
+}
+
+.alert-actions {
+  justify-content: flex-end;
+}
+
+.act-btn {
+  margin-left: 20rpx;
+  padding: 12rpx 32rpx;
+  font-size: 24rpx;
+}
+
+.status-chip {
+  margin-top: 4rpx;
+}

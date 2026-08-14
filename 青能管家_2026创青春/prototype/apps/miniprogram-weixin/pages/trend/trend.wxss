@@ -1,0 +1,139 @@
+.overview-row {
+  display: flex;
+  margin-top: 20rpx;
+}
+.overview-item {
+  flex: 1;
+}
+.stat-label {
+  display: block;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.stat-value {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+.num-down {
+  color: #167856;
+}
+.num-up {
+  color: #C25E2E;
+}
+
+/* 柱状图 */
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+}
+.chart-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bar-value {
+  font-size: 18rpx;
+  color: #8A968F;
+  margin-bottom: 6rpx;
+}
+.chart-bar-space {
+  height: 220rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+.chart-bar {
+  width: 36rpx;
+  border-radius: 10rpx 10rpx 4rpx 4rpx;
+  background: linear-gradient(180deg, #2FA97E, #167856);
+}
+.month-bar {
+  width: 64rpx;
+  background: linear-gradient(180deg, #8EBA62, #4D9B79);
+}
+.chart-label {
+  margin-top: 10rpx;
+  font-size: 20rpx;
+  color: #8A968F;
+}
+
+/* 横向堆叠占比条 */
+.stack-bar {
+  display: flex;
+  width: 100%;
+  height: 30rpx;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+.stack-seg {
+  height: 100%;
+}
+.legend-list {
+  margin-top: 24rpx;
+}
+.legend-row {
+  display: flex;
+  align-items: center;
+  padding: 14rpx 0;
+}
+.legend-row + .legend-row {
+  border-top: 2rpx solid #F0F3F1;
+}
+.legend-dot {
+  width: 18rpx;
+  height: 18rpx;
+  border-radius: 6rpx;
+  margin-right: 18rpx;
+  flex-shrink: 0;
+}
+.legend-name {
+  display: block;
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #1F2A26;
+}
+.legend-hint {
+  display: block;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+.legend-value {
+  font-size: 24rpx;
+  color: #5F6F68;
+  font-weight: 700;
+}
+
+/* 碳排卡 */
+.carbon-card .overview-row {
+  margin-top: 8rpx;
+}
+.carbon-label {
+  display: block;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.carbon-value {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 40rpx;
+  font-weight: 900;
+  color: #167856;
+}
+.carbon-unit {
+  display: block;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+
+.fine-print {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}

@@ -1,0 +1,190 @@
+.points-card {
+  background: linear-gradient(135deg, #10593F, #167856);
+  color: #FFFFFF;
+}
+
+.points-tag {
+  display: block;
+  font-size: 24rpx;
+  opacity: 0.85;
+}
+
+.points-num {
+  display: block;
+  font-size: 84rpx;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.points-caption {
+  display: block;
+  font-size: 24rpx;
+  opacity: 0.9;
+}
+
+.points-ico {
+  font-size: 72rpx;
+}
+
+.points-track {
+  margin-top: 20rpx;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.points-fill {
+  background: #A8E6C7;
+}
+
+.points-note {
+  display: block;
+  font-size: 22rpx;
+  opacity: 0.85;
+  margin-top: 12rpx;
+}
+
+.improve-card {
+  border-left: 8rpx solid #2F9E6E;
+}
+
+.improve-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.improve-line {
+  display: block;
+  font-size: 26rpx;
+  color: #167856;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+
+.btn-sm {
+  padding: 10rpx 28rpx;
+  font-size: 24rpx;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 18rpx 0;
+  border-bottom: 2rpx solid #F0F4F1;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-glyph {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 20rpx;
+  background: #E7F3EC;
+  color: #167856;
+  font-size: 32rpx;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+
+.task-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 16rpx;
+}
+
+.task-title {
+  font-size: 27rpx;
+  font-weight: 600;
+  margin-bottom: 4rpx;
+}
+
+.ledger-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14rpx 0;
+  border-bottom: 2rpx solid #F0F4F1;
+}
+
+.ledger-row:last-child {
+  border-bottom: none;
+}
+
+.ledger-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.ledger-title {
+  font-size: 26rpx;
+}
+
+.ledger-delta {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #167856;
+}
+
+.board-row {
+  display: flex;
+  align-items: center;
+  padding: 14rpx 12rpx;
+  border-radius: 12rpx;
+}
+
+.board-self {
+  background: #E7F3EC;
+}
+
+.board-rank {
+  width: 56rpx;
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #7C8B84;
+}
+
+.board-code {
+  flex: 1;
+  font-size: 26rpx;
+}
+
+.board-imp {
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.txt-pos {
+  color: #167856;
+}
+
+.txt-warn {
+  color: #B4690E;
+}
+
+.challenge-card {
+  border-left: 8rpx solid #E6B85C;
+}
+
+.challenge-line {
+  display: block;
+  font-size: 26rpx;
+  color: #4B5D55;
+  margin-bottom: 16rpx;
+}
+
+.challenge-progress-row {
+  margin-bottom: 12rpx;
+}
+
+.challenge-days {
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: #167856;
+  font-weight: 600;
+}

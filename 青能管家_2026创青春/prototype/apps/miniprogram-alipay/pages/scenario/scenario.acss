@@ -1,0 +1,47 @@
+.intro-card {
+  border-left: 8rpx solid #167856;
+}
+
+.intro-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 10rpx;
+}
+
+.intro-note {
+  display: block;
+  font-size: 24rpx;
+  color: #4B5D55;
+  line-height: 1.7;
+}
+
+.scen-card {
+  border: 2rpx solid transparent;
+}
+
+.scen-on {
+  border-color: #167856;
+  background: #F4FAF6;
+}
+
+.scen-head {
+  margin-bottom: 10rpx;
+}
+
+.scen-ico {
+  font-size: 34rpx;
+  margin-right: 14rpx;
+}
+
+.scen-name {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.scen-msg {
+  display: block;
+  font-size: 24rpx;
+  color: #7C8B84;
+  line-height: 1.6;
+}

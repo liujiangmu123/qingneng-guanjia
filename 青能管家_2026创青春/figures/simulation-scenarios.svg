@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家原型仿真场景</title>
+  <desc id="desc">五个标准演示场景：正常宿舍、晚间持续高负荷、深夜异常持续负荷、节能改善、低碳挑战周，全部为原型仿真数据。</desc>
+  <style>.cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}.h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}</style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">仿真场景｜一套数据，验证完整业务逻辑</text>
+    <rect x="1266" y="50" width="262" height="48" rx="24" fill="#18231F"/>
+    <circle cx="1297" cy="74" r="9" fill="#B7F34A"/>
+    <text x="1318" y="82" fill="#F7F2E8" font-size="18" font-weight="800">原型仿真数据</text>
+    <text x="72" y="126" class="b" font-size="22">所有曲线与结果仅用于功能演示，不代表真实学校运行或已实现节能效果</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Top cards -->
+    <g transform="translate(72 190)">
+      <rect width="456" height="276" rx="28" fill="#FFFDF8"/>
+      <circle cx="40" cy="40" r="20" fill="#B7F34A"/><text x="40" y="47" text-anchor="middle" class="h" font-size="16">1</text>
+      <text x="76" y="48" class="h" font-size="23">正常宿舍</text>
+      <text x="28" y="86" class="b" font-size="16">用能处于该宿舍历史合理区间</text>
+      <path d="M28 210h400M28 126v84" stroke="#D9D2C6" stroke-width="2"/>
+      <path d="M32 196c43-2 59-13 92-8 33 4 50-27 84-19 34 8 51-48 88-29 39 20 56-13 98-11 17 1 24 10 31 4" fill="none" stroke="#2B6C55" stroke-width="7" stroke-linecap="round"/>
+      <rect x="28" y="228" width="156" height="28" rx="14" fill="#E8F7C8"/><text x="46" y="248" fill="#2B6C55" font-size="14" font-weight="800">状态：在合理区间</text>
+    </g>
+    <g transform="translate(552 190)">
+      <rect width="456" height="276" rx="28" fill="#FFFDF8"/>
+      <circle cx="40" cy="40" r="20" fill="#FF786A"/><text x="40" y="47" text-anchor="middle" class="h" font-size="16">2</text>
+      <text x="76" y="48" class="h" font-size="23">晚间持续高负荷</text>
+      <text x="28" y="86" class="b" font-size="16">晚间用能持续高于历史同时段基线</text>
+      <path d="M28 210h400M28 126v84" stroke="#D9D2C6" stroke-width="2"/>
+      <path d="M32 196c54-4 79-18 122-12 34 5 48-21 79-14l13-45h179" fill="none" stroke="#FF786A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="28" y="228" width="238" height="28" rx="14" fill="#FFE3DE"/><text x="46" y="248" fill="#8B3B35" font-size="14" font-weight="800">建议检查长时间运行设备</text>
+    </g>
+    <g transform="translate(1032 190)">
+      <rect width="496" height="276" rx="28" fill="#18231F"/>
+      <circle cx="40" cy="40" r="20" fill="#FF786A"/><text x="40" y="47" text-anchor="middle" fill="#18231F" font-size="16" font-weight="800">3</text>
+      <text x="76" y="48" fill="#F7F2E8" font-size="23" font-weight="800">深夜异常持续负荷</text>
+      <text x="28" y="86" fill="#D8E0DB" font-size="16" font-weight="600">当前用能明显高于历史同时段基线</text>
+      <path d="M28 210h440M28 126v84" stroke="#56665F" stroke-width="2"/>
+      <path d="M32 197h128l18-56h166l15 45h105" fill="none" stroke="#FF786A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="28" y="228" width="326" height="28" rx="14" fill="#FFE3DE"/><text x="46" y="248" fill="#8B3B35" font-size="14" font-weight="800">提示检查是否有长时间运行设备</text>
+    </g>
+
+    <!-- Bottom cards -->
+    <g transform="translate(72 494)">
+      <rect width="696" height="282" rx="28" fill="#FFFDF8"/>
+      <circle cx="40" cy="40" r="20" fill="#B7F34A"/><text x="40" y="47" text-anchor="middle" class="h" font-size="16">4</text>
+      <text x="76" y="48" class="h" font-size="23">节能改善</text>
+      <text x="28" y="86" class="b" font-size="16">本周相对自身合理基线改善，获得低碳积分</text>
+      <path d="M38 226h620" stroke="#D9D2C6" stroke-width="2"/>
+      <path d="M48 152c66-34 105 25 164-5 58-30 97 23 155-1 57-24 103 20 160-16 46-29 78-15 119-34" fill="none" stroke="#56665F" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+      <path d="M48 194c65-18 106 16 164-9 60-26 96 13 154-11 57-24 106 5 160-24 45-24 79-20 120-35" fill="none" stroke="#B7F34A" stroke-width="8" stroke-linecap="round"/>
+      <text x="38" y="258" class="b" font-size="15">基线周</text><circle cx="103" cy="252" r="6" fill="#56665F"/>
+      <text x="170" y="258" class="h" font-size="15">改善周</text><circle cx="235" cy="252" r="6" fill="#B7F34A"/>
+      <rect x="500" y="238" width="158" height="30" rx="15" fill="#E8F7C8"/><text x="519" y="259" fill="#2B6C55" font-size="14" font-weight="800">积分与等级提升</text>
+    </g>
+    <g transform="translate(792 494)">
+      <rect width="736" height="282" rx="28" fill="#B7F34A"/>
+      <circle cx="40" cy="40" r="20" fill="#18231F"/><text x="40" y="47" text-anchor="middle" fill="#B7F34A" font-size="16" font-weight="800">5</text>
+      <text x="76" y="48" class="h" font-size="23">低碳挑战周</text>
+      <text x="28" y="86" fill="#18231F" font-size="16" font-weight="700">以匿名、同类型宿舍和自身改善为原则展示活动效果</text>
+      <g transform="translate(32 122)">
+        <rect width="190" height="110" rx="20" fill="#F7F2E8"/><text x="20" y="38" class="h" font-size="18">活动发布</text><text x="20" y="74" class="b" font-size="15">任务与公平规则</text>
+        <path d="M204 55h45m-14-11 14 11-14 11" stroke="#18231F" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g transform="translate(263)"><rect width="190" height="110" rx="20" fill="#F7F2E8"/><text x="20" y="38" class="h" font-size="18">学生参与</text><text x="20" y="74" class="b" font-size="15">反馈与积分</text></g>
+        <path d="M467 55h45m-14-11 14 11-14 11" stroke="#18231F" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <g transform="translate(526)"><rect width="146" height="110" rx="20" fill="#18231F"/><text x="20" y="38" fill="#F7F2E8" font-size="18" font-weight="800">效果复盘</text><text x="20" y="74" fill="#D8E0DB" font-size="15" font-weight="600">汇总趋势</text></g>
+      </g>
+    </g>
+    <text x="72" y="834" class="b" font-size="16">边界：仅基于用能序列描述偏离，不推断宿舍是否无人，不替代任何电气保护装置。</text>
+    <text x="1400" y="834" text-anchor="end" fill="#18231F" font-size="16" font-weight="800">原型仿真数据</text>
+  </g>
+</svg>

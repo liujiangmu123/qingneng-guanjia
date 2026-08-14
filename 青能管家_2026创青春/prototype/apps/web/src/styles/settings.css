@@ -1,0 +1,176 @@
+/* Settings */
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.settings-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.settings-panel .panel-heading {
+  width: 100%;
+}
+
+.settings-panel .panel-heading > svg {
+  color: var(--green-deep);
+}
+
+.identity-summary {
+  margin: 20px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.identity-summary > strong {
+  font-family: var(--font-display);
+  font-size: 24px;
+}
+
+.identity-summary > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.identity-summary__pages {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.identity-summary__pages i {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: #5c665f;
+  background: var(--paper);
+  font-size: 9px;
+  font-style: normal;
+}
+
+.settings-empty-hint {
+  margin: 18px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.setting-rows {
+  width: 100%;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.setting-row {
+  width: 100%;
+  padding: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  border-bottom: 1px solid #e5ded2;
+}
+
+.setting-row:last-child {
+  border-bottom: 0;
+}
+
+.setting-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.setting-row strong {
+  font-size: 12px;
+}
+
+.setting-row span {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.setting-footnote {
+  margin: 14px 0 0;
+  color: var(--muted-light);
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+.setting-footnote--info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6d7862;
+}
+
+.setting-footnote--info svg {
+  flex: 0 0 auto;
+}
+
+.nickname-field {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.nickname-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.nickname-field__controls {
+  display: flex;
+  gap: 10px;
+}
+
+.nickname-field input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--paper-strong);
+  font-size: 12px;
+}
+
+.settings-data-copy {
+  margin: 18px 0;
+  color: #59635e;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.settings-panel--danger {
+  border-color: #ecc9c1;
+}
+
+.button--coral.is-armed {
+  color: #fff;
+  background: #d4553f;
+  animation: pulse-armed 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse-armed {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 85, 63, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 0 8px rgba(212, 85, 63, 0);
+  }
+}
+
+[data-reduced-motion="true"] .button--coral.is-armed {
+  animation: none;
+}

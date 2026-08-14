@@ -1,0 +1,19 @@
+/*
+ * 青能管家 · 样式清单
+ * 按“基础 → 布局 → 共享 → 页面 → 组件 → 响应式 → 打印”的顺序导入，
+ * 保持与拆分前一致的层叠次序。
+ */
+@import "./styles/base.css";
+@import "./styles/layout.css";
+@import "./styles/shared.css";
+@import "./styles/home.css";
+@import "./styles/dashboard.css";
+@import "./styles/school.css";
+@import "./styles/data.css";
+@import "./styles/welcome.css";
+@import "./styles/notifications.css";
+@import "./styles/report.css";
+@import "./styles/settings.css";
+@import "./styles/components.css";
+@import "./styles/responsive.css";
+@import "./styles/print.css";

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家竞争定位</title>
+  <desc id="desc">以学生参与深度和用能数据服务深度为双轴的类别定位：智能电表解决怎么测，校园能源管理平台解决学校怎么看，用电安全系统解决怎么控制防护，青能管家解决学生怎么理解并改变。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">竞争定位｜不是再造电表，而是补上学生参与一环</text>
+    <text x="72" y="126" class="b" font-size="22">比较对象为解决方案类别；各自解决的问题不同，不做“全能平台”叙事</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <!-- Matrix -->
+    <rect x="112" y="218" width="850" height="520" rx="28" fill="#FFFDF8"/>
+    <rect x="537" y="218" width="425" height="260" fill="#F1F6E7"/>
+    <rect x="112" y="478" width="425" height="260" fill="#F3EFE7"/>
+    <path d="M537 218v520M112 478h850" stroke="#D9D2C6" stroke-width="2" stroke-dasharray="9 10"/>
+    <path d="M152 698V255M152 698h770" fill="none" stroke="#18231F" stroke-width="6" stroke-linecap="round"/>
+    <path d="m152 245-11 21h22ZM932 698l-21-11v22Z" fill="#18231F"/>
+    <text x="118" y="206" class="h" font-size="18">用能数据服务深度</text>
+    <text x="754" y="727" class="h" font-size="18">学生参与深度</text>
+    <text x="166" y="681" class="b" font-size="14">低</text><text x="166" y="278" class="b" font-size="14">高</text>
+    <text x="172" y="720" class="b" font-size="14">低</text><text x="897" y="720" class="b" font-size="14">高</text>
+
+    <text x="182" y="452" fill="#56665F" font-size="17" font-weight="700">管理 / 计量为主</text>
+    <text x="715" y="452" fill="#2B6C55" font-size="17" font-weight="700">数据驱动参与</text>
+    <text x="182" y="708" fill="#56665F" font-size="17" font-weight="700">单点工具</text>
+    <text x="715" y="708" fill="#56665F" font-size="17" font-weight="700">活动参与为主</text>
+
+    <!-- Category bubbles -->
+    <g>
+      <circle cx="280" cy="620" r="56" fill="#E5E0D5" stroke="#18231F" stroke-width="3"/>
+      <text x="280" y="615" text-anchor="middle" class="h" font-size="18">智能电表</text>
+      <text x="280" y="639" text-anchor="middle" class="b" font-size="14">解决怎么测</text>
+
+      <circle cx="364" cy="344" r="72" fill="#DFE7FB" stroke="#4C78E8" stroke-width="3"/>
+      <text x="364" y="337" text-anchor="middle" class="h" font-size="18">校园能源</text>
+      <text x="364" y="361" text-anchor="middle" class="h" font-size="18">管理平台</text>
+      <text x="364" y="386" text-anchor="middle" class="b" font-size="14">学校怎么看</text>
+
+      <circle cx="430" cy="555" r="65" fill="#FFE3DE" stroke="#FF786A" stroke-width="3"/>
+      <text x="430" y="549" text-anchor="middle" class="h" font-size="18">用电安全</text>
+      <text x="430" y="573" text-anchor="middle" class="h" font-size="18">系统</text>
+      <text x="430" y="598" text-anchor="middle" fill="#8B3B35" font-size="14" font-weight="700">怎么控制防护</text>
+
+      <circle cx="744" cy="624" r="65" fill="#E5E0D5" stroke="#18231F" stroke-width="3"/>
+      <text x="744" y="617" text-anchor="middle" class="h" font-size="18">校园低碳</text>
+      <text x="744" y="641" text-anchor="middle" class="h" font-size="18">活动工具</text>
+      <text x="744" y="666" text-anchor="middle" class="b" font-size="14">参与但数据弱</text>
+
+      <circle cx="798" cy="318" r="91" fill="#B7F34A" stroke="#18231F" stroke-width="5"/>
+      <circle cx="798" cy="318" r="74" fill="none" stroke="#18231F" stroke-width="2" stroke-dasharray="6 7"/>
+      <text x="798" y="304" text-anchor="middle" class="h" font-size="24">青能管家</text>
+      <text x="798" y="336" text-anchor="middle" class="h" font-size="17">学生怎么理解并改变</text>
+      <text x="798" y="363" text-anchor="middle" fill="#18231F" font-size="14" font-weight="800">学生生活服务层</text>
+    </g>
+
+    <!-- Right positioning -->
+    <g transform="translate(1010 218)">
+      <rect width="518" height="520" rx="28" fill="#18231F"/>
+      <text x="36" y="58" fill="#F7F2E8" font-size="27" font-weight="800">青能管家的三个“不替代”</text>
+      <rect x="36" y="88" width="446" height="108" rx="22" fill="#314139"/>
+      <circle cx="72" cy="126" r="18" fill="#B7F34A"/>
+      <text x="105" y="128" fill="#F7F2E8" font-size="21" font-weight="800">不替代计量</text>
+      <text x="105" y="160" fill="#D8E0DB" font-size="17" font-weight="600">优先复用学校已有分户用能数据</text>
+      <rect x="36" y="216" width="446" height="108" rx="22" fill="#314139"/>
+      <circle cx="72" cy="254" r="18" fill="#B7F34A"/>
+      <text x="105" y="256" fill="#F7F2E8" font-size="21" font-weight="800">不替代能源管理</text>
+      <text x="105" y="288" fill="#D8E0DB" font-size="17" font-weight="600">补充面向学生的反馈与参与机制</text>
+      <rect x="36" y="344" width="446" height="108" rx="22" fill="#FFE3DE"/>
+      <circle cx="72" cy="382" r="18" fill="#FF786A"/>
+      <text x="105" y="384" class="h" font-size="21">不替代安全装置</text>
+      <text x="105" y="416" fill="#8B3B35" font-size="17" font-weight="700">只提供异常线索与人工复核入口</text>
+      <text x="36" y="488" fill="#B7F34A" font-size="18" font-weight="800">核心差异：</text>
+      <text x="134" y="488" fill="#F7F2E8" font-size="18" font-weight="700">把后台计量数据转为青年生活服务</text>
+    </g>
+
+    <text x="72" y="810" class="b" font-size="16">注：类别位置为基于公开产品定位的项目判断，不代表对具体厂商的绝对评分。</text>
+    <text x="72" y="842" fill="#18231F" font-size="17" font-weight="800">根据公开资料及项目假设测算</text>
+  </g>
+</svg>

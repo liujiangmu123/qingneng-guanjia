@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家横版组合标志</title>
+  <desc id="desc">青能管家品牌图形与中文名称的横向组合，副标题为校园用能数据与青年低碳生活服务。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+  </style>
+  <rect width="1200" height="360" rx="40" fill="#F7F2E8"/>
+  <g transform="translate(58 44)">
+    <rect width="272" height="272" rx="60" fill="#18231F"/>
+    <path d="M72 76c0-13.3 10.7-24 24-24h80c13.3 0 24 10.7 24 24v118H72V76Z" fill="#F7F2E8"/>
+    <path d="M136 52v142M72 116h128" fill="none" stroke="#18231F" stroke-width="10"/>
+    <path d="M78 160c18-2 28-17 43-17 18 0 21 20 39 20 10 0 18-6 29-18" fill="none" stroke="#B7F34A" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="78" cy="160" r="7" fill="#B7F34A"/>
+    <circle cx="121" cy="143" r="7" fill="#B7F34A"/>
+    <circle cx="160" cy="163" r="7" fill="#B7F34A"/>
+    <circle cx="189" cy="145" r="11" fill="#B7F34A"/>
+    <path d="M218 35v20M208 45h20" stroke="#FF786A" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g class="cn">
+    <text x="386" y="171" fill="#18231F" font-size="104" font-weight="800" letter-spacing="8">青能管家</text>
+    <rect x="392" y="205" width="70" height="10" rx="5" fill="#B7F34A"/>
+    <text x="386" y="263" fill="#56665F" font-size="30" font-weight="600" letter-spacing="3">校园用能数据 · 青年低碳生活服务</text>
+  </g>
+</svg>

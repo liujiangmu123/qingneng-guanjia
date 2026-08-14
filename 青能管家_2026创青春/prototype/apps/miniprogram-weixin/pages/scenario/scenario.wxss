@@ -1,0 +1,80 @@
+.intro-card {
+  background: #123A2E;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.intro-title {
+  display: block;
+  color: #C8E96B;
+  font-size: 30rpx;
+  font-weight: 900;
+}
+.intro-body {
+  display: block;
+  margin-top: 10rpx;
+  color: #D8E9E1;
+  font-size: 22rpx;
+  line-height: 1.7;
+}
+
+.scenario-card {
+  border: 2rpx solid transparent;
+}
+.scenario-card-on {
+  border-color: #167856;
+  background: #F6FBF8;
+}
+.scenario-name {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+.scenario-current {
+  margin-left: 14rpx;
+}
+.scenario-tagline {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.scenario-radio {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: 50%;
+  border: 3rpx solid #C9D4CE;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+.scenario-radio-on {
+  border-color: #167856;
+  background: #167856;
+}
+.scenario-radio-mark {
+  color: #FFFFFF;
+  font-size: 24rpx;
+  font-weight: 900;
+}
+.scenario-message {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 23rpx;
+  color: #40534B;
+}
+.scenario-meta {
+  margin-top: 16rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.scenario-meta-item {
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  background: #EFF2F0;
+  font-size: 20rpx;
+  color: #5F6F68;
+}

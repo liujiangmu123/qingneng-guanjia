@@ -1,0 +1,49 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/trend/trend",
+    "pages/alerts/alerts",
+    "pages/tasks/tasks",
+    "pages/profile/profile",
+    "pages/scenario/scenario",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#F3F6F2",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "青能管家",
+    "backgroundColor": "#F3F6F2",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8A968F",
+    "selectedColor": "#167856",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/trend/trend",
+        "text": "趋势"
+      },
+      {
+        "pagePath": "pages/alerts/alerts",
+        "text": "提醒"
+      },
+      {
+        "pagePath": "pages/tasks/tasks",
+        "text": "低碳"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

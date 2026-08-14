@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "青能管家",
+    "slug": "qingneng-guardian",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "qingneng",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F3F6F2",
+    "primaryColor": "#167856",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cn.qingneng.guardian.prototype"
+    },
+    "android": {
+      "package": "cn.qingneng.guardian.prototype",
+      "versionCode": 2,
+      "backgroundColor": "#F3F6F2",
+      "predictiveBackGestureEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png",
+        "backgroundColor": "#F3F6F2"
+      }
+    },
+    "androidStatusBar": {
+      "barStyle": "dark-content",
+      "backgroundColor": "#F3F6F2",
+      "translucent": true
+    },
+    "web": {
+      "backgroundColor": "#F3F6F2",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F3F6F2"
+        }
+      ]
+    ]
+  }
+}

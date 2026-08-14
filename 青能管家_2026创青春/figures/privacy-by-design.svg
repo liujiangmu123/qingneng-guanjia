@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家隐私保护设计</title>
+  <desc id="desc">围绕宿舍用能数据的六项隐私保护原则：最小必要、分级授权、目的限制、默认匿名、可审计、有期限。</desc>
+  <style>.cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}.h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}</style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">隐私保护｜从产品第一天开始设计</text>
+    <text x="72" y="126" class="b" font-size="22">只使用必要数据，不以宿舍用能直接推断敏感个人行为</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+    <path d="M800 225c108 65 202 72 202 72v174c0 163-85 257-202 314-117-57-202-151-202-314V297s94-7 202-72Z" fill="#18231F"/>
+    <path d="M800 286c74 44 139 50 139 50v130c0 119-56 196-139 244-83-48-139-125-139-244V336s65-6 139-50Z" fill="#314139"/>
+    <circle cx="800" cy="415" r="48" fill="#B7F34A"/>
+    <path d="m778 415 15 15 31-37" fill="none" stroke="#18231F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="800" y="516" text-anchor="middle" fill="#F7F2E8" font-size="30" font-weight="800">隐私保护设计</text>
+    <text x="800" y="558" text-anchor="middle" fill="#D8E0DB" font-size="19" font-weight="600">目的明确 · 权限可控</text>
+
+    <g transform="translate(72 220)">
+      <rect width="420" height="116" rx="24" fill="#B7F34A"/>
+      <text x="28" y="46" class="h" font-size="23">01｜最小必要</text>
+      <text x="28" y="82" fill="#18231F" font-size="17" font-weight="700">只处理宿舍、时间与电量必要数据</text>
+      <rect y="166" width="420" height="116" rx="24" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <text x="28" y="212" class="h" font-size="23">02｜分级授权</text>
+      <text x="28" y="248" class="b" font-size="17">学生只看本宿舍，管理按职责访问</text>
+      <rect y="332" width="420" height="116" rx="24" fill="#FFE3DE" stroke="#FF786A" stroke-width="2"/>
+      <text x="28" y="378" class="h" font-size="23">03｜目的限制</text>
+      <text x="28" y="414" fill="#8B3B35" font-size="17" font-weight="700">不由用电曲线推断在寝等敏感行为</text>
+    </g>
+    <g transform="translate(1108 220)">
+      <rect width="420" height="116" rx="24" fill="#B7F34A"/>
+      <text x="28" y="46" class="h" font-size="23">04｜默认匿名</text>
+      <text x="28" y="82" fill="#18231F" font-size="17" font-weight="700">排行榜用匿名昵称或宿舍代号</text>
+      <rect y="166" width="420" height="116" rx="24" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <text x="28" y="212" class="h" font-size="23">05｜可审计</text>
+      <text x="28" y="248" class="b" font-size="17">查看、导出与复核操作全程留痕</text>
+      <rect y="332" width="420" height="116" rx="24" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <text x="28" y="378" class="h" font-size="23">06｜有期限</text>
+      <text x="28" y="414" class="b" font-size="17">明确保存期限、删除机制与责任</text>
+    </g>
+    <path d="M492 278h88M492 444h68M492 610h88M1020 278h88M1040 444h68M1012 610h96" stroke="#18231F" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 9"/>
+    <rect x="236" y="798" width="1128" height="54" rx="27" fill="#18231F"/>
+    <text x="800" y="833" text-anchor="middle" fill="#F7F2E8" font-size="17" font-weight="700">正式部署需与学校共同确定数据使用、权限、留存与事件处置规则</text>
+  </g>
+</svg>

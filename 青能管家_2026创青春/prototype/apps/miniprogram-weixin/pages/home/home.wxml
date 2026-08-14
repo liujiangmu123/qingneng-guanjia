@@ -1,0 +1,121 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <!-- 场景横幅 -->
+  <view class="scenario-banner" bindtap="goScenario">
+    <view class="banner-orb"></view>
+    <view class="row">
+      <view class="flex-1">
+        <text class="banner-eyebrow">学生端 · 青城大学 2号宿舍楼 · 演示场景</text>
+        <view class="banner-title-row">
+          <text class="banner-title">{{view.scenarioName}}</text>
+          <text class="banner-switch">切换 ›</text>
+        </view>
+        <text class="banner-message">{{view.scenarioMessage}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 今日用电 -->
+  <view class="card today-card">
+    <view class="row">
+      <text class="flex-1 muted">今日用电</text>
+      <text class="tag tag-{{view.tone}}">{{view.status}}</text>
+    </view>
+    <view class="today-num-row">
+      <text class="today-num">{{view.todayText}}</text>
+      <text class="today-unit">kWh</text>
+    </view>
+    <view class="row today-meta">
+      <text class="tag {{view.deltaDown ? 'tag-positive' : 'tag-warning'}}">较自身基线 {{view.deltaText}}</text>
+      <text class="today-baseline">自身基线 {{view.baselineText}} kWh/日</text>
+    </view>
+    <view class="divider"></view>
+    <view class="row">
+      <text class="flex-1 subtle">折算碳排放约 {{view.carbonTodayText}} kgCO₂（估算口径）</text>
+      <text class="link-text" bindtap="goTrend">看趋势 ›</text>
+    </view>
+  </view>
+
+  <!-- 实时状态 -->
+  <view class="section-head">
+    <text class="section-eyebrow">实时状态</text>
+    <text class="section-title">今日分时段用电</text>
+  </view>
+  <view class="card">
+    <view class="chart-bars">
+      <view class="chart-col" wx:for="{{view.trendBars}}" wx:key="label">
+        <view class="chart-bar-space">
+          <view class="chart-bar" style="height: {{item.height}}%;"></view>
+        </view>
+        <text class="chart-label">{{item.label}}</text>
+      </view>
+    </view>
+    <text class="chart-unit">每 3 小时用电（kWh），横轴为起始时刻</text>
+    <view class="divider"></view>
+    <text class="conclusion-text">{{view.conclusion}}</text>
+    <view class="suggestion-box">
+      <text class="suggestion-label">建议</text>
+      <text class="suggestion-text">{{view.suggestion}}</text>
+    </view>
+  </view>
+
+  <!-- 本周概览 -->
+  <view class="section-head">
+    <text class="section-eyebrow">本周概览</text>
+    <text class="section-title">7 天用电走势</text>
+  </view>
+  <view class="card">
+    <view class="chart-bars week-bars">
+      <view class="chart-col" wx:for="{{view.weekBars}}" wx:key="label">
+        <view class="chart-bar-space">
+          <view class="chart-bar week-bar" style="height: {{item.height}}%;"></view>
+        </view>
+        <text class="chart-label">{{item.label}}</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <view class="row">
+      <view class="flex-1">
+        <text class="stat-label">本周累计</text>
+        <text class="stat-value">{{view.weekSumText}} kWh</text>
+      </view>
+      <view class="flex-1">
+        <text class="stat-label">环比上周</text>
+        <text class="stat-value">{{view.wowText}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 宿舍低碳等级 -->
+  <view class="section-head">
+    <text class="section-eyebrow">宿舍低碳等级</text>
+    <text class="section-title">和自己的历史基线比</text>
+  </view>
+  <view class="card">
+    <view class="row">
+      <view class="grade-circle grade-{{view.gradeTone}}">
+        <text class="grade-letter">{{view.grade}}</text>
+      </view>
+      <view class="flex-1 grade-info">
+        <text class="grade-caption">{{view.gradeCaption}}</text>
+        <text class="muted">当前低碳积分 {{view.totalPoints}} 分</text>
+      </view>
+      <text class="link-text" bindtap="goTasks">去攒分 ›</text>
+    </view>
+    <text class="grade-note">等级基于与本宿舍自身历史基线的比较（仿真口径），不做个人道德化排名。</text>
+  </view>
+
+  <!-- 改善 / 挑战闭环 -->
+  <view class="card loop-card" wx:if="{{view.loop}}" bindtap="goTasks">
+    <view class="row">
+      <text class="loop-glyph">✦</text>
+      <view class="flex-1 loop-body">
+        <text class="loop-title">{{view.loop.title}}</text>
+        <text class="loop-text">{{view.loop.text}}</text>
+      </view>
+    </view>
+    <text class="loop-action">{{view.loop.action}} ›</text>
+  </view>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

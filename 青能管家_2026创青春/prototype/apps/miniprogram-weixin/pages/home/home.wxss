@@ -1,0 +1,245 @@
+/* 场景横幅 */
+.scenario-banner {
+  position: relative;
+  overflow: hidden;
+  background: #167856;
+  border-radius: 28rpx;
+  padding: 32rpx;
+  color: #FFFFFF;
+}
+.banner-orb {
+  position: absolute;
+  width: 260rpx;
+  height: 260rpx;
+  border-radius: 50%;
+  right: -70rpx;
+  top: -120rpx;
+  background: rgba(200, 233, 107, 0.18);
+}
+.banner-eyebrow {
+  display: block;
+  font-size: 20rpx;
+  color: #C9E0D6;
+  letter-spacing: 1rpx;
+}
+.banner-title-row {
+  display: flex;
+  align-items: center;
+  margin-top: 8rpx;
+}
+.banner-title {
+  flex: 1;
+  font-size: 40rpx;
+  font-weight: 800;
+}
+.banner-switch {
+  font-size: 24rpx;
+  color: #C8E96B;
+  font-weight: 700;
+}
+.banner-message {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #D8E9E1;
+}
+
+/* 今日用电 */
+.today-card {
+  margin-top: 20rpx;
+}
+.today-num-row {
+  display: flex;
+  align-items: baseline;
+  margin-top: 8rpx;
+}
+.today-num {
+  font-size: 88rpx;
+  font-weight: 900;
+  color: #123A2E;
+  letter-spacing: -2rpx;
+}
+.today-unit {
+  margin-left: 12rpx;
+  font-size: 28rpx;
+  color: #5F6F68;
+  font-weight: 700;
+}
+.today-meta {
+  margin-top: 10rpx;
+}
+.today-baseline {
+  margin-left: 16rpx;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.link-text {
+  font-size: 24rpx;
+  color: #167856;
+  font-weight: 700;
+}
+
+/* 柱状图（view + flex 实现） */
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+}
+.chart-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.chart-bar-space {
+  height: 200rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+.chart-bar {
+  width: 26rpx;
+  border-radius: 10rpx 10rpx 4rpx 4rpx;
+  background: linear-gradient(180deg, #2FA97E, #167856);
+}
+.week-bar {
+  width: 34rpx;
+  background: linear-gradient(180deg, #8EBA62, #4D9B79);
+}
+.chart-label {
+  margin-top: 10rpx;
+  font-size: 20rpx;
+  color: #8A968F;
+}
+.chart-unit {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+
+/* 结论与建议 */
+.conclusion-text {
+  display: block;
+  font-size: 26rpx;
+  color: #1F2A26;
+  font-weight: 600;
+}
+.suggestion-box {
+  margin-top: 16rpx;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  background: #F0F7F3;
+  display: flex;
+}
+.suggestion-label {
+  flex-shrink: 0;
+  margin-right: 16rpx;
+  font-size: 22rpx;
+  color: #167856;
+  font-weight: 800;
+}
+.suggestion-text {
+  flex: 1;
+  font-size: 22rpx;
+  color: #40534B;
+}
+
+/* 统计 */
+.stat-label {
+  display: block;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.stat-value {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+
+/* 低碳等级 */
+.grade-circle {
+  width: 110rpx;
+  height: 110rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.grade-positive {
+  background: #E7F2EC;
+  border: 6rpx solid #167856;
+}
+.grade-calm {
+  background: #EAF1F7;
+  border: 6rpx solid #3F729E;
+}
+.grade-warning {
+  background: #FBF1E8;
+  border: 6rpx solid #C25E2E;
+}
+.grade-letter {
+  font-size: 44rpx;
+  font-weight: 900;
+  color: #123A2E;
+}
+.grade-info {
+  margin-left: 24rpx;
+}
+.grade-caption {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+.grade-note {
+  display: block;
+  margin-top: 18rpx;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+
+/* 闭环横幅 */
+.loop-card {
+  margin-top: 20rpx;
+  background: #123A2E;
+}
+.loop-glyph {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 16rpx;
+  background: #C8E96B;
+  color: #123A2E;
+  font-size: 28rpx;
+  font-weight: 900;
+  text-align: center;
+  line-height: 56rpx;
+  flex-shrink: 0;
+}
+.loop-body {
+  margin-left: 20rpx;
+}
+.loop-title {
+  display: block;
+  font-size: 26rpx;
+  font-weight: 800;
+  color: #C8E96B;
+}
+.loop-text {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #D8E9E1;
+}
+.loop-action {
+  display: block;
+  margin-top: 16rpx;
+  text-align: right;
+  font-size: 24rpx;
+  color: #C8E96B;
+  font-weight: 700;
+}

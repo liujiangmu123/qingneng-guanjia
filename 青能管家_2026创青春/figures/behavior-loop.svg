@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">青能管家数据反馈行为激励闭环</title>
+  <desc id="desc">校园用能数据经过反馈、行为调整、低碳激励和改善验证后回流，形成持续循环。</desc>
+  <style>
+    .cn{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC","SimHei",sans-serif}
+    .h{font-weight:800;fill:#18231F}.b{font-weight:600;fill:#56665F}
+  </style>
+  <rect width="1600" height="900" fill="#F7F2E8"/>
+  <g class="cn">
+    <text x="72" y="84" class="h" font-size="46">行为闭环｜从被要求节电到愿意参与</text>
+    <text x="72" y="126" class="b" font-size="22">数据不是终点：理解、行动、反馈与激励共同形成日常低碳体验</text>
+    <rect x="72" y="152" width="1456" height="2" fill="#D9D2C6"/>
+
+    <path d="M215 510h115M480 510h115M745 510h115M1010 510h115" fill="none" stroke="#18231F" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#18231F">
+      <path d="m330 510-20-14v28Z"/><path d="m595 510-20-14v28Z"/>
+      <path d="m860 510-20-14v28Z"/><path d="m1125 510-20-14v28Z"/>
+    </g>
+
+    <g transform="translate(64 382)">
+      <rect width="250" height="256" rx="30" fill="#18231F"/>
+      <circle cx="42" cy="42" r="20" fill="#B7F34A"/>
+      <text x="76" y="50" fill="#F7F2E8" font-size="24" font-weight="800">1｜数据</text>
+      <text x="28" y="102" fill="#F7F2E8" font-size="20" font-weight="700">既有计量数据</text>
+      <text x="28" y="139" fill="#D8E0DB" font-size="17" font-weight="600">宿舍时序</text>
+      <text x="28" y="168" fill="#D8E0DB" font-size="17" font-weight="600">历史基线</text>
+      <path d="M30 214c34-8 43-31 75-19 34 13 42-19 75-9 18 5 27 16 40 7" fill="none" stroke="#B7F34A" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(329 382)">
+      <rect width="250" height="256" rx="30" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <circle cx="42" cy="42" r="20" fill="#B7F34A"/>
+      <text x="76" y="50" class="h" font-size="24">2｜反馈</text>
+      <text x="28" y="102" class="h" font-size="20">学生友好表达</text>
+      <text x="28" y="139" class="b" font-size="17">趋势与提醒</text>
+      <text x="28" y="168" class="b" font-size="17">一句可执行建议</text>
+      <rect x="28" y="197" width="194" height="34" rx="17" fill="#E8F7C8"/>
+      <text x="47" y="220" fill="#2B6C55" font-size="15" font-weight="800">看得见 · 看得懂</text>
+    </g>
+    <g transform="translate(594 382)">
+      <rect width="250" height="256" rx="30" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <circle cx="42" cy="42" r="20" fill="#B7F34A"/>
+      <text x="76" y="50" class="h" font-size="24">3｜行为</text>
+      <text x="28" y="102" class="h" font-size="20">调整日常习惯</text>
+      <text x="28" y="139" class="b" font-size="17">检查长时设备</text>
+      <text x="28" y="168" class="b" font-size="17">参加低碳任务</text>
+      <path d="M53 216h141M76 194l20 22 33-42 27 26 38-50" fill="none" stroke="#2B6C55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(859 382)">
+      <rect width="250" height="256" rx="30" fill="#B7F34A"/>
+      <circle cx="42" cy="42" r="20" fill="#18231F"/>
+      <text x="76" y="50" class="h" font-size="24">4｜激励</text>
+      <text x="28" y="102" class="h" font-size="20">奖励真实改善</text>
+      <text x="28" y="139" fill="#18231F" font-size="17" font-weight="700">积分与等级</text>
+      <text x="28" y="168" fill="#18231F" font-size="17" font-weight="700">校园绿色权益</text>
+      <circle cx="76" cy="211" r="22" fill="#18231F"/>
+      <path d="m76 196 5 10 12 2-9 8 2 12-10-6-11 6 3-12-9-8 12-2Z" fill="#B7F34A"/>
+    </g>
+    <g transform="translate(1124 382)">
+      <rect width="250" height="256" rx="30" fill="#FFFDF8" stroke="#D9D2C6" stroke-width="2"/>
+      <circle cx="42" cy="42" r="20" fill="#B7F34A"/>
+      <text x="76" y="50" class="h" font-size="24">5｜改善</text>
+      <text x="28" y="102" class="h" font-size="20">验证前后变化</text>
+      <text x="28" y="139" class="b" font-size="17">个人成长反馈</text>
+      <text x="28" y="168" class="b" font-size="17">学校活动效果</text>
+      <path d="M31 220h187M42 207l38-25 35 12 44-49 46-21" fill="none" stroke="#2B6C55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <path d="M1249 350C1168 214 889 188 710 228 535 267 393 300 189 346" fill="none" stroke="#18231F" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 14"/>
+    <path d="m188 346 26-4-13-23" fill="none" stroke="#18231F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="598" y="190" width="404" height="66" rx="33" fill="#18231F"/>
+    <circle cx="635" cy="223" r="9" fill="#FF786A"/>
+    <text x="660" y="231" fill="#F7F2E8" font-size="20" font-weight="700">结果回流，优化下一轮任务与反馈</text>
+
+    <rect x="72" y="754" width="1456" height="72" rx="24" fill="#E5E0D5"/>
+    <text x="104" y="798" class="h" font-size="19">公平原则：</text>
+    <text x="214" y="798" class="b" font-size="18">自身历史基线 + 同类型宿舍参考 + 行为改善；避免简单按最低用电量排名。</text>
+    <rect x="1229" y="773" width="267" height="36" rx="18" fill="#FFE3DE"/>
+    <text x="1250" y="798" fill="#8B3B35" font-size="15" font-weight="800">异常提示进入人工复核</text>
+  </g>
+</svg>

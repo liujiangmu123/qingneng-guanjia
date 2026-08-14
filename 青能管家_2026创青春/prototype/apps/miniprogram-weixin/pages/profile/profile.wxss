@@ -1,0 +1,173 @@
+/* 身份卡 */
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 32rpx;
+  background: #167856;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.avatar-glyph {
+  color: #FFFFFF;
+  font-size: 40rpx;
+  font-weight: 900;
+}
+.id-info {
+  margin-left: 22rpx;
+}
+.id-name {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+.id-detail {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: #8A968F;
+}
+.id-tags {
+  margin-top: 20rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.id-note {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+
+/* 成长记录 */
+.grow-stats {
+  display: flex;
+}
+.grow-item {
+  flex: 1;
+  text-align: center;
+}
+.grow-value {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 900;
+  color: #123A2E;
+}
+.grow-label {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 20rpx;
+  color: #8A968F;
+}
+.record-row {
+  display: flex;
+  align-items: center;
+  padding: 18rpx 0;
+}
+.record-row + .record-row {
+  border-top: 2rpx solid #F0F3F1;
+}
+.record-dot {
+  width: 14rpx;
+  height: 14rpx;
+  border-radius: 50%;
+  background: #4D9B79;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+.record-title {
+  display: block;
+  font-size: 25rpx;
+  font-weight: 700;
+  color: #1F2A26;
+}
+.record-time {
+  display: block;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}
+.record-points {
+  font-size: 26rpx;
+  font-weight: 900;
+  color: #167856;
+}
+
+/* 菜单 */
+.menu-card {
+  padding: 10rpx 30rpx;
+}
+.menu-row {
+  display: flex;
+  align-items: center;
+  padding: 26rpx 0;
+}
+.menu-row-hover {
+  opacity: 0.7;
+}
+.menu-divider {
+  height: 2rpx;
+  background: #F0F3F1;
+}
+.menu-glyph {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 20rpx;
+  background: #E7F2EC;
+  color: #167856;
+  font-size: 30rpx;
+  font-weight: 900;
+  text-align: center;
+  line-height: 64rpx;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+.menu-glyph-warn {
+  background: #FBF1E8;
+  color: #C25E2E;
+}
+.menu-title {
+  display: block;
+  font-size: 27rpx;
+  font-weight: 800;
+  color: #123A2E;
+}
+.menu-desc {
+  display: block;
+  margin-top: 2rpx;
+  font-size: 21rpx;
+  color: #9AA7A1;
+}
+.menu-chevron {
+  font-size: 34rpx;
+  color: #C2CCC6;
+}
+
+/* 免责声明 */
+.disclaimer-card {
+  margin-top: 24rpx;
+  background: #EDF2EE;
+  box-shadow: none;
+}
+.disclaimer-title {
+  display: block;
+  font-size: 24rpx;
+  font-weight: 900;
+  color: #5F6F68;
+}
+.disclaimer-text {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 20rpx;
+  color: #7A867F;
+  line-height: 1.8;
+}
+
+.fine-print {
+  display: block;
+  margin-top: 14rpx;
+  font-size: 20rpx;
+  color: #9AA7A1;
+}

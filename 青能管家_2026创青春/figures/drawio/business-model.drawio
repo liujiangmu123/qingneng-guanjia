@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="business-model" name="商业模式">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0" background="#F7F2E8">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdrTitle" value="商业模式｜学校购买服务，学生免费使用" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="36" width="1050" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrSub" value="B2B2C：以软件服务与持续运营为主，不依赖学生个人订阅" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="94" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="青能管家 · 2026创青春 · 数据口径见 project-facts.json" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFFDF8;strokeColor=#D9D2C6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1148" y="36" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="modelBadge" value="模型测算，非官方统计" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFE3DE;strokeColor=#FF786A;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1338" y="74" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrRule" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="140" width="1456" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="school" value="" style="rounded=1;absoluteArcSize=1;arcSize=48;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="196" width="370" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolIcon" value="" style="ellipse;html=1;fillColor=#DFE7FB;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="98" y="224" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolGlyph" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;html=1;fillColor=#4C78E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="115" y="241" width="26" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolT" value="高校｜付费客户" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=21;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="172" y="238" width="250" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolLead" value="提供" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="104" y="300" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolB" value="校内协调与合规边界&lt;br&gt;既有计量系统开放条件&lt;br&gt;低碳活动与权益规则" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="104" y="332" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="schoolChip" value="采购：部署、软件与运营服务" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#DFE7FB;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="104" y="438" width="306" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="" style="rounded=1;absoluteArcSize=1;arcSize=48;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="615" y="196" width="370" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="platformIcon" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="641" y="224" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="platformGlyph" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="659" y="242" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="platformT" value="青能管家｜平台" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=21;fontStyle=1;fontColor=#F7F2E8;" vertex="1" parent="1">
+          <mxGeometry x="715" y="238" width="250" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="platformLead" value="交付" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#B7F34A;" vertex="1" parent="1">
+          <mxGeometry x="647" y="300" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="platformB" value="数据适配与宿舍用能分析&lt;br&gt;学生端与学校管理端&lt;br&gt;活动工具、培训与持续运维" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#D8E0DB;" vertex="1" parent="1">
+          <mxGeometry x="647" y="332" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="platformChip" value="价值：服务 + 教育 + 管理 + 改善" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#314139;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontStyle=1;fontColor=#F7F2E8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="647" y="438" width="306" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="student" value="" style="rounded=1;absoluteArcSize=1;arcSize=48;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1158" y="196" width="370" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="studentIcon" value="" style="ellipse;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1184" y="224" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="studentGlyphHead" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1205" y="236" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="studentGlyphBody" value="" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1198" y="258" width="32" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="studentT" value="学生｜直接用户" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=21;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1258" y="238" width="250" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="studentLead" value="获得" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="300" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="studentB" value="趋势、提醒与节能建议&lt;br&gt;积分、等级与低碳任务&lt;br&gt;可见的个人与宿舍改善" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="332" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="studentChip" value="学生端免费使用" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#18231F;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontStyle=1;fontColor=#F7F2E8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="438" width="306" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="eSchoolPlat" value="合同与服务费" style="html=1;endArrow=blockThin;endFill=1;strokeColor=#18231F;strokeWidth=4;exitX=1;exitY=0.42;exitDx=0;exitDy=0;entryX=0;entryY=0.42;entryDx=0;entryDy=0;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;labelBackgroundColor=#F7F2E8;" edge="1" parent="1" source="school" target="platform">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ePlatStu" value="免费低碳服务" style="html=1;endArrow=blockThin;endFill=1;strokeColor=#18231F;strokeWidth=4;exitX=1;exitY=0.42;exitDx=0;exitDy=0;entryX=0;entryY=0.42;entryDx=0;entryDy=0;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;labelBackgroundColor=#F7F2E8;" edge="1" parent="1" source="platform" target="student">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eStuPlat" value="参与与改善反馈" style="html=1;endArrow=blockThin;endFill=1;strokeColor=#2B6C55;strokeWidth=3;exitX=0;exitY=0.68;exitDx=0;exitDy=0;entryX=1;entryY=0.68;entryDx=0;entryDy=0;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#2B6C55;labelBackgroundColor=#F7F2E8;" edge="1" parent="1" source="student" target="platform">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rev" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="548" width="920" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="revT" value="收入组合｜按学校条件模块化" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=22;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="104" y="566" width="600" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#E5E0D5;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="104" y="614" width="264" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="r1T" value="单楼栋试点" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="124" y="624" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="r1B" value="3 个月概念验证与数据适配&lt;br&gt;试点费可部分抵扣正式合同" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="124" y="654" width="228" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="r1P" value="1.5 至 3 万元 / 3 个月" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="124" y="706" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="388" y="614" width="264" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="r2T" value="年度 SaaS 订阅" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="408" y="624" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="r2B" value="基础费 3 万元/年，含运维培训&lt;br&gt;＋ 床位数 × 4 至 8 元/年" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="408" y="654" width="228" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="r2P" value="典型 8 万元 / 校 / 年" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="408" y="706" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="" style="rounded=1;absoluteArcSize=1;arcSize=30;html=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="672" y="614" width="264" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="r3T" value="接口与初始部署" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#F7F2E8;" vertex="1" parent="1">
+          <mxGeometry x="692" y="624" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="r3B" value="对接既有计量系统与初始化&lt;br&gt;按学校数据开放条件评估" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#D8E0DB;" vertex="1" parent="1">
+          <mxGeometry x="692" y="654" width="228" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="r3P" value="2 至 8 万元 / 一次性" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#B7F34A;" vertex="1" parent="1">
+          <mxGeometry x="692" y="706" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="eco" value="" style="rounded=1;absoluteArcSize=1;arcSize=44;html=1;fillColor=#FFE3DE;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1024" y="548" width="504" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="ecoT" value="可选生态合作" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=22;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="566" width="400" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ecoB" value="校园文创 · 打印额度 · 活动权益&lt;br&gt;学校、服务单位与后续伙伴共同设计" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#8B3B35;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="612" width="440" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ecoChip" value="当前不承诺已有商户或权益合作" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFFDF8;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="700" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="foot1" value="价格为项目商业模型测算，不代表已成交价格；实际报价取决于接口、部署范围与采购要求。" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="800" width="1100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="foot2" value="根据公开资料及项目假设测算" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="830" width="400" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,75 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <!-- 概览 -->
+  <view class="summary-card">
+    <view class="summary-icon">
+      <text class="summary-glyph">铃</text>
+    </view>
+    <view class="flex-1">
+      <text class="summary-title">{{view.summaryTitle}}</text>
+      <text class="summary-body">提醒是值得检查的线索，需人工复核，不是安全告警</text>
+    </view>
+  </view>
+
+  <!-- 提醒列表 -->
+  <view class="section-head">
+    <text class="section-eyebrow">最近提醒</text>
+    <text class="section-title">点开查看原因与处理</text>
+  </view>
+
+  <view class="alert-list">
+    <view
+      class="alert-card {{expandedId === item.id ? 'alert-card-open' : ''}}"
+      wx:for="{{view.alerts}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bindtap="toggleExpand"
+    >
+      <view class="row">
+        <view class="alert-dot dot-{{item.tone}}"></view>
+        <text class="alert-time flex-1">{{item.time}}</text>
+        <text class="tag {{item.needsReview ? 'tag-warning' : 'tag-neutral'}}">{{item.needsReview ? '需人工复核' : '仿真提示'}}</text>
+      </view>
+      <text class="alert-title">{{item.title}}</text>
+      <text class="alert-body">{{item.body}}</text>
+
+      <view class="alert-detail" wx:if="{{expandedId === item.id}}">
+        <text class="detail-label">为什么收到这条提醒</text>
+        <text class="detail-text">{{item.detail}}</text>
+        <text class="detail-caveat" wx:if="{{item.needsReview}}">该提醒只是值得检查的线索，需人工复核确认，不构成安全告警，也不替代漏电保护器或空气开关。</text>
+
+        <view class="alert-status" wx:if="{{item.status}}">
+          <text class="status-text">{{item.statusText}}</text>
+        </view>
+        <view class="alert-actions" wx:else>
+          <view
+            class="btn btn-ghost action-btn"
+            hover-class="btn-hover"
+            data-id="{{item.id}}"
+            catchtap="markAck"
+          >已知悉</view>
+          <view
+            wx:if="{{item.needsReview}}"
+            class="btn btn-primary action-btn"
+            hover-class="btn-hover"
+            data-id="{{item.id}}"
+            catchtap="markReview"
+          >申请人工复核</view>
+        </view>
+      </view>
+
+      <text class="expand-hint">{{expandedId === item.id ? '收起 ∧' : '展开解释 ∨'}}</text>
+    </view>
+  </view>
+
+  <!-- 能力边界 -->
+  <view class="boundary-card">
+    <text class="boundary-glyph">!</text>
+    <view class="flex-1">
+      <text class="boundary-title">这不是安全告警系统</text>
+      <text class="boundary-body">异常提醒仅提供人工复核线索，不替代漏电保护器、空气开关或学校安全制度。发现真实异味、火花或设备过热时，请立即联系宿管或专业人员。</text>
+    </view>
+  </view>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

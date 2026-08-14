@@ -1,0 +1,132 @@
+<view class="page-wrap" wx:if="{{view}}">
+
+  <!-- 概览 -->
+  <view class="card">
+    <view class="row">
+      <text class="flex-1 muted">当前场景：{{view.scenarioName}}</text>
+      <text class="tag tag-{{view.tone}}">{{view.status}}</text>
+    </view>
+    <view class="overview-row">
+      <view class="overview-item">
+        <text class="stat-label">今日用电</text>
+        <text class="stat-value">{{view.todayText}} kWh</text>
+      </view>
+      <view class="overview-item">
+        <text class="stat-label">自身基线</text>
+        <text class="stat-value">{{view.baselineText}} kWh</text>
+      </view>
+      <view class="overview-item">
+        <text class="stat-label">较基线</text>
+        <text class="stat-value {{view.deltaDown ? 'num-down' : 'num-up'}}">{{view.deltaText}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 本周 7 天 -->
+  <view class="section-head">
+    <text class="section-eyebrow">本周</text>
+    <text class="section-title">7 天用电（kWh）</text>
+  </view>
+  <view class="card">
+    <view class="chart-bars">
+      <view class="chart-col" wx:for="{{view.weekBars}}" wx:key="label">
+        <text class="bar-value">{{item.value}}</text>
+        <view class="chart-bar-space">
+          <view class="chart-bar" style="height: {{item.height}}%;"></view>
+        </view>
+        <text class="chart-label">{{item.label}}</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <text class="muted">本周累计 {{view.weekSumText}} kWh · {{view.conclusion}}</text>
+  </view>
+
+  <!-- 本月趋势 -->
+  <view class="section-head">
+    <text class="section-eyebrow">本月</text>
+    <text class="section-title">周度累计走势（kWh）</text>
+  </view>
+  <view class="card">
+    <view class="chart-bars month-bars">
+      <view class="chart-col" wx:for="{{view.monthBars}}" wx:key="label">
+        <text class="bar-value">{{item.value}}</text>
+        <view class="chart-bar-space">
+          <view class="chart-bar month-bar" style="height: {{item.height}}%;"></view>
+        </view>
+        <text class="chart-label">{{item.label}}</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <view class="row">
+      <view class="flex-1">
+        <text class="stat-label">本月累计</text>
+        <text class="stat-value">{{view.monthSumText}} kWh</text>
+      </view>
+      <view class="flex-1">
+        <text class="stat-label">环比上周</text>
+        <text class="stat-value {{view.wowUp ? 'num-up' : 'num-down'}}">{{view.wowText}}</text>
+      </view>
+      <view class="flex-1">
+        <text class="stat-label">同比参考</text>
+        <text class="stat-value {{view.yoyUp ? 'num-up' : 'num-down'}}">{{view.yoyText}}</text>
+      </view>
+    </view>
+    <text class="fine-print">环比 = 本周与上一周的仿真周累计比较；同比为与去年同期的仿真参考值。</text>
+  </view>
+
+  <!-- 分时段构成 -->
+  <view class="section-head">
+    <text class="section-eyebrow">今日构成</text>
+    <text class="section-title">分时段用电占比</text>
+  </view>
+  <view class="card">
+    <view class="stack-bar">
+      <view
+        class="stack-seg"
+        wx:for="{{view.categories}}"
+        wx:key="name"
+        style="width: {{item.share}}%; background: {{item.color}};"
+      ></view>
+    </view>
+    <view class="legend-list">
+      <view class="legend-row" wx:for="{{view.categories}}" wx:key="name">
+        <view class="legend-dot" style="background: {{item.color}};"></view>
+        <view class="flex-1">
+          <text class="legend-name">{{item.name}} · {{item.share}}%</text>
+          <text class="legend-hint">{{item.hint}}</text>
+        </view>
+        <text class="legend-value">{{item.value}} kWh</text>
+      </view>
+    </view>
+    <text class="fine-print">分时段构成仅按时间聚合展示，不做电器级识别。</text>
+  </view>
+
+  <!-- 碳排折算 -->
+  <view class="section-head">
+    <text class="section-eyebrow">碳排折算</text>
+    <text class="section-title">用电对应的估算碳排放</text>
+  </view>
+  <view class="card carbon-card">
+    <view class="overview-row">
+      <view class="overview-item">
+        <text class="carbon-label">今日</text>
+        <text class="carbon-value">{{view.carbonTodayText}}</text>
+        <text class="carbon-unit">kgCO₂</text>
+      </view>
+      <view class="overview-item">
+        <text class="carbon-label">本周</text>
+        <text class="carbon-value">{{view.carbonWeekText}}</text>
+        <text class="carbon-unit">kgCO₂</text>
+      </view>
+      <view class="overview-item">
+        <text class="carbon-label">本月</text>
+        <text class="carbon-value">{{view.carbonMonthText}}</text>
+        <text class="carbon-unit">kgCO₂</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <text class="fine-print">折算系数 {{view.carbonFactor}} kgCO₂/kWh，来自{{view.carbonScope}}；仅用于教育性估算展示，不用于碳交易或核算结论。</text>
+  </view>
+
+  <view class="sim-footer">{{view.notice}}</view>
+</view>

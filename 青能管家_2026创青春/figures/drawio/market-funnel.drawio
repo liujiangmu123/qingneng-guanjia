@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="market-funnel" name="市场测算漏斗">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0" background="#F7F2E8">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdrTitle" value="市场测算｜从全国基数到三年经营目标" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="36" width="1050" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrSub" value="以学校为付费客户；TAM 与 SAM 为价格假设下的模型测算，非官方市场规模" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="94" width="980" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="青能管家 · 2026创青春 · 数据口径见 project-facts.json" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFFDF8;strokeColor=#D9D2C6;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1148" y="36" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="modelBadge" value="模型测算，非官方统计" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFE3DE;strokeColor=#FF786A;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1338" y="74" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hdrRule" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="72" y="140" width="1456" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;html=1;size=0.098;flipV=1;fillColor=#18231F;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="120" y="196" width="820" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;html=1;size=0.129;flipV=1;fillColor=#4C78E8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="382" width="620" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;html=1;size=0.19;flipV=1;fillColor=#B7F34A;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="320" y="568" width="420" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="f1T" value="TAM｜全国普通高校" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#F7F2E8;" vertex="1" parent="1">
+          <mxGeometry x="230" y="210" width="600" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="f1Num" value="2,952 所" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#B7F34A;" vertex="1" parent="1">
+          <mxGeometry x="230" y="242" width="600" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="f1Src" value="教育部《全国高等学校名单》· 截至 2026 年 6 月 17 日" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#D8E0DB;" vertex="1" parent="1">
+          <mxGeometry x="230" y="300" width="600" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="f2T" value="SAM｜甘肃省普通高校（理论上限情景）" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#FFFDF8;" vertex="1" parent="1">
+          <mxGeometry x="230" y="398" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="f2Num" value="49 所" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=34;fontStyle=1;fontColor=#FFFDF8;" vertex="1" parent="1">
+          <mxGeometry x="230" y="428" width="600" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="f2Sub" value="49 × 8 万元/校/年 ≈ 392 万元/年" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#DFE7FB;" vertex="1" parent="1">
+          <mxGeometry x="230" y="484" width="600" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="f3T" value="SOM｜三年基准情景" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="230" y="584" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="f3Num" value="第 3 年活跃 19 所" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=26;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="230" y="616" width="600" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="fArrow1" value="" style="html=1;rounded=0;endArrow=blockThin;endFill=1;startArrow=none;strokeColor=#56665F;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="360" as="sourcePoint" />
+            <mxPoint x="530" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fArrow2" value="" style="html=1;rounded=0;endArrow=blockThin;endFill=1;startArrow=none;strokeColor=#56665F;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="546" as="sourcePoint" />
+            <mxPoint x="530" y="568" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="banner" value="价格假设下的模型测算，非官方市场规模" style="rounded=1;absoluteArcSize=1;arcSize=52;html=1;fillColor=#FFE3DE;strokeColor=#FF786A;strokeWidth=2;fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="250" y="744" width="560" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="panel" value="" style="rounded=1;absoluteArcSize=1;arcSize=40;html=1;fillColor=#FFFDF8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="196" width="508" height="568" as="geometry" />
+        </mxCell>
+        <mxCell id="panelT" value="口径与假设" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1054" y="216" width="300" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="panelRule" value="" style="rounded=0;html=1;fillColor=#D9D2C6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1054" y="264" width="440" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="1" style="ellipse;html=1;fillColor=#18231F;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#F7F2E8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="288" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="i1T" value="全国基数" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="284" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="i1B" value="普通高等学校共 2,952 所&lt;br&gt;教育部名单 · 截至 2026 年 6 月 17 日" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="312" width="390" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="2" style="ellipse;html=1;fillColor=#4C78E8;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#FFFDF8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="400" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="i2T" value="价格假设" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="396" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="i2B" value="按 8 万元/校/年中性软件服务假设&lt;br&gt;TAM ≈ 2,952 × 8 万 ≈ 2.36 亿元/年" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="424" width="390" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="3" style="ellipse;html=1;fillColor=#B7F34A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="512" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="i3T" value="甘肃理论上限" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="508" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="i3B" value="49 所为上限情景，非可成交数量&lt;br&gt;须逐校核验分户数据、接口与预算" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="536" width="390" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="4" style="ellipse;html=1;fillColor=#FF786A;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1056" y="624" width="36" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="i4T" value="三年经营目标" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="620" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="i4B" value="基准情景第 3 年活跃 19 所&lt;br&gt;属交付与销售计划，非市场份额" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="648" width="390" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="panelChip" value="仅含软件与运营服务，不含表计与配电改造" style="rounded=1;absoluteArcSize=1;arcSize=26;html=1;fillColor=#FFE3DE;strokeColor=none;fontFamily=Microsoft YaHei;fontSize=12;fontStyle=1;fontColor=#8B3B35;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1054" y="716" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="footSrc" value="来源：教育部《全国高等学校名单》（截至2026年6月17日）；测算过程与敏感性分析详见商业计划书市场章节。" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#56665F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="808" width="1100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="footCalc" value="根据公开资料及项目假设测算" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#18231F;" vertex="1" parent="1">
+          <mxGeometry x="72" y="838" width="400" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

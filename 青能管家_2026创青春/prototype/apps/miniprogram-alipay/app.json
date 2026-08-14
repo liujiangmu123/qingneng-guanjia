@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/trend/trend",
+    "pages/tasks/tasks",
+    "pages/profile/profile",
+    "pages/alerts/alerts",
+    "pages/scenario/scenario",
+    "pages/about/about"
+  ],
+  "window": {
+    "defaultTitle": "青能管家",
+    "titleBarColor": "#167856",
+    "backgroundColor": "#F3F6F2"
+  },
+  "tabBar": {
+    "textColor": "#8A9A90",
+    "selectedColor": "#167856",
+    "backgroundColor": "#FFFFFF",
+    "items": [
+      {
+        "pagePath": "pages/home/home",
+        "name": "首页"
+      },
+      {
+        "pagePath": "pages/trend/trend",
+        "name": "趋势"
+      },
+      {
+        "pagePath": "pages/tasks/tasks",
+        "name": "低碳"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "name": "我的"
+      }
+    ]
+  }
+}
