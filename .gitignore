@@ -1,0 +1,30 @@
+# Node（原型三端）
+node_modules/
+.vite/
+dist/
+.expo/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 压缩包与大型二进制
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+*.dmg
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+credentials.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
