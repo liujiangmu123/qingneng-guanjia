@@ -77,9 +77,9 @@ export default function NotFoundPage() {
 
   return (
     <div className="not-found shell page">
-      <span>404 / PAGE NOT FOUND</span>
-      <h1>这条能源线路还没接通。</h1>
-      <p>你访问的页面不存在。放心，演示状态都还在——一切仍是原型仿真。</p>
+      <span>页面不存在</span>
+      <h1>没有这个页面。</h1>
+      <p>地址不对，或者这一页已经挪走了。回到用电页就能接着看。</p>
       <BrokenCircuitArt />
       <div className="not-found__actions">
         <Link className="button button--primary" to="/">

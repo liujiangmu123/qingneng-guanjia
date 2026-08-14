@@ -13,12 +13,12 @@ import { AccordionItem } from '../components/AccordionItem'
 import { usePageTitle } from '../lib/usePageTitle'
 
 export default function DataPage() {
-  usePageTitle('数据与隐私')
+  usePageTitle('数据说明')
   const [activeLayer, setActiveLayer] = useState<'collect' | 'explain' | 'act'>('collect')
   const layerContent = {
     collect: {
       title: '采集：只取完成目的所需的数据',
-      text: '原型假设以宿舍聚合能耗、时间戳和数据质量状态为主。身份数据采用化名标识，并与原始能耗分开存放。',
+      text: '只用到宿舍用电、时间和数据是否完整。寝室用代号，不和姓名绑在一起。',
       items: ['15 分钟级宿舍分户用能', '7号楼北楼 1—6 层与匿名宿舍代号', '数据质量与 23:00 断电校历标签'],
     },
     explain: {
@@ -51,13 +51,8 @@ export default function DataPage() {
           </div>
           <div className="data-hero__copy">
             <p>
-              演示样本：7号学生宿舍楼北楼 36 间六人间、216 人、2026-03-09 至 03-29、15 分钟粒度。
-              23:00 断电，无空调、无电采暖、无宿舍电热水器。这是产品设计说明，不是已部署系统。
+              这栋楼 36 间六人间，15 分钟读一次表。晚上 23:00 断电，没有空调，也没有电热水器。
             </p>
-            <span className="prototype-badge prototype-badge--light">
-              <Database size={13} />
-              原型场景化仿真
-            </span>
           </div>
         </div>
       </section>
@@ -65,8 +60,7 @@ export default function DataPage() {
       <section className="data-journey shell">
         <div className="section-heading">
           <div>
-            <span className="section-index">01 / 数据旅程</span>
-            <h2>从读数到行动，中间不省略解释。</h2>
+            <h2>从读数到提醒，中间不跳过解释。</h2>
           </div>
           <p>点击三个环节，查看每一步建议处理什么、明确不做什么。</p>
         </div>
@@ -120,7 +114,7 @@ export default function DataPage() {
         <div className="shell">
           <div className="section-heading">
             <div>
-              <span className="section-index">02 / 隐私原则</span>
+              <span className="section-index">怎么保护</span>
               <h2>默认克制，而不是事后补救。</h2>
             </div>
           </div>
@@ -161,43 +155,40 @@ export default function DataPage() {
       <section className="data-details shell">
         <div className="section-heading">
           <div>
-            <span className="section-index">03 / 字段与口径</span>
-            <h2>展开查看原型中的数据约定。</h2>
+            <h2>这里会用到哪些数。</h2>
           </div>
         </div>
         <div className="accordion-list">
-          <AccordionItem title="原型会展示哪些数据？" eyebrow="DATA SCOPE" defaultOpen>
+          <AccordionItem title="会用到哪些数据？" eyebrow="范围" defaultOpen>
             <div className="field-grid">
               <div>
-                <strong>能耗读数</strong>
-                <p>仿真电量、功率、时间戳、空间与回路标签。</p>
+                <strong>用电读数</strong>
+                <p>电量、功率、时间和寝室代号。</p>
               </div>
               <div>
-                <strong>解释上下文</strong>
-                <p>仿真宿舍类型、校历标签、数据完整度与历史基线版本。</p>
+                <strong>用来解释的上下文</strong>
+                <p>是否工作日、数据是否完整、这间寝室自己的近期习惯。</p>
               </div>
               <div>
-                <strong>行动记录</strong>
-                <p>任务完成状态、积分与活动参与的仿真记录。</p>
+                <strong>你做过的事</strong>
+                <p>任务有没有勾、积分、活动有没有参加。</p>
               </div>
             </div>
           </AccordionItem>
-          <AccordionItem title="“异常”是如何产生的？" eyebrow="EXPLANATION">
+          <AccordionItem title="“异常”是怎么来的？" eyebrow="判断">
             <p>
-              原型先比较同空间、同周期与相似条件下的参考区间，再标记持续偏离或读数跳变。
-              异常只表示“值得检查”，不能直接推断浪费、故障或某个人的行为。
+              先跟这间寝室自己最近同样的日子、同样的时段比。持续偏高或读数跳了，才标出来请你看一眼。
+              不表示一定浪费，更不会点名是谁干的。
             </p>
           </AccordionItem>
-          <AccordionItem title="活动效果可以证明节能吗？" eyebrow="EFFECT">
+          <AccordionItem title="活动前后变化能证明节电吗？" eyebrow="活动">
             <p>
-              不能。前后差异可能同时受天气、作息、参与人群与设备变化影响。
-              原型只展示校正后的相关变化，并明确标注“仿真”；真实评估仍需严谨的对照设计。
+              不能单独证明。天气、作息、谁在寝室都会影响用电。前后对比只说明这段时间数怎么变。
             </p>
           </AccordionItem>
-          <AccordionItem title="数据应该保存多久？" eyebrow="RETENTION">
+          <AccordionItem title="数据会留多久？" eyebrow="保存">
             <p>
-              原型不实际存储个人数据。若未来进入真实设计，应按用途设置最短保存期，
-              到期删除或进一步聚合，并向使用者说明查询、更正和退出机制。
+              任务勾选和已读状态只存在这台设备。用电读数按寝室代号汇总，不存姓名和证件号。
             </p>
           </AccordionItem>
         </div>
@@ -206,25 +197,24 @@ export default function DataPage() {
       <section className="limitations-section">
         <div className="shell limitations-layout">
           <div>
-            <span className="section-index">04 / 当前限制</span>
-            <h2>这是可交互的产品假设，不是已投入运行的系统。</h2>
+            <h2>有几件事不会做。</h2>
           </div>
           <ul>
             <li>
               <CircleAlert size={17} />
-              <span>未连接任何真实表计、校园系统或学生账户。</span>
+              <span>不看聊天、定位，也不认具体是哪个人。</span>
             </li>
             <li>
               <CircleAlert size={17} />
-              <span>所有数值、异常、积分与活动效果均由同一套场景化仿真生成。</span>
+              <span>不做全楼用电排名。</span>
             </li>
             <li>
               <CircleAlert size={17} />
-              <span>未开展真实试点，不能据此声明节能量或行为改变。</span>
+              <span>不拿用电曲线判断谁在不在寝室。</span>
             </li>
             <li>
               <CircleAlert size={17} />
-              <span>隐私设计仍需在真实落地前完成法律、伦理与安全评估。</span>
+              <span>不替代空开，也不下处分结论。</span>
             </li>
           </ul>
         </div>

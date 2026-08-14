@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Bell, ChevronDown, Database, Menu, Settings, UserRound, X } from 'lucide-react'
+import { Bell, ChevronDown, Menu, Settings, UserRound, X } from 'lucide-react'
 import { buildNotifications, visibleScenarios } from '../data'
 import { getRoleInfo, isManagerRole } from '../lib/constants'
 import { isKindEnabled, useAppState } from '../state/app-state'
@@ -29,16 +29,16 @@ export function AppHeader() {
   const navItems: NavItem[] = [
     { to: '/', label: '首页', end: true },
     manager
-      ? { to: '/school', label: '学校管理端', end: false }
-      : { to: '/student', label: '学生端', end: false },
-    { to: '/report', label: '周期报告', end: false },
-    { to: '/data', label: '数据与隐私', end: false },
+      ? { to: '/school', label: '楼栋工作台', end: false }
+      : { to: '/student', label: '我的用电', end: false },
+    { to: '/report', label: '报告', end: false },
+    { to: '/data', label: '数据说明', end: false },
   ]
 
   const mobileExtras: NavItem[] = [
-    { to: '/notifications', label: '通知中心', end: false },
+    { to: '/notifications', label: '通知', end: false },
     { to: '/settings', label: '设置', end: false },
-    { to: '/welcome', label: '切换演示身份', end: false },
+    { to: '/welcome', label: '切换身份', end: false },
   ]
 
   const unreadCount = useMemo(() => {
@@ -68,7 +68,7 @@ export function AppHeader() {
             <BrandMark />
             <span>
               <strong>青能管家</strong>
-              <small>高校宿舍低碳生活助手</small>
+              <small>7号学生宿舍楼北楼</small>
             </span>
           </Link>
 
@@ -77,10 +77,6 @@ export function AppHeader() {
           </nav>
 
           <div className="header-actions">
-            <span className="prototype-badge">
-              <Database size={13} aria-hidden="true" />
-              原型仿真 · {scenario.clock.date}
-            </span>
             <NavLink
               className={({ isActive }) =>
                 isActive ? 'icon-button is-active' : 'icon-button'
@@ -112,8 +108,8 @@ export function AppHeader() {
               <Link
                 className="role-chip"
                 to="/welcome"
-                title="切换演示身份"
-                aria-label={`当前身份：${roleInfo.label}，点击切换演示身份`}
+                title="切换身份"
+                aria-label={`当前身份：${roleInfo.label}，点击切换`}
               >
                 <UserRound size={14} aria-hidden="true" />
                 <span>{roleInfo.label}</span>
@@ -143,13 +139,13 @@ export function AppHeader() {
         <div className="scenario-bar__inner">
           <div className="scenario-context">
             <span className="scenario-context__label">
-              演示日期 {scenario.clock.dateText} {scenario.clock.weekday}
+              {scenario.clock.dateText} {scenario.clock.weekday}
             </span>
-            <strong>{scenario.name}</strong>
-            <span>{scenario.description}</span>
+            <strong>{scenario.focusDorm.id}</strong>
+            <span>更新至 {scenario.clock.updatedTo}</span>
           </div>
           <label className="scenario-select">
-            <span>切换仿真场景</span>
+            <span>查看记录</span>
             <select
               value={scenario.id}
               onChange={(event) => setScenarioId(event.target.value)}

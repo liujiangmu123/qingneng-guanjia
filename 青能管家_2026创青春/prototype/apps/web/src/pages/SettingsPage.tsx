@@ -12,7 +12,7 @@ import {
 } from 'lucide-react'
 import { Switch } from '../components/Switch'
 import { notificationKindMeta } from '../data'
-import { STORAGE_PREFIX, getRoleInfo } from '../lib/constants'
+import { getRoleInfo } from '../lib/constants'
 import { usePageTitle } from '../lib/usePageTitle'
 import { useAppState, type Settings } from '../state/app-state'
 import { useToast } from '../state/toast'
@@ -109,8 +109,8 @@ export default function SettingsPage() {
     }
     resetDemo()
     showToast({
-      title: '演示数据已清除',
-      description: '身份、任务、复核与通知状态均已重置',
+      title: '本机记录已清除',
+      description: '身份、任务、复核与通知状态已重置',
       tone: 'info',
     })
     navigate('/welcome', { replace: true })
@@ -121,11 +121,11 @@ export default function SettingsPage() {
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>设置 · SETTINGS</span>
+            <span>设置</span>
             <i />
           </p>
-          <h1>把演示调到你喜欢的样子。</h1>
-          <p>全部选项仅保存在本机浏览器（localStorage，键前缀 {STORAGE_PREFIX}）</p>
+          <h1>按自己习惯来。</h1>
+          <p>这些选项只存在这台设备上。</p>
         </div>
       </section>
 
@@ -133,7 +133,7 @@ export default function SettingsPage() {
         <section className="panel settings-panel" aria-labelledby="identity-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">IDENTITY / 演示身份</span>
+              <span className="panel-kicker">身份</span>
               <h2 id="identity-heading">当前身份</h2>
             </div>
             <UserRound size={20} aria-hidden="true" />
@@ -149,18 +149,18 @@ export default function SettingsPage() {
               </div>
             </div>
           ) : (
-            <p className="settings-empty-hint">尚未选择演示身份。</p>
+            <p className="settings-empty-hint">还没选择身份。</p>
           )}
           <Link className="button button--secondary button--small" to="/welcome">
             <ArrowRightLeft size={15} aria-hidden="true" />
-            切换演示身份
+            切换身份
           </Link>
         </section>
 
         <section className="panel settings-panel" aria-labelledby="notify-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">NOTIFICATIONS / 提醒偏好</span>
+              <span className="panel-kicker">提醒</span>
               <h2 id="notify-heading">哪些提醒对你有用？</h2>
             </div>
             <BellRing size={20} aria-hidden="true" />
@@ -188,7 +188,7 @@ export default function SettingsPage() {
         <section className="panel settings-panel" aria-labelledby="profile-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">PROFILE / 个性化</span>
+              <span className="panel-kicker">称呼</span>
               <h2 id="profile-heading">匿名昵称</h2>
             </div>
             <Sparkles size={20} aria-hidden="true" />
@@ -218,14 +218,14 @@ export default function SettingsPage() {
             </div>
           </div>
           <p className="setting-footnote">
-            昵称仅用于本机演示的问候与匿名展示，符合「默认匿名」隐私原则。
+            只用来打招呼，不会当成真实姓名。
           </p>
         </section>
 
         <section className="panel settings-panel" aria-labelledby="motion-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">MOTION / 动效</span>
+              <span className="panel-kicker">动效</span>
               <h2 id="motion-heading">动效强度</h2>
             </div>
             <Wind size={20} aria-hidden="true" />
@@ -255,14 +255,13 @@ export default function SettingsPage() {
         <section className="panel settings-panel settings-panel--danger" aria-labelledby="data-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">DATA / 演示数据</span>
-              <h2 id="data-heading">清除演示数据</h2>
+              <span className="panel-kicker">本机</span>
+              <h2 id="data-heading">清除本机记录</h2>
             </div>
             <Database size={20} aria-hidden="true" />
           </div>
           <p className="settings-data-copy">
-            以下状态保存在本机浏览器中：演示身份、当前场景、任务完成、事件复核、
-            通知已读与设置项。清除后将回到演示进入页，方便重新开始一场干净的演示。
+            身份、当前记录、任务勾选、复核和已读通知都存在这台设备上。清掉之后会回到选择身份页。
           </p>
           <button
             type="button"
@@ -271,11 +270,9 @@ export default function SettingsPage() {
             onClick={handleReset}
           >
             <Trash2 size={16} aria-hidden="true" />
-            {armedReset ? '再次点击，确认清除' : '清除演示数据'}
+            {armedReset ? '再点一次确认清除' : '清除本机记录'}
           </button>
-          <p className="setting-footnote">
-            此操作只影响本机浏览器的演示状态，不涉及任何真实数据。
-          </p>
+          <p className="setting-footnote">只清这台浏览器里的状态。</p>
         </section>
       </div>
     </div>

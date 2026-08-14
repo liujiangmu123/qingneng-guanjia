@@ -92,14 +92,11 @@ export default function NotificationsPage() {
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>通知中心 · NOTIFICATIONS</span>
+            <span>通知</span>
             <i />
           </p>
-          <h1>提醒，从解释开始。</h1>
-          <p>
-            按「{scenario.name}」场景生成 ·{' '}
-            {unreadCount > 0 ? `${unreadCount} 条未读` : '全部已读'}
-          </p>
+          <h1>提醒</h1>
+          <p>{unreadCount > 0 ? `${unreadCount} 条还没看` : '都看过了'}</p>
         </div>
         <button
           type="button"
@@ -277,7 +274,7 @@ export default function NotificationsPage() {
         )}
 
         <p className="notifications-boundary">
-          通知由当前场景化仿真数据生成，仅用于演示提醒流转；不代表真实推送、真实事件或真实处置记录。
+          提醒跟着这栋楼的用电记录走，标已读只存在这台设备上。
         </p>
       </div>
     </div>

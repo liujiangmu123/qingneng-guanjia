@@ -17,12 +17,11 @@ function AccessNotice({ allow }: { allow: RoleId[] }) {
         <span className="access-notice__icon">
           <LockKeyhole size={22} aria-hidden="true" />
         </span>
-        <p className="access-notice__kicker">分级可见 · 演示身份边界</p>
-        <h1>此页面对「{current?.label ?? '未选择身份'}」不可见</h1>
+        <p className="access-notice__kicker">权限不够</p>
+        <h1>这页只给{targets.map((item) => item.label).join('、')}看</h1>
         <p>
-          青能管家按职责划分可见范围，本页仅向
-          {targets.map((item) => item.label).join(' / ')}
-          开放。这正是产品隐私设计中「分级可见」原则的演示。
+          学生看本寝，宿管和后勤看楼栋。你现在的身份是
+          {current?.label ?? '还没选'}，进不去这一页。
         </p>
         <div className="access-notice__actions">
           {targets.map((target, index) => (
@@ -50,9 +49,7 @@ function AccessNotice({ allow }: { allow: RoleId[] }) {
             </Link>
           )}
         </div>
-        <p className="access-notice__note">
-          演示身份仅影响本机浏览器中的界面可见性；全部数据为原型仿真数据。
-        </p>
+        <p className="access-notice__note">换个身份就能进来，本寝数据不会被别人看见。</p>
       </div>
     </div>
   )

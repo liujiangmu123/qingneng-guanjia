@@ -75,16 +75,16 @@ export default function StudentPage() {
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>我的能源日常</span>
+            <span>我的用电</span>
             <i />
           </p>
           <h1>晚上好，{settings.nickname || '小青'}。</h1>
-          <p>{scenario.focusDorm.label}（以寝室为最小展示单元）</p>
+          <p>{scenario.focusDorm.label}</p>
         </div>
         <div className="dashboard-date">
-          <span>演示日期 · {scenario.clock.weekday}</span>
+          <span>{scenario.clock.weekday}</span>
           <strong>{scenario.clock.dateText}</strong>
-          <small>数据更新至 {scenario.clock.updatedTo}</small>
+          <small>更新至 {scenario.clock.updatedTo}</small>
         </div>
       </section>
 
@@ -92,8 +92,8 @@ export default function StudentPage() {
         <section className="panel today-panel" aria-labelledby="today-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">TODAY / 今日</span>
-              <h2 id="today-heading">用电和自己的基线比一比</h2>
+              <span className="panel-kicker">今日</span>
+              <h2 id="today-heading">和自己比一比</h2>
             </div>
             <span
               className={`status-chip status-chip--${steady ? 'green' : 'coral'}`}
@@ -129,17 +129,14 @@ export default function StudentPage() {
           </div>
           <div className="context-note">
             <Info size={17} aria-hidden="true" />
-            <span>
-              当前为<strong>{scenario.name}</strong>
-              。比较对象是这间宿舍自己的近期基线，不是全楼排名。
-            </span>
+            <span>只跟自己最近几天比，不跟别的寝室排名。</span>
           </div>
         </section>
 
         <section className="panel growth-panel" aria-labelledby="growth-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">GROWTH / 成长</span>
+              <span className="panel-kicker">积分</span>
               <h2 id="growth-heading">青芽 Lv.{scenario.student.level}</h2>
             </div>
             <Trophy size={22} aria-hidden="true" />
@@ -191,8 +188,8 @@ export default function StudentPage() {
         <section className="panel daycurve-panel" aria-labelledby="daycurve-heading">
           <div className="panel-heading panel-heading--chart">
             <div>
-              <span className="panel-kicker">TODAY / 当日曲线</span>
-              <h2 id="daycurve-heading">今日 15 分钟负荷</h2>
+              <span className="panel-kicker">今天</span>
+              <h2 id="daycurve-heading">今天怎么用的</h2>
             </div>
             <span className="data-freshness">
               <i /> 更新至 {scenario.clock.updatedTo} · 23:00 断电
@@ -248,8 +245,8 @@ export default function StudentPage() {
         <section className="panel trend-panel" aria-labelledby="student-trend-heading">
           <div className="panel-heading panel-heading--chart">
             <div>
-              <span className="panel-kicker">TREND / 趋势</span>
-              <h2 id="student-trend-heading">用电趋势</h2>
+              <span className="panel-kicker">趋势</span>
+              <h2 id="student-trend-heading">这几天</h2>
             </div>
             <div className="segmented-control" aria-label="趋势时间范围">
               <button
@@ -344,8 +341,8 @@ export default function StudentPage() {
         <section className="panel anomaly-panel" aria-labelledby="anomaly-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">WHY / 异常解释</span>
-              <h2 id="anomaly-heading">这段变化，可能发生了什么？</h2>
+              <span className="panel-kicker">提醒</span>
+              <h2 id="anomaly-heading">发生了什么</h2>
             </div>
             <span
               className={`severity severity--${scenario.student.anomaly.severity === '需留意' ? 'high' : 'low'}`}
@@ -397,18 +394,18 @@ export default function StudentPage() {
             </motion.ul>
           )}
           <div className="explanation-boundary">
-            这是基于曲线特征的可能解释，不识别具体个人行为，也不作为评价或处罚依据。
+            这是根据曲线做的判断，不是处分依据。
           </div>
           <Link className="panel-link" to="/notifications">
-            在通知中心查看全部提醒 <ArrowRight size={14} aria-hidden="true" />
+            查看全部提醒 <ArrowRight size={14} aria-hidden="true" />
           </Link>
         </section>
 
         <section className="panel tasks-panel" aria-labelledby="tasks-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">ACTION / 今日建议</span>
-              <h2 id="tasks-heading">选一件小事，今天完成</h2>
+              <span className="panel-kicker">建议</span>
+              <h2 id="tasks-heading">今天做一件就行</h2>
             </div>
             <span className="task-count tnum">
               {completedCount}/{tasks.length} 完成

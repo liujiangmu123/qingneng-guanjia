@@ -106,13 +106,13 @@ export default function SchoolPage() {
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>7号楼北楼工作台</span>
+            <span>楼栋工作台</span>
             <i />
           </p>
           <h1>7号学生宿舍楼北楼</h1>
           <p>
-            演示日期 {scenario.clock.dateText} {scenario.clock.weekday} · 36 间六人间样本 ·
-            数据更新至 {scenario.clock.updatedTo}
+            {scenario.clock.dateText} {scenario.clock.weekday} · 36 间寝室 · 更新至{' '}
+            {scenario.clock.updatedTo}
           </p>
           {roleInfo && (
             <span className="scope-chip">
@@ -169,7 +169,7 @@ export default function SchoolPage() {
         <section className="panel school-trend-panel" aria-labelledby="school-trend-heading">
           <div className="panel-heading panel-heading--chart">
             <div>
-              <span className="panel-kicker">OVERVIEW / 分时趋势</span>
+              <span className="panel-kicker">今日负荷</span>
               <h2 id="school-trend-heading">{selectedBuilding}今日负荷</h2>
             </div>
             <span className="data-freshness">
@@ -229,7 +229,7 @@ export default function SchoolPage() {
         <section className="panel distribution-panel" aria-labelledby="distribution-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">DISTRIBUTION / 分布</span>
+              <span className="panel-kicker">分层</span>
               <h2 id="distribution-heading">今日用电构成</h2>
             </div>
             <span className="unit-label">单位：kWh</span>
@@ -277,8 +277,8 @@ export default function SchoolPage() {
         <section className="panel event-panel" aria-labelledby="events-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">EVENTS / 异常事件</span>
-              <h2 id="events-heading">需要看一眼的变化</h2>
+              <span className="panel-kicker">待处理</span>
+              <h2 id="events-heading">需要看一眼</h2>
             </div>
             <span className="unit-label">显示 {visibleEvents.length} 项</span>
           </div>
@@ -394,7 +394,7 @@ export default function SchoolPage() {
         <section className="panel activity-panel" aria-labelledby="activity-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">CAMPAIGN / 活动效果</span>
+              <span className="panel-kicker">活动</span>
               <h2 id="activity-heading">活动前后观察</h2>
             </div>
             <label className="inline-select">
@@ -419,7 +419,7 @@ export default function SchoolPage() {
               <p>{selectedActivity.note}</p>
               <div className="activity-meta">
                 <span>
-                  <UserRound size={15} /> 仿真参与{' '}
+                  <UserRound size={15} />{' '}
                   {selectedActivity.participants.toLocaleString('zh-CN')} 人 / 18 寝
                 </span>
                 <span>
@@ -452,8 +452,8 @@ export default function SchoolPage() {
             <span>
               <strong>数据质量提示</strong>
               {scenario.id === 'data-quality'
-                ? '已标记采集跳变，相关时段不进入积分与成效计算。'
-                : `当前样本完整率 ${scenario.school.completeness.toFixed(2)}%，仍先看质量再下判断。`}
+                ? '有一段读数不连续，先不计入积分。'
+                : `数据完整率 ${scenario.school.completeness.toFixed(2)}%。先看质量，再下判断。`}
             </span>
           </div>
           <Link to="/data">

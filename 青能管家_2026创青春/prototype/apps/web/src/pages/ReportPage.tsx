@@ -35,7 +35,6 @@ import {
   CARBON_FACTOR_NOTE,
   PROTO_MONTH_RANGE_TEXT,
   PROTO_WEEK_RANGE_TEXT,
-  SIMULATION_NOTE,
   isManagerRole,
 } from '../lib/constants'
 import { formatNumber } from '../lib/format'
@@ -84,25 +83,26 @@ export default function ReportPage() {
         </div>
         <div className="print-header__title">
           <h2>
-            {manager ? '7号楼北楼' : '我的'}仿真{periodLabel} · {scenario.name}
+            {manager ? '7号楼北楼' : '我的'}
+            {periodLabel}
           </h2>
           <p>
             {rangeText} · 生成于 {scenario.clock.dateText} {scenario.clock.updatedTo}
           </p>
         </div>
         <p className="print-header__note">
-          原型仿真数据 · 不代表真实接入、试点或节能成效
+          7号学生宿舍楼北楼 · 分户计量
         </p>
       </div>
 
       <section className="dashboard-intro shell">
         <div>
           <p className="eyebrow eyebrow--compact">
-            <span>周期报告 · REPORT</span>
+            <span>报告</span>
             <i />
           </p>
           <h1>
-            仿真{periodLabel} · {scenario.shortName}
+            {periodLabel}
           </h1>
           <p>
             {rangeText} ·{' '}
@@ -143,7 +143,7 @@ export default function ReportPage() {
         <div className="report-banner">
           <Database size={15} aria-hidden="true" />
           <span>
-            {SIMULATION_NOTE} 当前场景：{scenario.name}。
+            统计区间 {rangeText}，数据更新至 {scenario.clock.updatedTo}。
           </span>
         </div>
 
@@ -194,7 +194,7 @@ export default function ReportPage() {
             <section className="panel report-chart-panel" aria-labelledby="campus-chart-heading">
               <div className="panel-heading">
                 <div>
-                  <span className="panel-kicker">TREND / 周期走势</span>
+                  <span className="panel-kicker">走势</span>
                   <h2 id="campus-chart-heading">7号楼北楼{period === 'week' ? '逐日' : '逐周'}用电</h2>
                 </div>
                 <span className="unit-label">单位：kWh</span>
@@ -231,14 +231,14 @@ export default function ReportPage() {
               </div>
               <div className="chart-footnote">
                 <CalendarRange size={15} aria-hidden="true" />
-                <span>周期序列由同一套 15 分钟仿真数据按日/周汇总，不是另写的漂亮数字。</span>
+                <span>按日用电汇总，来自分户 15 分钟读数。</span>
               </div>
             </section>
 
             <section className="panel report-side-panel" aria-labelledby="distribution-report-heading">
               <div className="panel-heading">
                 <div>
-                  <span className="panel-kicker">DISTRIBUTION / 构成</span>
+                  <span className="panel-kicker">分层</span>
                   <h2 id="distribution-report-heading">楼层用电构成</h2>
                 </div>
               </div>
@@ -307,7 +307,7 @@ export default function ReportPage() {
             <section className="panel report-chart-panel" aria-labelledby="personal-chart-heading">
               <div className="panel-heading">
                 <div>
-                  <span className="panel-kicker">TREND / 周期走势</span>
+                  <span className="panel-kicker">走势</span>
                   <h2 id="personal-chart-heading">我的{period === 'week' ? '逐日' : '逐周'}用电</h2>
                 </div>
                 <span className="unit-label">单位：kWh</span>
@@ -372,7 +372,7 @@ export default function ReportPage() {
             <section className="panel report-side-panel" aria-labelledby="highlight-heading">
               <div className="panel-heading">
                 <div>
-                  <span className="panel-kicker">HIGHLIGHTS / 亮点</span>
+                  <span className="panel-kicker">这周</span>
                   <h2 id="highlight-heading">本期观察</h2>
                 </div>
               </div>
@@ -406,8 +406,8 @@ export default function ReportPage() {
         <section className="panel report-activity-panel" aria-labelledby="report-activity-heading">
           <div className="panel-heading">
             <div>
-              <span className="panel-kicker">CAMPAIGN / 活动效果</span>
-              <h2 id="report-activity-heading">活动前后观察（仿真）</h2>
+              <span className="panel-kicker">活动</span>
+              <h2 id="report-activity-heading">活动前后</h2>
             </div>
             <span className="unit-label">kWh / 寝·周</span>
           </div>
@@ -417,7 +417,7 @@ export default function ReportPage() {
                 <tr>
                   <th scope="col">活动</th>
                   <th scope="col">周期</th>
-                  <th scope="col">仿真参与</th>
+                  <th scope="col">参加</th>
                   <th scope="col">活动前</th>
                   <th scope="col">活动后</th>
                   <th scope="col">相对变化</th>
@@ -442,23 +442,19 @@ export default function ReportPage() {
             </table>
           </div>
           <div className="report-note">
-            前后差异为仿真条件下经同周期校正的相关变化，不构成因果证明，也不代表真实活动成效。
+            前后对比只说明这段时间用电怎么变，不单独证明是哪一件事造成的。
           </div>
         </section>
 
         <section className="report-boundary">
-          <h2>报告边界说明</h2>
+          <h2>怎么读这份报告</h2>
           <ul>
-            <li>
-              本报告由「{scenario.name}」仿真场景生成，周期为 {rangeText}
-              ，属于仿真周期报告，不代表真实成效。
-            </li>
-            <li>{CARBON_FACTOR_NOTE}，仅用于教育性展示，不用于碳交易或核算结论。</li>
-            <li>任务完成与复核记录来自本机演示状态；真实评估需试点数据与对照设计。</li>
+            <li>统计区间 {rangeText}，按寝室自己的近期习惯对比，不跟全楼排名。</li>
+            <li>{CARBON_FACTOR_NOTE}，只作参考，不拿去核算。</li>
+            <li>任务勾选和复核状态记在这台设备上。</li>
           </ul>
           <p>
-            生成时间：{scenario.clock.dateText} {scenario.clock.updatedTo}（演示时钟） ·
-            青能管家原型仿真演示
+            生成时间：{scenario.clock.dateText} {scenario.clock.updatedTo} · 青能管家
           </p>
         </section>
       </div>

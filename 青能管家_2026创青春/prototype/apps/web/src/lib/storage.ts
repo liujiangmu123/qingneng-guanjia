@@ -14,7 +14,7 @@ export function writeStorage<T>(key: string, value: T): void {
   try {
     window.localStorage.setItem(key, JSON.stringify(value))
   } catch {
-    // 演示环境可能禁用本地存储，此时静默降级为内存态
+    // 本地存储不可用时退回内存态
   }
 }
 

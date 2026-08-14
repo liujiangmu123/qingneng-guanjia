@@ -2,8 +2,7 @@ import pack from '../data/webDemoPack.json'
 
 export const CARBON_FACTOR_KG_PER_KWH = 0.4471
 
-export const CARBON_FACTOR_NOTE =
-  '按甘肃 2023 年电力平均排放因子 0.4471 kgCO₂/kWh 估算，仅作教育性换算'
+export const CARBON_FACTOR_NOTE = '按甘肃电网排放因子估算'
 
 export const PROTO_DATE_TEXT = pack.clock.dateText
 export const PROTO_UPDATED_TEXT = pack.clock.updatedTo
@@ -38,29 +37,29 @@ export const ROLES: RoleInfo[] = [
   {
     id: 'student',
     label: '住宿学生',
-    kicker: 'FOR STUDENTS',
-    description: '查看本寝用电反馈、异常解释、轻任务与积分成长。',
-    scope: '7号学生宿舍楼北楼 · 3 层 · 7N-S14 寝（仿真样本）',
+    kicker: '学生',
+    description: '看本寝今天用了多少、和自己比怎样、有没有要处理的提醒。',
+    scope: '7号学生宿舍楼北楼 · 3层 · 7N-S14',
     home: '/student',
-    visiblePages: ['学生端', '通知中心', '周期报告', '数据与隐私'],
+    visiblePages: ['我的用电', '通知', '报告', '数据说明'],
   },
   {
     id: 'dorm-manager',
     label: '宿管员',
-    kicker: 'FOR DORM STAFF',
-    description: '关注负责楼栋的异常提醒，按流程完成现场复核。',
-    scope: '负责楼栋：7号学生宿舍楼北楼（36 间宿舍仿真样本）',
+    kicker: '宿管',
+    description: '看本楼提醒，到现场核一下再确认。',
+    scope: '7号学生宿舍楼北楼 · 1—6层',
     home: '/school',
-    visiblePages: ['学校管理端', '通知中心', '周期报告', '数据与隐私'],
+    visiblePages: ['楼栋工作台', '通知', '报告', '数据说明'],
   },
   {
     id: 'logistics-admin',
     label: '后勤管理员',
-    kicker: 'FOR CAMPUS OPS',
-    description: '纵览宿舍区用能态势、活动效果观察与数据质量。',
-    scope: '7号学生宿舍楼北楼 · 1—6 层（36 间仿真样本）',
+    kicker: '后勤',
+    description: '看全楼用电、待核查事项和活动前后变化。',
+    scope: '7号学生宿舍楼北楼 · 1—6层',
     home: '/school',
-    visiblePages: ['学校管理端', '通知中心', '周期报告', '数据与隐私'],
+    visiblePages: ['楼栋工作台', '通知', '报告', '数据说明'],
   },
 ]
 
