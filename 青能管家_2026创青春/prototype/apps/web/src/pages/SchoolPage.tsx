@@ -49,9 +49,7 @@ export default function SchoolPage() {
   const { showToast } = useToast()
   usePageTitle('学校管理端')
   const roleInfo = getRoleInfo(role)
-  const [selectedBuilding, setSelectedBuilding] = useState<BuildingKey>(
-    role === 'dorm-manager' ? '一号宿舍' : '宿舍区',
-  )
+  const [selectedBuilding, setSelectedBuilding] = useState<BuildingKey>('7号楼北楼')
   const [selectedEventId, setSelectedEventId] = useState('event-primary')
   const [reviewNote, setReviewNote] = useState('')
   const [activityId, setActivityId] = useState(scenario.school.activities[0].id)
@@ -73,7 +71,7 @@ export default function SchoolPage() {
     name: item.name,
     value: item.value,
   }))
-  const pieColors = ['#b7eb4a', '#24483c', '#72847b', '#ff7967', '#d9cfae']
+  const pieColors = ['#b7eb4a', '#24483c', '#72847b', '#ff7967', '#d9cfae', '#5a8270']
   const selectedStatus = effectiveStatus(selectedEvent.id, selectedEvent.status)
   const pendingCount = scenario.school.events.filter(
     (event) => effectiveStatus(event.id, event.status) === '待复核',
@@ -104,8 +102,8 @@ export default function SchoolPage() {
             <span>高校宿舍用能运营工作台</span>
             <i />
           </p>
-          <h1>宿舍区用能概览</h1>
-          <p>按仿真宿舍楼与楼层汇总 · 默认不展示个人身份信息</p>
+          <h1>7号宿舍楼北楼用能概览</h1>
+          <p>按 1—6 层与 36 间六人间寝室汇总 · 默认不展示个人身份信息</p>
           {roleInfo && (
             <span className="scope-chip">
               <ShieldCheck size={13} aria-hidden="true" />
@@ -165,7 +163,7 @@ export default function SchoolPage() {
               <h2 id="school-trend-heading">{selectedBuilding}今日负荷</h2>
             </div>
             <span className="data-freshness">
-              <i /> 仿真数据完整度 {scenario.id === 'data-quality' ? '76%' : '98.6%'}
+              <i /> 仿真数据完整度 {scenario.id === 'data-quality' ? '78.0%' : '99.99%'}
             </span>
           </div>
           <div className="building-tabs" role="group" aria-label="选择楼栋">
@@ -247,8 +245,8 @@ export default function SchoolPage() {
                 </PieChart>
               </ResponsiveContainer>
               <div>
-                <strong>5</strong>
-                <span>栋宿舍楼</span>
+                <strong>6</strong>
+                <span>层 (36寝)</span>
               </div>
             </div>
             <div className="distribution-list">

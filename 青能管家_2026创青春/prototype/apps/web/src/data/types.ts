@@ -6,12 +6,13 @@ export type TrendPoint = {
 
 export type SchoolTrendPoint = {
   label: string
-  宿舍区: number
-  一号宿舍: number
-  二号宿舍: number
-  三号宿舍: number
-  四号宿舍: number
-  五号宿舍: number
+  '7号楼北楼': number
+  '1层': number
+  '2层': number
+  '3层': number
+  '4层': number
+  '5层': number
+  '6层': number
 }
 
 export type SuggestedTask = {
@@ -28,7 +29,7 @@ export type AnomalyEvent = {
   location: string
   time: string
   severity: '高' | '中' | '低'
-  status: '待复核' | '观察中'
+  status: '待复核' | '观察中' | '已确认' | '需跟进'
   value: string
   baseline: string
   explanation: string
@@ -43,6 +44,13 @@ export type ActivityEffect = {
   before: number
   after: number
   note: string
+}
+
+export type DayCurvePoint = {
+  time: string
+  slot: number
+  power: number
+  occupancy: number
 }
 
 export type Scenario = {
@@ -61,6 +69,7 @@ export type Scenario = {
     streak: number
     weekTrend: TrendPoint[]
     monthTrend: TrendPoint[]
+    dayCurve?: DayCurvePoint[]
     anomaly: {
       title: string
       period: string

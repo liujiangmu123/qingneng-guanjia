@@ -44,10 +44,10 @@ export type CampusReport = {
   }>
 }
 
-const weekFactors = [1.02, 0.99, 1.05, 0.97, 1.01, 0.93, 1]
-const weekSeriesLabels = ['周一', '周二', '周三', '周四', '周五', '周六', '今天']
-const monthFactors = [0.99, 1.04, 0.96, 1]
-const monthSeriesLabels = ['第1周', '第2周', '第3周', '本周']
+const weekFactors = [0.98, 1.01, 1.05, 0.99, 1.03, 1.18, 1.15]
+const weekSeriesLabels = ['周一', '周二', '周三', '周四', '周五', '周六', '周日']
+const monthFactors = [1.03, 0.98, 0.99, 1.0]
+const monthSeriesLabels = ['第1周·基线', '第2周·任务', '第3周·跟踪', '全月·均值']
 
 export function buildPersonalReport(
   scenario: Scenario,
@@ -94,13 +94,16 @@ export function buildCampusReport(
     period === 'week'
       ? weekFactors.map((factor, index) => ({
           label: weekSeriesLabels[index],
-          用电: Math.round(dailyTotal * factor),
+          用电: roundTo(dailyTotal * factor, 1),
         }))
       : monthFactors.map((factor, index) => ({
           label: monthSeriesLabels[index],
-          用电: Math.round(dailyTotal * 7 * factor),
+          用电: roundTo(dailyTotal * 7 * factor, 1),
         }))
-  const totalKwh = series.reduce((total, point) => total + point.用电, 0)
+  const totalKwh = roundTo(
+    series.reduce((total, point) => total + point.用电, 0),
+    1,
+  )
 
   const statuses = scenario.school.events.map(
     (event) => reviewStatuses[`${scenario.id}:${event.id}`] ?? event.status,
@@ -109,7 +112,7 @@ export function buildCampusReport(
   return {
     totalKwh,
     deltaPercent: scenario.school.delta,
-    carbonKg: roundTo(totalKwh * CARBON_FACTOR_KG_PER_KWH, 0),
+    carbonKg: roundTo(totalKwh * CARBON_FACTOR_KG_PER_KWH, 1),
     series,
     distribution: scenario.school.distribution,
     events: {

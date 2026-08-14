@@ -25,11 +25,11 @@ export function EnergyGauge({
       <div className="energy-gauge__content">
         <span>今日用电</span>
         <strong>
-          <AnimatedNumber value={value} decimals={1} />
+          <AnimatedNumber value={value} decimals={2} />
         </strong>
         <small>kWh</small>
       </div>
-      <span className="energy-gauge__target">目标 {target} kWh</span>
+      <span className="energy-gauge__target">目标 {target.toFixed(2)} kWh</span>
     </div>
   )
 }

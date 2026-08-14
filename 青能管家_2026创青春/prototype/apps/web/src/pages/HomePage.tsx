@@ -24,7 +24,6 @@ import { useAppState } from '../state/app-state'
 export default function HomePage() {
   const { scenario, role, reducedMotion } = useAppState()
   usePageTitle()
-  const todayPoint = scenario.school.trend.at(-1)
   const manager = isManagerRole(role)
   const roleInfo = getRoleInfo(role)
 
@@ -96,19 +95,19 @@ export default function HomePage() {
             <span>原型仿真</span>
           </div>
           <div className="hero-energy">
-            <span>宿舍区今日用电</span>
+            <span>7号楼北楼今日用电</span>
             <strong>
               <AnimatedNumber value={scenario.school.total} format={formatNumber} />
               <small> kWh</small>
             </strong>
             <Delta value={scenario.school.delta} suffix="较参考日" />
           </div>
-          <div className="hero-chart" aria-label="宿舍区用电趋势图">
+          <div className="hero-chart" aria-label="7号楼北楼用电趋势图">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={scenario.school.trend}>
                 <Area
                   type="monotone"
-                  dataKey="宿舍区"
+                  dataKey="7号楼北楼"
                   stroke="#b7eb4a"
                   strokeWidth={2.5}
                   fill="#b7eb4a"
@@ -120,9 +119,9 @@ export default function HomePage() {
           </div>
           <div className="hero-visual__footer">
             <div>
-              <span>当前时段</span>
+              <span>晚间峰值时段</span>
               <strong className="tnum">
-                {todayPoint?.宿舍区.toLocaleString('zh-CN') ?? '—'} kW
+                {scenario.school.peak} (21:20—23:00)
               </strong>
             </div>
             <div>

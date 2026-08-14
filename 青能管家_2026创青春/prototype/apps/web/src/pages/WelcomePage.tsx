@@ -122,7 +122,7 @@ export default function WelcomePage() {
         )}
 
         <p className="welcome-note">
-          本页与全站数据均为确定性原型仿真，未接入任何真实校园系统、表计或学生账户；
+          本页与全站数据均为场景化原型仿真，未接入任何真实校园系统、表计或学生账户；
           身份选择只影响演示导航，不构成真实权限。
         </p>
       </div>

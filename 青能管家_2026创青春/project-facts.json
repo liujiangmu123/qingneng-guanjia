@@ -1,342 +1,80 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-08-13",
+  "lastUpdated": "2026-08-14",
   "project": {
     "name": "青能管家",
     "fullTitle": "青能管家——基于校园用能数据的高校宿舍低碳生活服务平台",
     "track": "消费新业态新模式新场景专项赛——创新组",
-    "stage": "概念验证与软件 MVP",
-    "oneLiner": "复用高校已有宿舍分户用能数据，把后台计量转化为学生看得懂、愿参与、能改善的低碳生活服务。",
+    "stage": "软件 MVP / 原型验证阶段",
+    "oneLiner": "复用高校已有宿舍分户用能数据，把后台计量转化为学生看得懂、愿参与、有反馈的低碳生活服务。",
     "directUsers": [
       "高校住宿学生"
     ],
     "payingCustomers": [
-      "高校",
-      "高校后勤部门",
-      "学生公寓管理部门",
-      "绿色校园建设相关部门",
-      "高校能源管理部门"
+      "高校（学校付费、学生免费，B2B2C 模式）"
     ],
-    "businessModel": "B2B2C：学校购买服务，学生免费使用",
-    "coreLoop": [
-      "数据接入",
-      "用能分析",
-      "行为反馈",
-      "异常提醒",
-      "节能建议",
-      "低碳积分",
-      "校园绿色激励"
-    ]
+    "corePrinciple": "不重造电表、不重做配电系统，在已有分户计量数据上增加学生服务层与行为反馈层。"
   },
-  "competition": {
-    "name": "2026年“创青春”甘肃省青年创新创业大赛",
-    "nationalEdition": "第十三届中国青年创青春大赛",
-    "theme": "青春为中国式现代化挺膺担当",
-    "selectedSpecial": "消费新业态新模式新场景专项赛",
-    "selectedGroup": "创新组",
-    "groupDefinition": "2026年4月30日（含）前未完成企业登记注册，尚处于概念构思、市场调研、商业计划书撰写阶段的创意项目。",
-    "participantRequirements": {
-      "age": "40周岁（含）以下，即1986年4月30日及以后出生的中国公民",
-      "teamSize": "个人或团队均可，项目团队总人数不超过5人",
-      "firstApplicant": "未登记注册项目的第一申报人须为产品开发、项目设计主要负责人"
-    },
-    "projectRequirements": [
-      "符合国家法律法规和相关产业政策、发展导向",
-      "体现积极向上价值取向和奋斗精神，社会信誉良好",
-      "拥有独特产品、服务、技术或商业模式，具有良好经济效益或较大投资价值潜力"
-    ],
-    "innovationGroupSubmission": [
-      "商业计划书，详细介绍市场调研、创业构想、项目发展等",
-      "可选：专利、奖项、技术等级等省级以上行业主管部门出具的证书或证明"
-    ],
-    "deadline": "参赛团队须于2026-08-20前完成官网报名及校内/属地材料提交；推荐单位须于2026-08-25前统一报送盖章材料",
-    "submission": [
-      "在“创青春”官方网站 cqc.yeeol.com 完成注册报名",
-      "按校内通知将项目报名材料同步报送至指定邮箱或本校负责部门"
-    ],
-    "portalFields": {
-      "themeImage": "PDF 或 JPEG，单个文件不超过 50MB，最多 1 个；PNG 仅作为设计源文件，不直接作为最终上传格式",
-      "optionalCertificates": "专利、获奖、技术等级等真实证明材料，最多 5 个；没有则不上传",
-      "shortDescription": "不超过 50 字",
-      "longTextFields": [
-        "项目定位：不超过 2000 字",
-        "商业模式：不超过 2000 字",
-        "创新性：不超过 2000 字",
-        "社会价值：不超过 2000 字",
-        "团队能力：不超过 2000 字",
-        "同业竞争优势：不超过 2000 字"
-      ],
-      "projectPlan": "PDF、DOC 或 DOCX，单个文件不超过 50MB",
-      "pitchDeck": "PDF、PPT 或 PPTX，单个文件不超过 50MB",
-      "note": "字段与限额来自本地省赛通知可见页；报名表、推荐表及系统实时校验仍须以完整附件和官网为准。"
-    },
-    "eventSchedule": {
-      "onlineReview": "预计2026-09-05前后",
-      "provincialFinal": "预计2026年9月下旬在兰州举行",
-      "onSiteTeamLimit": "现场参赛人员不超过2人"
-    },
-    "source": {
-      "publisher": "共青团兰州大学委员会",
-      "title": "关于组织参加第十三届中国青年创青春大赛和2026年“创青春”甘肃省青年创新创业大赛的通知",
-      "published": "2026-07-22",
-      "url": "https://tuanwei.lzu.edu.cn/tuanweigonggao/2026/0722/335161.html",
-      "accessed": "2026-08-13"
-    },
-    "unverifiedPortalDetails": "通知未规定 PPT 必须为 10—12 页，也未在当前可见页明确路演时长；10—12 页、3/5 分钟讲稿均为内部演示优化目标。完整附件1、附件4、校内截止与盖章流程仍须补齐核验。"
+  "simulationFacts": {
+    "referenceBuilding": "7号学生宿舍楼北楼",
+    "dormType": "6人间",
+    "sampleDorms": 36,
+    "sampleStudents": 216,
+    "period": "2026-03-09 ～ 2026-03-29（正常春季教学期 21 天）",
+    "resolution": "15 min",
+    "powerCutoff": "23:00 准时断电（照明与墙插停电），功率严格归零；06:30 恢复供电",
+    "appliancesBoundary": "无空调、北方集中供暖无电采暖、集中锅炉供热公共浴室无宿舍电热水器",
+    "weekdaySchedule": "早间小峰(07:30-08:30) → 上课低谷(~80%离寝) → 午间小峰(12:40-13:50) → 晚自习离寝低谷(19:20-21:00) → 返寝主峰(21:20-23:00) → 23:00 归零",
+    "weekendSchedule": "约一半外出/一半在寝，白天负荷高于工作日，无晚自习低谷，21:20 晚峰，23:00 归零",
+    "taskEvaluation": "18 间参与宿舍呈现参差改善（平均改善 4%~8%），18 间对照组自然波动",
+    "demoDate": "2026-03-18",
+    "demoDorm": "7N-S12 (3层)"
   },
-  "truthBoundaries": {
-    "prototypeData": "当前原型采用确定性仿真宿舍用能数据完成业务逻辑和产品功能验证，实际部署阶段将根据学校既有分户计量系统的数据条件进行接口适配。",
-    "dataAccess": "当前未接入任何学校真实能源管理系统。正式产品采用数据适配层，按校支持 API、数据库只读视图、文件交换或既有能源平台接口。",
-    "safety": "产品只提供异常用电辅助识别、风险提示和人工复核线索，不替代漏电保护器、空气开关或学校既有安全制度，不承诺防止火灾或杜绝事故。",
-    "validation": "当前没有声称完成真实问卷、真实校园试点、签约客户、营业收入、融资、专利授权或经实测证实的节能率。",
-    "marketAndFinance": "市场规模、价格、成本、收入与利润均属于基于公开资料和明确假设的项目商业模型测算，需在试点和正式运营中验证。"
-  },
-  "verifiedPublicFacts": {
-    "chinaHigherEducation2025": {
-      "institutionsTotal": 3167,
-      "regularInstitutions": 2919,
-      "adultInstitutions": 248,
-      "regularAndVocationalStudents": 39539600,
-      "higherEducationTotalScale": 48725700,
-      "source": {
-        "publisher": "中华人民共和国教育部",
-        "title": "2025年全国教育事业发展统计公报",
-        "published": "2026-07-06",
-        "url": "http://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html",
-        "accessed": "2026-08-13"
-      }
-    },
-    "chinaInstitutionsLatest2026": {
-      "regularInstitutions": 2952,
-      "undergraduateInstitutions": 1412,
-      "vocationalInstitutions": 1540,
-      "asOf": "2026-06-17",
-      "source": {
-        "publisher": "中华人民共和国教育部",
-        "title": "全国高等学校名单（截至2026年6月17日）",
-        "published": "2026-06-18",
-        "url": "http://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html",
-        "accessed": "2026-08-13"
-      }
-    },
-    "gansuHigherEducation": {
-      "regularInstitutionsReferenceYear2023": 50,
-      "regularInstitutionsLatest2026": 49,
-      "regularAndVocationalStudentsLatestPublished": 679700,
-      "sourceInstitutions": {
-        "publisher": "中华人民共和国教育部",
-        "title": "高等教育学校（机构）数（2023）",
-        "published": "2025-01-20",
-        "url": "http://www.moe.gov.cn/jyb_sjzl/moe_560/2023/gedi/202501/t20250120_1176264.html",
-        "accessed": "2026-08-13"
-      },
-      "sourceStudents": {
-        "publisher": "甘肃省统计局（甘肃一带一路网转载统计公报）",
-        "title": "2025年甘肃省国民经济和社会发展统计公报·科学技术和教育",
-        "published": "2026-03-23",
-        "url": "https://ydyl.gansu.gov.cn/gsydyl/news/gsdt/202603/t20260323_34819.html",
-        "accessed": "2026-08-13"
-      },
-      "sourceInstitutionsLatest": {
-        "publisher": "中华人民共和国教育部",
-        "title": "全国高等学校名单（截至2026年6月17日）",
-        "published": "2026-06-18",
-        "url": "http://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html",
-        "accessed": "2026-08-13"
-      }
-    },
-    "policy": [
-      {
-        "publisher": "中华人民共和国教育部",
-        "title": "绿色低碳发展国民教育体系建设实施方案",
-        "published": "2022-11-08",
-        "url": "http://www.moe.gov.cn/srcsite/A03/moe_1892/moe_630/202211/t20221108_979321.html",
-        "relevance": "鼓励建立校园能耗监测体系，对能耗数据实时跟踪和精准分析，并以绿色学校和低碳生活方式实现育人。",
-        "accessed": "2026-08-13"
-      },
-      {
-        "publisher": "国家机关事务管理局",
-        "title": "关于2025年公共机构节约能源资源工作安排的通知",
-        "published": "2025-02-07",
-        "url": "https://www.gov.cn/zhengce/zhengceku/202502/content_7002460.htm",
-        "relevance": "强调公共机构绿色低碳转型、能源统计核算和市场化节能机制。",
-        "accessed": "2026-08-13"
-      }
-    ],
-    "carbonEmissionFactor": {
-      "valueKgCO2PerKwh": 0.4471,
-      "scope": "甘肃省2023年电力平均二氧化碳排放因子",
-      "nationalReferenceKgCO2PerKwh": 0.5306,
-      "usage": "仅用于原型中用电量到碳排放量的教育性估算展示，需注明估算口径；不用于任何碳交易或核算结论。",
-      "source": {
-        "publisher": "生态环境部、国家统计局",
-        "title": "关于发布2023年电力二氧化碳排放因子的公告（公告2025年第47号）",
-        "published": "2025-12-31",
-        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/t20251231_1139517.html",
-        "attachment": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/W020251231726284332528.pdf",
-        "accessed": "2026-08-14"
-      }
-    },
-    "procurementBenchmarks": [
-      {
-        "project": "中国科学院大学校园能源管理平台系统",
-        "amountCny": 1060000,
-        "scopeNote": "校园能源管理软件、统一认证和数据中台对接",
-        "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202501/t20250126_24125509.htm"
-      },
-      {
-        "project": "浙江树人学院一楼一册智慧能源监管平台",
-        "amountCny": 400000,
-        "scopeNote": "平台项目；公告列示系统软件单项 8 万元，成交总额 40 万元",
-        "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202508/t20250805_25103279.htm"
-      },
-      {
-        "project": "上海交通大学博士生公寓能耗监测及分项计量系统",
-        "amountCny": 806929,
-        "scopeNote": "包含建设安装和校园平台接入，远传表计不在采购范围内",
-        "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202503/t20250326_24352251.htm"
-      },
-      {
-        "project": "乐山师范学院能源监控平台",
-        "amountCny": 1880000,
-        "scopeNote": "包含多级计量和照明改造、软硬件部署及三年服务",
-        "url": "https://xinxgk.lsnu.edu.cn/info/1043/3479.htm"
-      }
-    ]
-  },
-  "modelAssumptions": {
-    "accommodationRateRange": {
-      "low": null,
-      "base": null,
-      "high": null,
-      "note": "未找到全国统一官方住宿率，不在正式市场规模结论中代入比例。用户规模须在逐校获得真实床位与入住数据后计算。"
-    },
-    "pricingCny": {
-      "singleBuildingPilot": {
-        "total": [
-          15000,
-          30000
-        ],
-        "term": "3个月",
-        "creditToFormalContract": "建议将试点费的30%—50%抵扣正式合同"
-      },
-      "saasAnnual": {
-        "formula": "基础费3万元 + 有效床位数×4—8元/年",
-        "minimum": 48000,
-        "typical": 80000,
-        "upperReference": 250000
-      },
-      "interfaceAndInitialDeployment": {
-        "oneOff": [
-          20000,
-          80000
-        ]
-      },
-      "privateDeployment": {
-        "oneOff": [
-          150000,
-          350000
-        ],
-        "annualMaintenanceRate": "部署价的15%—20%"
-      },
-      "campaignOperation": [
-        10000,
-        50000
-      ],
-      "customDevelopmentPerPersonDay": [
-        1200,
-        2000
-      ],
-      "note": "青能管家定位为既有计量平台之上的轻量学生服务层，报价应显著低于含硬件和工程改造的综合能源平台公开采购金额。"
-    },
-    "threeYearScenario": {
-      "newSchools": [
-        2,
-        6,
-        12
-      ],
-      "activeSchools": [
-        2,
-        8,
-        19
-      ],
-      "recognizedRevenueCny": [
-        240000,
-        880000,
-        2000000
-      ],
-      "grossProfitCny": [
-        160000,
-        604000,
-        1394000
-      ],
-      "fixedExpenseCny": [
-        750000,
-        1050000,
-        1350000
-      ],
-      "ebitdaCny": [
-        -590000,
-        -446000,
-        44000
-      ],
-      "drivers": {
-        "saasAnnualPerSchool": 80000,
-        "deploymentPerNewSchool": 40000,
-        "directCostPerNewSchool": 40000,
-        "directCostPerRenewalSchool": 18000,
-        "renewalRate": 0.85
-      },
-      "note": "基准情景模型目标，不是已实现业绩；第三年仅接近经营盈亏平衡，最终文档必须展示驱动假设和敏感性分析。"
-    },
-    "marketCalculation": {
-      "tamInstitutionFormula": "2,952 所普通高校 × 8 万元/校/年中性软件服务假设 = 2.3616 亿元/年",
-      "samGansuFormula": "甘肃49所普通高校为理论上限；实际SAM须逐校满足宿舍、分户数据、接口开放、牵头部门和预算路径条件。若仅作上限情景：49 × 8万元 = 392万元/年。",
-      "somThreeYearFormula": "基准情景第3年活跃19所学校；属于团队交付能力与销售计划，不代表现有份额。",
-      "note": "人民币TAM/SAM属于价格假设下的理论情景，不是官方市场规模。住宿率、数据就绪率和真实成交价格尚无充分证据；TAM/SAM仅计算软件与运营服务，不纳入表计和配电改造。"
-    }
-  },
-  "demoScenarios": [
+  "fiveScenarios": [
     {
       "id": "normal",
-      "name": "正常宿舍",
-      "message": "用能处于该宿舍历史合理区间。"
+      "name": "正常教学日",
+      "kicker": "基线",
+      "desc": "符合正常作息与基线规律，展示早峰、晚自习低谷、21:20晚峰与23:00归零。"
+    },
+    {
+      "id": "study-light",
+      "name": "晚自习离寝未关灯",
+      "kicker": "轻提醒",
+      "desc": "19:20—21:00 离寝后照明未关形成轻微空耗，提供自查建议。"
     },
     {
       "id": "evening-high",
       "name": "晚间持续高负荷",
-      "message": "晚间用能持续高于历史同时段基线，建议检查长时间运行设备。"
+      "kicker": "需自查",
+      "desc": "21:30—22:30 晚间多设备并发高负荷持续偏高，提示检查设备。"
     },
     {
-      "id": "late-night",
-      "name": "深夜异常持续负荷",
-      "message": "当前用能水平明显高于该宿舍历史同时段基线，请检查是否存在长时间运行设备。"
+      "id": "surge-power-cut",
+      "name": "瞬时高负荷并断电待核查",
+      "kicker": "需复核",
+      "desc": "短时功率尖峰后跳闸归零，供学校人工复核线索，不武断定性具体电器。"
     },
     {
-      "id": "improving",
-      "name": "节能改善",
-      "message": "本周相对自身合理基线改善，获得低碳积分。"
+      "id": "task-improvement",
+      "name": "低碳任务前后变化",
+      "kicker": "行动反馈",
+      "desc": "基线周与任务周前后对比，展示行为反馈、积分与等级成长。"
     },
     {
-      "id": "challenge",
-      "name": "低碳挑战周",
-      "message": "以匿名、同类型宿舍和自身改善为原则展示校园活动效果。"
+      "id": "data-quality",
+      "name": "数据质量异常",
+      "kicker": "质量标记",
+      "desc": "采集跳变与零值异常，系统标记不可用并暂停计分，展现技术稳健性。"
     }
   ],
-  "privacyPrinciples": [
-    "最小必要：只处理实现用能反馈所需的宿舍、时间和电量数据。",
-    "分级授权：学生只看本人或本宿舍；管理人员按职责和范围访问。",
-    "目的限制：不从单一用电曲线推断人员在寝、身份、健康或其他敏感行为。",
-    "默认匿名：排行榜默认使用匿名昵称或宿舍代号。",
-    "可审计：管理端查看、导出和复核操作保留审计记录。",
-    "有期限：试点前明确数据保存期限、删除机制和学校数据管理责任。"
-  ],
-  "placeholders": [
-    "团队成员姓名、年级、专业、分工与真实经历",
-    "项目负责人手机号、身份证明等报名信息",
-    "指导教师姓名、职称、联系方式",
-    "学校名称、内部编号与推荐意见",
-    "需要本人签字或学校盖章的页面",
-    "申报系统实际开放后的字段、字数与图片尺寸终检"
-  ]
+  "businessModel": {
+    "model": "B2B2C（学校付费，学生免费）",
+    "singleBuildingPilot": "1.5万~3万元 / 3个月（可抵扣正式合同）",
+    "saasAnnual": "基础费3万元 + 床位数×4~8元/年（典型中性假设 8 万元/年）",
+    "tam": "2,952 所普通高校 × 8 万元/校/年中性假设 = 2.36 亿元/年（模型测算）",
+    "samGansu": "49 所甘肃普通高校 × 8 万元 = 392 万元/年（上限情景）",
+    "threeYearTarget": "第1年2校(24万) → 第2年8校(88万) → 第3年19校(200万，接近EBITDA微利4.4万)"
+  },
+  "safetyBoundary": "辅助识别异常用能模式与高负荷线索，提示自查与供人工复核；不替代空开与漏保，不承诺防火或杜绝事故。"
 }

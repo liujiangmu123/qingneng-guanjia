@@ -78,7 +78,7 @@ export default function StudentPage() {
             <i />
           </p>
           <h1>晚上好，{settings.nickname || '小青'}。</h1>
-          <p>一号宿舍 · 5 层 · 以寝室为最小展示单元</p>
+          <p>7号学生宿舍楼北楼 · 3 层 · 7N-S12（以寝室为最小展示单元）</p>
         </div>
         <div className="dashboard-date">
           <span>原型日期</span>
@@ -107,7 +107,7 @@ export default function StudentPage() {
             />
             <div className="today-insights">
               <div>
-                <span>与昨日相比</span>
+                <span>较自身基线</span>
                 <Delta value={scenario.student.delta} suffix="" />
               </div>
               <div>
@@ -122,8 +122,8 @@ export default function StudentPage() {
                 <span>目标余量</span>
                 <strong className="tnum">
                   {scenario.student.target - scenario.student.today >= 0
-                    ? `${(scenario.student.target - scenario.student.today).toFixed(1)} kWh`
-                    : `超出 ${(scenario.student.today - scenario.student.target).toFixed(1)} kWh`}
+                    ? `${(scenario.student.target - scenario.student.today).toFixed(2)} kWh`
+                    : `超出 ${(scenario.student.today - scenario.student.target).toFixed(2)} kWh`}
                 </strong>
               </div>
             </div>

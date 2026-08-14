@@ -277,7 +277,7 @@ export default function NotificationsPage() {
         )}
 
         <p className="notifications-boundary">
-          通知由当前仿真场景确定性生成，仅用于演示提醒流转；不代表真实推送、真实事件或真实处置记录。
+          通知由当前场景化仿真数据生成，仅用于演示提醒流转；不代表真实推送、真实事件或真实处置记录。
         </p>
       </div>
     </div>

@@ -85,7 +85,7 @@ export default function ReportPage() {
         </div>
         <div className="print-header__title">
           <h2>
-            {manager ? '宿舍区' : '我的'}仿真{periodLabel} · {scenario.name}
+            {manager ? '7号楼北楼' : '我的'}仿真{periodLabel} · {scenario.name}
           </h2>
           <p>
             {rangeText} · 生成于 {PROTO_DATE_TEXT} {PROTO_UPDATED_TEXT}
@@ -107,7 +107,7 @@ export default function ReportPage() {
           </h1>
           <p>
             {rangeText} ·{' '}
-            {manager ? '宿舍区口径' : `${settings.nickname || '小青'}的寝室口径`}
+            {manager ? '7号楼北楼（36间寝室）' : `${settings.nickname || '小青'}的寝室口径`}
           </p>
         </div>
         <div className="report-toolbar">
@@ -151,7 +151,7 @@ export default function ReportPage() {
 
         {manager ? (
           <>
-            <section className="metrics-grid" aria-label="宿舍区周期指标">
+            <section className="metrics-grid" aria-label="7号楼北楼周期指标">
               <MetricCard
                 label={`${periodLabel}用电合计`}
                 value={<AnimatedNumber value={campus.totalKwh} format={formatNumber} />}
@@ -197,7 +197,7 @@ export default function ReportPage() {
               <div className="panel-heading">
                 <div>
                   <span className="panel-kicker">TREND / 周期走势</span>
-                  <h2 id="campus-chart-heading">宿舍区{period === 'week' ? '逐日' : '逐周'}用电</h2>
+                  <h2 id="campus-chart-heading">7号楼北楼{period === 'week' ? '逐日' : '逐周'}用电</h2>
                 </div>
                 <span className="unit-label">单位：kWh</span>
               </div>
@@ -241,7 +241,7 @@ export default function ReportPage() {
               <div className="panel-heading">
                 <div>
                   <span className="panel-kicker">DISTRIBUTION / 构成</span>
-                  <h2 id="distribution-report-heading">楼栋用电构成</h2>
+                  <h2 id="distribution-report-heading">楼层用电构成</h2>
                 </div>
               </div>
               <div className="report-distribution">
@@ -263,7 +263,7 @@ export default function ReportPage() {
                 ))}
               </div>
               <div className="report-note">
-                构成为当日快照口径；楼栋对比仅用于发现值得复核的差异。
+                构成为当日快照口径；楼层对比仅用于发现值得复核的差异。
               </div>
             </section>
           </>
